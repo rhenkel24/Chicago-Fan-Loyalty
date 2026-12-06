@@ -8,18 +8,105 @@ output:
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+source("../R/helpers.R")
+games    <- read_csv(pp("data/processed/games_clean.csv"), show_col_types = FALSE)
+capacity <- read_csv(pp("data/processed/capacity_clean.csv"), show_col_types = FALSE)
+weather  <- read_csv(pp("data/processed/weather_clean.csv"), show_col_types = FALSE)
 ```
 
 ## Keys
 
-Which columns link the sources, and how you made them match.
+| Join | Key | How the keys were made to match |
+|---|---|---|
+| games → capacity | `venue` + `league` | Each team was assigned its stadium in `TEAMS` (helpers.R). League is needed because the United Center has a different capacity for basketball and hockey. |
+| games → weather | `venue` + `game_date` | Sports-Reference dates were parsed to `Date` in 02; the API's `time` string was converted to `Date`. Both are local Chicago dates. |
 
 ## Join
 
+```{r join}
+step1 <- games |> left_join(capacity, by = c("venue", "league"))
+step2 <- step1 |> left_join(weather, by = c("venue", "game_date"))
+```
+
 ## Check the join
 
-Rows before and after each join, and the rows that did not match.
+```{r check}
+tibble(
+  stage = c("Games (clean)", "After capacity join", "After weather join"),
+  rows  = c(nrow(games), nrow(step1), nrow(step2))
+) |> knitr::kable()
+
+stopifnot(nrow(step2) == nrow(games))   # left joins must not add rows
+
+unmatched <- bind_rows(
+  step2 |> filter(is.na(capacity))   |> mutate(join = "capacity"),
+  step2 |> filter(is.na(temp_max_f)) |> mutate(join = "weather")
+)
+unmatched |> count(join, team, name = "rows_not_matched") |> knitr::kable()
+```
+
+Games in the last week can't match weather yet because the API archive lags by
+about 7 days; they keep `NA` weather and are listed in the validation table.
+
+## Derived measures
+
+```{r derive}
+final <- step2 |>
+  mutate(
+    capacity_pct = attendance / capacity,
+    include_in_analysis = !covid_era & !is.na(attendance) & attendance > 0 & !is.na(capacity_pct)
+  )
+```
+
+**Team-season table**: average attendance and % capacity against final winning %.
+
+```{r seasons}
+team_seasons <- final |>
+  filter(include_in_analysis) |>
+  group_by(team, league, venue, season, season_label, season_status) |>
+  summarise(home_games = n(),
+            avg_attendance = mean(attendance),
+            total_attendance = sum(attendance),
+            avg_capacity_pct = mean(capacity_pct),
+            season_win_pct = first(season_win_pct),
+            .groups = "drop") |>
+  arrange(team, season) |>
+  group_by(team) |>
+  mutate(attendance_change_pct = avg_attendance / lag(avg_attendance) - 1) |>
+  ungroup()
+```
+
+**Fan loyalty table.** *Win sensitivity* is the slope of a season's average % of
+capacity on its winning %, over complete non-COVID seasons, scaled to a 10-point
+change in winning %. A **lower** number means attendance holds up when the team
+loses, so the fanbase is more loyal.
+
+```{r loyalty}
+loyalty <- team_seasons |>
+  filter(season_status == "Complete") |>
+  group_by(team, league) |>
+  summarise(
+    seasons = n(),
+    win_sensitivity_per_10pts = coef(lm(avg_capacity_pct ~ season_win_pct))[2] * 0.10,
+    correlation = cor(avg_capacity_pct, season_win_pct),
+    mean_capacity_pct = mean(avg_capacity_pct),
+    best_win_pct = max(season_win_pct),
+    worst_win_pct = min(season_win_pct),
+    capacity_in_best_season  = avg_capacity_pct[which.max(season_win_pct)],
+    capacity_in_worst_season = avg_capacity_pct[which.min(season_win_pct)],
+    .groups = "drop"
+  ) |>
+  mutate(attendance_retained_in_worst = capacity_in_worst_season / capacity_in_best_season,
+         loyalty_rank = rank(win_sensitivity_per_10pts)) |>
+  arrange(loyalty_rank)
+
+loyalty |> mutate(across(where(is.double), ~ round(.x, 3))) |> knitr::kable()
+```
 
 ## Save the final dataset
 
-Write to `../data/processed/`.
+```{r save}
+write_csv(final,        pp("data/processed/chicago_home_games.csv"))
+write_csv(team_seasons, pp("data/processed/chicago_team_seasons.csv"))
+write_csv(loyalty,      pp("data/processed/chicago_fan_loyalty.csv"))
+```

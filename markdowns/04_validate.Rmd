@@ -7,15 +7,161 @@ output:
 ---
 
 ```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE, fig.width = 8, fig.height = 4.5)
+source("../R/helpers.R")
+final        <- read_csv(pp("data/processed/chicago_home_games.csv"), show_col_types = FALSE)
+team_seasons <- read_csv(pp("data/processed/chicago_team_seasons.csv"), show_col_types = FALSE)
+loyalty      <- read_csv(pp("data/processed/chicago_fan_loyalty.csv"), show_col_types = FALSE)
+cleaning_log <- read_csv(pp("data/processed/cleaning_log.csv"), show_col_types = FALSE)
 ```
 
 ## Validation rules
 
+Each rule is something the final dataset *should* satisfy. Rows that break a
+rule are **flagged, not deleted**, so every exclusion is visible; the
+`include_in_analysis` column decides what the dashboard uses.
+
+```{r rules}
+rules <- tribble(
+  ~rule, ~check, ~action,
+  "Missing attendance", ~ is.na(attendance),
+    "Kept; excluded from analysis",
+  "Attendance zero or negative", ~ !is.na(attendance) & attendance <= 0,
+    "Kept; excluded from analysis",
+  "Attendance above listed capacity", ~ !is.na(capacity_pct) & capacity_pct > 1,
+    "Kept: teams report tickets distributed and standing room",
+  "Attendance below 20% of capacity (non-COVID)", ~ !is.na(capacity_pct) & capacity_pct < 0.20 & !covid_era,
+    "Kept; reviewed by hand",
+  "Failed join: no capacity", ~ is.na(capacity),
+    "Must be 0; fix venue/league keys if not",
+  "Failed join: no weather", ~ is.na(temp_max_f),
+    "Kept; weather archive lags ~7 days",
+  "Impossible temperature (< -40 or > 115 F)", ~ !is.na(temp_max_f) & (temp_max_f < -40 | temp_max_f > 115),
+    "Must be 0",
+  "Invalid result (not W or L)", ~ !str_detect(coalesce(result, ""), "^[WL]"),
+    "Must be 0",
+  "Missing or negative score", ~ is.na(team_score) | is.na(opp_score) | team_score < 0 | opp_score < 0,
+    "Must be 0",
+  "Game date outside its season window",
+    ~ (league == "MLB" & (year(game_date) != season | month(game_date) < 3 | month(game_date) > 10)) |
+      (league != "MLB" & (game_date < as.Date(paste0(season - 1, "-09-15")) | game_date > as.Date(paste0(season, "-06-30")))),
+    "Must be 0",
+  "Duplicate game_id", ~ duplicated(game_id) | duplicated(game_id, fromLast = TRUE),
+    "Must be 0",
+  "COVID-era game (no or limited fans)", ~ covid_era,
+    "Kept; excluded from analysis"
+)
+```
+
 ## Validation table
 
-The rows that break each rule.
+```{r table}
+validation_table <- pmap_dfr(rules, function(rule, check, action) {
+  final |>
+    filter(!!rlang::f_rhs(check)) |>
+    transmute(rule = rule, game_id, team, game_date, season_label,
+              attendance, capacity, capacity_pct = round(capacity_pct, 3), temp_max_f, result)
+})
+
+validation_summary <- rules |>
+  select(rule, action) |>
+  left_join(count(validation_table, rule, name = "rows_flagged"), by = "rule") |>
+  mutate(rows_flagged = coalesce(rows_flagged, 0L),
+         pct_of_games = scales::percent(rows_flagged / nrow(final), accuracy = 0.1),
+         status = if_else(rows_flagged == 0, "PASS", "FLAGGED")) |>
+  select(rule, rows_flagged, pct_of_games, status, action)
+
+knitr::kable(validation_summary)
+write_csv(validation_table,   pp("data/processed/validation_table.csv"))
+write_csv(validation_summary, pp("data/processed/validation_summary.csv"))
+```
+
+Flagged rows by team:
+
+```{r by-team}
+validation_table |> count(rule, team) |> pivot_wider(names_from = team, values_from = n, values_fill = 0) |> knitr::kable()
+```
 
 ## Descriptive summaries
 
-Summary statistics, data quality checks, and exploratory charts.
+### Cleaning log (from 02)
+
+```{r log}
+knitr::kable(cleaning_log)
+```
+
+### Summary statistics (games used in the analysis)
+
+```{r stats}
+final |>
+  filter(include_in_analysis) |>
+  group_by(team) |>
+  summarise(games = n(), seasons = n_distinct(season),
+            mean_att = mean(attendance), median_att = median(attendance),
+            sd_att = sd(attendance), min_att = min(attendance), max_att = max(attendance),
+            mean_capacity_pct = mean(capacity_pct)) |>
+  mutate(across(where(is.double), ~ round(.x, 3))) |>
+  knitr::kable()
+
+loyalty |> mutate(across(where(is.double), ~ round(.x, 3))) |> knitr::kable()
+```
+
+### Missing values by column
+
+```{r missing}
+final |>
+  summarise(across(everything(), ~ sum(is.na(.x)))) |>
+  pivot_longer(everything(), names_to = "column", values_to = "missing") |>
+  filter(missing > 0) |>
+  knitr::kable()
+```
+
+### Exploratory charts
+
+```{r plots}
+an <- final |> filter(include_in_analysis)
+
+ggplot(team_seasons, aes(season_win_pct, avg_capacity_pct, color = team)) +
+  geom_point(size = 2.5) +
+  geom_smooth(method = "lm", se = FALSE, linewidth = 0.7) +
+  scale_x_continuous(labels = scales::percent) +
+  scale_y_continuous(labels = scales::percent) +
+  labs(title = "Do Chicago fans show up when the team loses?",
+       subtitle = "Each dot is one season; a flatter line means a more loyal fanbase",
+       x = "Season winning %", y = "Average % of capacity", color = NULL) +
+  theme_minimal()
+
+ggplot(team_seasons, aes(season, avg_capacity_pct, color = team)) +
+  geom_line() + geom_point() +
+  scale_y_continuous(labels = scales::percent) +
+  labs(title = "Average % of capacity by season (COVID seasons excluded)",
+       x = NULL, y = NULL, color = NULL) +
+  theme_minimal()
+
+ggplot(an, aes(capacity_pct)) +
+  geom_histogram(bins = 40) +
+  facet_wrap(~ team, scales = "free_y") +
+  scale_x_continuous(labels = scales::percent) +
+  labs(title = "Distribution of game-level % of capacity", x = NULL, y = "Games") +
+  theme_minimal()
+
+an |>
+  mutate(day_of_week = factor(day_of_week, levels = c("Mon","Tue","Wed","Thu","Fri","Sat","Sun"))) |>
+  group_by(team, day_of_week) |>
+  summarise(avg = mean(capacity_pct), .groups = "drop") |>
+  ggplot(aes(day_of_week, avg, group = team, color = team)) +
+  geom_line() + geom_point() +
+  scale_y_continuous(labels = scales::percent) +
+  labs(title = "Attendance by day of week", x = NULL, y = "Avg % of capacity", color = NULL) +
+  theme_minimal()
+
+an |>
+  filter(league == "MLB") |>
+  ggplot(aes(temp_max_f, capacity_pct, color = team)) +
+  geom_point(alpha = 0.2) +
+  geom_smooth(se = FALSE) +
+  scale_y_continuous(labels = scales::percent) +
+  labs(title = "Outdoor baseball: attendance vs. game-day high temperature",
+       x = "High temperature (F)", y = "% of capacity", color = NULL) +
+  theme_minimal()
+```

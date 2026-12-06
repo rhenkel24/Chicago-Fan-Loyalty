@@ -12,3 +12,6 @@
 *_files/
 .DS_Store
 Thumbs.db
+
+# Cached web pages and API responses (re-created by 01_acquire.Rmd)
+data/raw/cache/

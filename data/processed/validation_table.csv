@@ -1,0 +1,830 @@
+rule,game_id,team,game_date,season_label,attendance,capacity,capacity_pct,temp_max_f,result
+Missing attendance,Blackhawks_2021-01-22_1,Chicago Blackhawks,2021-01-22,2020-21,NA,19717,NA,30.3,W
+Missing attendance,Blackhawks_2021-01-24_1,Chicago Blackhawks,2021-01-24,2020-21,NA,19717,NA,36.3,W
+Missing attendance,Blackhawks_2021-01-29_1,Chicago Blackhawks,2021-01-29,2020-21,NA,19717,NA,29.7,L
+Missing attendance,Blackhawks_2021-01-31_1,Chicago Blackhawks,2021-01-31,2020-21,NA,19717,NA,32.6,W
+Missing attendance,Blackhawks_2021-02-02_1,Chicago Blackhawks,2021-02-02,2020-21,NA,19717,NA,31.6,L
+Missing attendance,Blackhawks_2021-02-04_1,Chicago Blackhawks,2021-02-04,2020-21,NA,19717,NA,34.3,W
+Missing attendance,Blackhawks_2021-02-11_1,Chicago Blackhawks,2021-02-11,2020-21,NA,19717,NA,22.8,L
+Missing attendance,Blackhawks_2021-02-13_1,Chicago Blackhawks,2021-02-13,2020-21,NA,19717,NA,13,W
+Missing attendance,Blackhawks_2021-02-27_1,Chicago Blackhawks,2021-02-27,2020-21,NA,19717,NA,50.8,L
+Missing attendance,Blackhawks_2021-02-28_1,Chicago Blackhawks,2021-02-28,2020-21,NA,19717,NA,54.1,W
+Missing attendance,Blackhawks_2021-03-04_1,Chicago Blackhawks,2021-03-04,2020-21,NA,19717,NA,33.1,L
+Missing attendance,Blackhawks_2021-03-05_1,Chicago Blackhawks,2021-03-05,2020-21,NA,19717,NA,43.3,W
+Missing attendance,Blackhawks_2021-03-07_1,Chicago Blackhawks,2021-03-07,2020-21,NA,19717,NA,46.6,L
+Missing attendance,Blackhawks_2021-03-23_1,Chicago Blackhawks,2021-03-23,2020-21,NA,19717,NA,61.3,W
+Missing attendance,Blackhawks_2021-03-25_1,Chicago Blackhawks,2021-03-25,2020-21,NA,19717,NA,46.2,W
+Missing attendance,Blackhawks_2021-03-27_1,Chicago Blackhawks,2021-03-27,2020-21,NA,19717,NA,66.1,L
+Missing attendance,Blackhawks_2021-03-28_1,Chicago Blackhawks,2021-03-28,2020-21,NA,19717,NA,50.6,L
+Missing attendance,Blackhawks_2021-03-30_1,Chicago Blackhawks,2021-03-30,2020-21,NA,19717,NA,67,W
+Missing attendance,Blackhawks_2021-04-01_1,Chicago Blackhawks,2021-04-01,2020-21,NA,19717,NA,34.2,L
+Missing attendance,Blackhawks_2021-04-06_1,Chicago Blackhawks,2021-04-06,2020-21,NA,19717,NA,79.8,W
+Missing attendance,Blackhawks_2021-04-08_1,Chicago Blackhawks,2021-04-08,2020-21,NA,19717,NA,62.4,L
+Missing attendance,Blackhawks_2021-04-21_1,Chicago Blackhawks,2021-04-21,2020-21,NA,19717,NA,47.4,W
+Missing attendance,Blackhawks_2021-04-23_1,Chicago Blackhawks,2021-04-23,2020-21,NA,19717,NA,62.1,L
+Missing attendance,Blackhawks_2021-04-27_1,Chicago Blackhawks,2021-04-27,2020-21,NA,19717,NA,85.6,L
+Missing attendance,Blackhawks_2021-04-29_1,Chicago Blackhawks,2021-04-29,2020-21,NA,19717,NA,56.3,L
+Missing attendance,Blackhawks_2021-05-01_1,Chicago Blackhawks,2021-05-01,2020-21,NA,19717,NA,79,L
+Missing attendance,Bulls_2020-12-23_1,Chicago Bulls,2020-12-23,2020-21,NA,20917,NA,53.1,L
+Missing attendance,Bulls_2020-12-26_1,Chicago Bulls,2020-12-26,2020-21,NA,20917,NA,34.4,L
+Missing attendance,Bulls_2020-12-27_1,Chicago Bulls,2020-12-27,2020-21,NA,20917,NA,45.7,L
+Missing attendance,Bulls_2021-01-03_1,Chicago Bulls,2021-01-03,2020-21,NA,20917,NA,36.4,W
+Missing attendance,Bulls_2021-01-18_1,Chicago Bulls,2021-01-18,2020-21,NA,20917,NA,31.2,W
+Missing attendance,Bulls_2021-01-23_1,Chicago Bulls,2021-01-23,2020-21,NA,20917,NA,31.7,L
+Missing attendance,Bulls_2021-01-25_1,Chicago Bulls,2021-01-25,2020-21,NA,20917,NA,33.1,L
+Missing attendance,Bulls_2021-01-30_1,Chicago Bulls,2021-01-30,2020-21,NA,20917,NA,33.9,L
+Missing attendance,Bulls_2021-02-01_1,Chicago Bulls,2021-02-01,2020-21,NA,20917,NA,32.4,W
+Missing attendance,Bulls_2021-02-03_1,Chicago Bulls,2021-02-03,2020-21,NA,20917,NA,29.1,L
+Missing attendance,Bulls_2021-02-08_1,Chicago Bulls,2021-02-08,2020-21,NA,20917,NA,12.8,L
+Missing attendance,Bulls_2021-02-10_1,Chicago Bulls,2021-02-10,2020-21,NA,20917,NA,17.5,W
+Missing attendance,Bulls_2021-02-12_1,Chicago Bulls,2021-02-12,2020-21,NA,20917,NA,20.3,L
+Missing attendance,Bulls_2021-02-17_1,Chicago Bulls,2021-02-17,2020-21,NA,20917,NA,19.1,W
+Missing attendance,Bulls_2021-02-20_1,Chicago Bulls,2021-02-20,2020-21,NA,20917,NA,20.2,W
+Missing attendance,Bulls_2021-02-24_1,Chicago Bulls,2021-02-24,2020-21,NA,20917,NA,41.4,W
+Missing attendance,Bulls_2021-02-26_1,Chicago Bulls,2021-02-26,2020-21,NA,20917,NA,38.2,L
+Missing attendance,Bulls_2021-03-01_1,Chicago Bulls,2021-03-01,2020-21,NA,20917,NA,32.8,L
+Missing attendance,Bulls_2021-03-11_1,Chicago Bulls,2021-03-11,2020-21,NA,20917,NA,59.9,L
+Missing attendance,Bulls_2021-03-12_1,Chicago Bulls,2021-03-12,2020-21,NA,20917,NA,46.8,L
+Missing attendance,Bulls_2021-03-14_1,Chicago Bulls,2021-03-14,2020-21,NA,20917,NA,41.5,W
+Missing attendance,Bulls_2021-03-16_1,Chicago Bulls,2021-03-16,2020-21,NA,20917,NA,38.3,W
+Missing attendance,Bulls_2021-03-17_1,Chicago Bulls,2021-03-17,2020-21,NA,20917,NA,39,L
+Missing attendance,Bulls_2021-03-22_1,Chicago Bulls,2021-03-22,2020-21,NA,20917,NA,65.4,L
+Missing attendance,Bulls_2021-03-24_1,Chicago Bulls,2021-03-24,2020-21,NA,20917,NA,60.1,L
+Missing attendance,Bulls_2021-04-04_1,Chicago Bulls,2021-04-04,2020-21,NA,20917,NA,66.1,W
+Missing attendance,Bulls_2021-04-14_1,Chicago Bulls,2021-04-14,2020-21,NA,20917,NA,48.7,L
+Missing attendance,Bulls_2021-04-16_1,Chicago Bulls,2021-04-16,2020-21,NA,20917,NA,46.8,L
+Missing attendance,Bulls_2021-04-17_1,Chicago Bulls,2021-04-17,2020-21,NA,20917,NA,47.5,W
+Missing attendance,Bulls_2021-04-22_1,Chicago Bulls,2021-04-22,2020-21,NA,20917,NA,56.6,W
+Missing attendance,Bulls_2021-04-30_1,Chicago Bulls,2021-04-30,2020-21,NA,20917,NA,54.2,L
+Missing attendance,Bulls_2021-05-03_1,Chicago Bulls,2021-05-03,2020-21,NA,20917,NA,73.7,L
+Missing attendance,Cubs_2020-07-24_1,Chicago Cubs,2020-07-24,2020,NA,41649,NA,77.3,W
+Missing attendance,Cubs_2020-07-25_1,Chicago Cubs,2020-07-25,2020,NA,41649,NA,84.5,L
+Missing attendance,Cubs_2020-07-26_1,Chicago Cubs,2020-07-26,2020,NA,41649,NA,90.6,W
+Missing attendance,Cubs_2020-07-31_1,Chicago Cubs,2020-07-31,2020,NA,41649,NA,75.3,W
+Missing attendance,Cubs_2020-08-01_1,Chicago Cubs,2020-08-01,2020,NA,41649,NA,74.6,W
+Missing attendance,Cubs_2020-08-02_1,Chicago Cubs,2020-08-02,2020,NA,41649,NA,80.1,W-wo
+Missing attendance,Cubs_2020-08-03_1,Chicago Cubs,2020-08-03,2020,NA,41649,NA,69.2,W
+Missing attendance,Cubs_2020-08-04_1,Chicago Cubs,2020-08-04,2020,NA,41649,NA,67.2,W
+Missing attendance,Cubs_2020-08-13_1,Chicago Cubs,2020-08-13,2020,NA,41649,NA,77.7,W
+Missing attendance,Cubs_2020-08-14_1,Chicago Cubs,2020-08-14,2020,NA,41649,NA,79.7,L
+Missing attendance,Cubs_2020-08-15_1,Chicago Cubs,2020-08-15,2020,NA,41649,NA,82,L
+Missing attendance,Cubs_2020-08-16_1,Chicago Cubs,2020-08-16,2020,NA,41649,NA,75.7,L
+Missing attendance,Cubs_2020-08-17_1,Chicago Cubs,2020-08-17,2020,NA,41649,NA,78,L
+Missing attendance,Cubs_2020-08-17_2,Chicago Cubs,2020-08-17,2020,NA,41649,NA,78,W
+Missing attendance,Cubs_2020-08-18_1,Chicago Cubs,2020-08-18,2020,NA,41649,NA,71.8,W
+Missing attendance,Cubs_2020-08-19_1,Chicago Cubs,2020-08-19,2020,NA,41649,NA,74.6,L
+Missing attendance,Cubs_2020-08-19_2,Chicago Cubs,2020-08-19,2020,NA,41649,NA,74.6,W
+Missing attendance,Cubs_2020-08-21_1,Chicago Cubs,2020-08-21,2020,NA,41649,NA,83,L
+Missing attendance,Cubs_2020-08-22_1,Chicago Cubs,2020-08-22,2020,NA,41649,NA,86.5,L
+Missing attendance,Cubs_2020-08-23_1,Chicago Cubs,2020-08-23,2020,NA,41649,NA,86.8,W
+Missing attendance,Cubs_2020-09-04_1,Chicago Cubs,2020-09-04,2020,NA,41649,NA,77.4,W
+Missing attendance,Cubs_2020-09-05_1,Chicago Cubs,2020-09-05,2020,NA,41649,NA,79.2,L
+Missing attendance,Cubs_2020-09-05_2,Chicago Cubs,2020-09-05,2020,NA,41649,NA,79.2,L
+Missing attendance,Cubs_2020-09-06_1,Chicago Cubs,2020-09-06,2020,NA,41649,NA,81.5,L
+Missing attendance,Cubs_2020-09-07_1,Chicago Cubs,2020-09-07,2020,NA,41649,NA,71.5,W
+Missing attendance,Cubs_2020-09-08_1,Chicago Cubs,2020-09-08,2020,NA,41649,NA,65.5,W
+Missing attendance,Cubs_2020-09-09_1,Chicago Cubs,2020-09-09,2020,NA,41649,NA,65.6,L
+Missing attendance,Cubs_2020-09-10_1,Chicago Cubs,2020-09-10,2020,NA,41649,NA,64,W
+Missing attendance,Cubs_2020-09-15_1,Chicago Cubs,2020-09-15,2020,NA,41649,NA,76.6,W-wo
+Missing attendance,Cubs_2020-09-16_1,Chicago Cubs,2020-09-16,2020,NA,41649,NA,80.1,W-wo
+Missing attendance,Cubs_2020-09-18_1,Chicago Cubs,2020-09-18,2020,NA,41649,NA,60.3,W
+Missing attendance,Cubs_2020-09-19_1,Chicago Cubs,2020-09-19,2020,NA,41649,NA,59.8,L
+Missing attendance,Cubs_2020-09-20_1,Chicago Cubs,2020-09-20,2020,NA,41649,NA,68.5,L
+Missing attendance,White Sox_2015-05-09_1,Chicago White Sox,2015-05-09,2015,NA,40615,NA,62.4,L
+Missing attendance,White Sox_2016-05-23_1,Chicago White Sox,2016-05-23,2016,NA,40615,NA,72.2,W
+Missing attendance,White Sox_2017-05-27_1,Chicago White Sox,2017-05-27,2017,NA,40615,NA,66.6,W
+Missing attendance,White Sox_2017-08-21_1,Chicago White Sox,2017-08-21,2017,NA,40615,NA,84.1,W
+Missing attendance,White Sox_2018-06-22_1,Chicago White Sox,2018-06-22,2018,NA,40615,NA,63.8,L
+Missing attendance,White Sox_2019-05-01_1,Chicago White Sox,2019-05-01,2019,NA,40615,NA,66.2,L
+Missing attendance,White Sox_2019-08-13_1,Chicago White Sox,2019-08-13,2019,NA,40615,NA,76.9,L
+Missing attendance,White Sox_2019-09-28_1,Chicago White Sox,2019-09-28,2019,NA,40615,NA,66.8,W
+Missing attendance,White Sox_2020-07-24_1,Chicago White Sox,2020-07-24,2020,NA,40615,NA,77.9,L
+Missing attendance,White Sox_2020-07-25_1,Chicago White Sox,2020-07-25,2020,NA,40615,NA,86.5,W
+Missing attendance,White Sox_2020-07-26_1,Chicago White Sox,2020-07-26,2020,NA,40615,NA,91,L
+Missing attendance,White Sox_2020-08-05_1,Chicago White Sox,2020-08-05,2020,NA,40615,NA,73.9,L
+Missing attendance,White Sox_2020-08-06_1,Chicago White Sox,2020-08-06,2020,NA,40615,NA,75.9,L
+Missing attendance,White Sox_2020-08-07_1,Chicago White Sox,2020-08-07,2020,NA,40615,NA,78.9,W
+Missing attendance,White Sox_2020-08-08_1,Chicago White Sox,2020-08-08,2020,NA,40615,NA,89.1,L
+Missing attendance,White Sox_2020-08-09_1,Chicago White Sox,2020-08-09,2020,NA,40615,NA,91.4,L
+Missing attendance,White Sox_2020-08-15_1,Chicago White Sox,2020-08-15,2020,NA,40615,NA,83.5,L
+Missing attendance,White Sox_2020-08-15_2,Chicago White Sox,2020-08-15,2020,NA,40615,NA,83.5,L
+Missing attendance,White Sox_2020-08-16_1,Chicago White Sox,2020-08-16,2020,NA,40615,NA,77.5,W
+Missing attendance,White Sox_2020-08-17_1,Chicago White Sox,2020-08-17,2020,NA,40615,NA,79.1,W
+Missing attendance,White Sox_2020-08-18_1,Chicago White Sox,2020-08-18,2020,NA,40615,NA,72.8,W
+Missing attendance,White Sox_2020-08-19_1,Chicago White Sox,2020-08-19,2020,NA,40615,NA,75.7,W
+Missing attendance,White Sox_2020-08-20_1,Chicago White Sox,2020-08-20,2020,NA,40615,NA,84.9,W
+Missing attendance,White Sox_2020-08-25_1,Chicago White Sox,2020-08-25,2020,NA,40615,NA,78.8,W
+Missing attendance,White Sox_2020-08-26_1,Chicago White Sox,2020-08-26,2020,NA,40615,NA,92.5,W
+Missing attendance,White Sox_2020-08-28_1,Chicago White Sox,2020-08-28,2020,NA,40615,NA,88.7,W-wo
+Missing attendance,White Sox_2020-08-29_1,Chicago White Sox,2020-08-29,2020,NA,40615,NA,80.8,L
+Missing attendance,White Sox_2020-08-30_1,Chicago White Sox,2020-08-30,2020,NA,40615,NA,73.6,W-wo
+Missing attendance,White Sox_2020-09-11_1,Chicago White Sox,2020-09-11,2020,NA,40615,NA,68.2,W
+Missing attendance,White Sox_2020-09-12_1,Chicago White Sox,2020-09-12,2020,NA,40615,NA,72.3,W
+Missing attendance,White Sox_2020-09-13_1,Chicago White Sox,2020-09-13,2020,NA,40615,NA,73.4,W
+Missing attendance,White Sox_2020-09-14_1,Chicago White Sox,2020-09-14,2020,NA,40615,NA,70.9,W
+Missing attendance,White Sox_2020-09-15_1,Chicago White Sox,2020-09-15,2020,NA,40615,NA,76.7,W
+Missing attendance,White Sox_2020-09-16_1,Chicago White Sox,2020-09-16,2020,NA,40615,NA,80,L
+Missing attendance,White Sox_2020-09-17_1,Chicago White Sox,2020-09-17,2020,NA,40615,NA,67.9,W
+Missing attendance,White Sox_2020-09-25_1,Chicago White Sox,2020-09-25,2020,NA,40615,NA,80,L
+Missing attendance,White Sox_2020-09-26_1,Chicago White Sox,2020-09-26,2020,NA,40615,NA,83.1,W
+Missing attendance,White Sox_2020-09-27_1,Chicago White Sox,2020-09-27,2020,NA,40615,NA,79,L
+Missing attendance,White Sox_2021-04-29_1,Chicago White Sox,2021-04-29,2021,NA,40615,NA,56.3,W
+Missing attendance,White Sox_2021-05-29_1,Chicago White Sox,2021-05-29,2021,NA,40615,NA,56.4,W
+Missing attendance,White Sox_2021-07-19_1,Chicago White Sox,2021-07-19,2021,NA,40615,NA,77.6,L
+Missing attendance,White Sox_2023-04-18_1,Chicago White Sox,2023-04-18,2023,NA,40615,NA,55.4,L
+Missing attendance,White Sox_2023-07-06_1,Chicago White Sox,2023-07-06,2023,NA,40615,NA,70.3,L
+Missing attendance,White Sox_2023-09-12_1,Chicago White Sox,2023-09-12,2023,NA,40615,NA,64.4,W
+Missing attendance,White Sox_2024-04-17_1,Chicago White Sox,2024-04-17,2024,NA,40615,NA,66,L
+Missing attendance,White Sox_2024-05-14_1,Chicago White Sox,2024-05-14,2024,NA,40615,NA,61.3,L
+Missing attendance,White Sox_2024-07-10_1,Chicago White Sox,2024-07-10,2024,NA,40615,NA,75,W
+Missing attendance,White Sox_2024-08-27_1,Chicago White Sox,2024-08-27,2024,NA,40615,NA,97.2,L
+Missing attendance,White Sox_2025-06-19_1,Chicago White Sox,2025-06-19,2025,NA,40615,NA,78.3,L
+Attendance above listed capacity,Blackhawks_2015-10-07_1,Chicago Blackhawks,2015-10-07,2015-16,22104,19717,1.121,67.3,L
+Attendance above listed capacity,Blackhawks_2015-10-10_1,Chicago Blackhawks,2015-10-10,2015-16,21392,19717,1.085,63.9,W
+Attendance above listed capacity,Blackhawks_2015-10-17_1,Chicago Blackhawks,2015-10-17,2015-16,21563,19717,1.094,51.8,W
+Attendance above listed capacity,Blackhawks_2015-10-22_1,Chicago Blackhawks,2015-10-22,2015-16,21591,19717,1.095,61.2,W
+Attendance above listed capacity,Blackhawks_2015-10-24_1,Chicago Blackhawks,2015-10-24,2015-16,21822,19717,1.107,64.3,W
+Attendance above listed capacity,Blackhawks_2015-10-26_1,Chicago Blackhawks,2015-10-26,2015-16,21529,19717,1.092,58.3,W
+Attendance above listed capacity,Blackhawks_2015-11-02_1,Chicago Blackhawks,2015-11-02,2015-16,21534,19717,1.092,68.4,W
+Attendance above listed capacity,Blackhawks_2015-11-04_1,Chicago Blackhawks,2015-11-04,2015-16,21676,19717,1.099,69.3,L
+Attendance above listed capacity,Blackhawks_2015-11-08_1,Chicago Blackhawks,2015-11-08,2015-16,21611,19717,1.096,51,W
+Attendance above listed capacity,Blackhawks_2015-11-12_1,Chicago Blackhawks,2015-11-12,2015-16,21568,19717,1.094,55.9,L
+Attendance above listed capacity,Blackhawks_2015-11-15_1,Chicago Blackhawks,2015-11-15,2015-16,21629,19717,1.097,61,W
+Attendance above listed capacity,Blackhawks_2015-12-01_1,Chicago Blackhawks,2015-12-01,2015-16,21580,19717,1.094,43.6,L
+Attendance above listed capacity,Blackhawks_2015-12-06_1,Chicago Blackhawks,2015-12-06,2015-16,21749,19717,1.103,45.9,W
+Attendance above listed capacity,Blackhawks_2015-12-08_1,Chicago Blackhawks,2015-12-08,2015-16,21432,19717,1.087,47.2,W
+Attendance above listed capacity,Blackhawks_2015-12-11_1,Chicago Blackhawks,2015-12-11,2015-16,22021,19717,1.117,50.3,W
+Attendance above listed capacity,Blackhawks_2015-12-13_1,Chicago Blackhawks,2015-12-13,2015-16,21711,19717,1.101,60.3,W
+Attendance above listed capacity,Blackhawks_2015-12-15_1,Chicago Blackhawks,2015-12-15,2015-16,21473,19717,1.089,43.7,L
+Attendance above listed capacity,Blackhawks_2015-12-17_1,Chicago Blackhawks,2015-12-17,2015-16,21451,19717,1.088,36.9,W
+Attendance above listed capacity,Blackhawks_2015-12-20_1,Chicago Blackhawks,2015-12-20,2015-16,22096,19717,1.121,47.8,W
+Attendance above listed capacity,Blackhawks_2015-12-27_1,Chicago Blackhawks,2015-12-27,2015-16,22157,19717,1.124,39.6,L
+Attendance above listed capacity,Blackhawks_2016-01-03_1,Chicago Blackhawks,2016-01-03,2015-16,22016,19717,1.117,31,W
+Attendance above listed capacity,Blackhawks_2016-01-06_1,Chicago Blackhawks,2016-01-06,2015-16,21908,19717,1.111,37.8,W
+Attendance above listed capacity,Blackhawks_2016-01-08_1,Chicago Blackhawks,2016-01-08,2015-16,22142,19717,1.123,42.7,W
+Attendance above listed capacity,Blackhawks_2016-01-10_1,Chicago Blackhawks,2016-01-10,2015-16,22007,19717,1.116,27.4,W
+Attendance above listed capacity,Blackhawks_2016-01-12_1,Chicago Blackhawks,2016-01-12,2015-16,21618,19717,1.096,24.7,W
+Attendance above listed capacity,Blackhawks_2016-01-17_1,Chicago Blackhawks,2016-01-17,2015-16,22030,19717,1.117,16.2,W
+Attendance above listed capacity,Blackhawks_2016-01-24_1,Chicago Blackhawks,2016-01-24,2015-16,22138,19717,1.123,35.8,W
+Attendance above listed capacity,Blackhawks_2016-02-09_1,Chicago Blackhawks,2016-02-09,2015-16,21753,19717,1.103,24.2,L
+Attendance above listed capacity,Blackhawks_2016-02-11_1,Chicago Blackhawks,2016-02-11,2015-16,22051,19717,1.118,21.4,L
+Attendance above listed capacity,Blackhawks_2016-02-13_1,Chicago Blackhawks,2016-02-13,2015-16,22107,19717,1.121,16.8,L
+Attendance above listed capacity,Blackhawks_2016-02-15_1,Chicago Blackhawks,2016-02-15,2015-16,21767,19717,1.104,30.9,W
+Attendance above listed capacity,Blackhawks_2016-02-25_1,Chicago Blackhawks,2016-02-25,2015-16,22058,19717,1.119,34.9,L
+Attendance above listed capacity,Blackhawks_2016-02-28_1,Chicago Blackhawks,2016-02-28,2015-16,22218,19717,1.127,59.9,W
+Attendance above listed capacity,Blackhawks_2016-03-06_1,Chicago Blackhawks,2016-03-06,2015-16,22247,19717,1.128,48.1,W
+Attendance above listed capacity,Blackhawks_2016-03-14_1,Chicago Blackhawks,2016-03-14,2015-16,22170,19717,1.124,47.6,L
+Attendance above listed capacity,Blackhawks_2016-03-16_1,Chicago Blackhawks,2016-03-16,2015-16,22113,19717,1.122,53.9,L
+Attendance above listed capacity,Blackhawks_2016-03-20_1,Chicago Blackhawks,2016-03-20,2015-16,22059,19717,1.119,39.3,L
+Attendance above listed capacity,Blackhawks_2016-03-22_1,Chicago Blackhawks,2016-03-22,2015-16,22034,19717,1.118,61.1,L
+Attendance above listed capacity,Blackhawks_2016-04-03_1,Chicago Blackhawks,2016-04-03,2015-16,22156,19717,1.124,63.1,W
+Attendance above listed capacity,Blackhawks_2016-04-05_1,Chicago Blackhawks,2016-04-05,2015-16,21884,19717,1.11,43.8,W
+Attendance above listed capacity,Blackhawks_2016-04-07_1,Chicago Blackhawks,2016-04-07,2015-16,22075,19717,1.12,41.5,L
+Attendance above listed capacity,Blackhawks_2016-10-12_1,Chicago Blackhawks,2016-10-12,2016-17,21729,19717,1.102,69.6,L
+Attendance above listed capacity,Blackhawks_2016-10-15_1,Chicago Blackhawks,2016-10-15,2016-17,21665,19717,1.099,66.8,W
+Attendance above listed capacity,Blackhawks_2016-10-18_1,Chicago Blackhawks,2016-10-18,2016-17,21263,19717,1.078,72.7,W
+Attendance above listed capacity,Blackhawks_2016-10-22_1,Chicago Blackhawks,2016-10-22,2016-17,21735,19717,1.102,58,W
+Attendance above listed capacity,Blackhawks_2016-10-24_1,Chicago Blackhawks,2016-10-24,2016-17,21348,19717,1.083,53.7,L
+Attendance above listed capacity,Blackhawks_2016-10-30_1,Chicago Blackhawks,2016-10-30,2016-17,21329,19717,1.082,56,W
+Attendance above listed capacity,Blackhawks_2016-11-01_1,Chicago Blackhawks,2016-11-01,2016-17,21166,19717,1.073,71.9,W
+Attendance above listed capacity,Blackhawks_2016-11-03_1,Chicago Blackhawks,2016-11-03,2016-17,21580,19717,1.094,61,W
+Attendance above listed capacity,Blackhawks_2016-11-06_1,Chicago Blackhawks,2016-11-06,2016-17,21901,19717,1.111,64.5,W
+Attendance above listed capacity,Blackhawks_2016-11-11_1,Chicago Blackhawks,2016-11-11,2016-17,22075,19717,1.12,52.8,L
+Attendance above listed capacity,Blackhawks_2016-11-13_1,Chicago Blackhawks,2016-11-13,2016-17,21762,19717,1.104,54.6,W
+Attendance above listed capacity,Blackhawks_2016-11-29_1,Chicago Blackhawks,2016-11-29,2016-17,21475,19717,1.089,56,W
+Attendance above listed capacity,Blackhawks_2016-12-01_1,Chicago Blackhawks,2016-12-01,2016-17,21351,19717,1.083,42.5,W
+Attendance above listed capacity,Blackhawks_2016-12-04_1,Chicago Blackhawks,2016-12-04,2016-17,21383,19717,1.084,34.4,L
+Attendance above listed capacity,Blackhawks_2016-12-06_1,Chicago Blackhawks,2016-12-06,2016-17,21327,19717,1.082,37.1,W
+Attendance above listed capacity,Blackhawks_2016-12-09_1,Chicago Blackhawks,2016-12-09,2016-17,21770,19717,1.104,27,L
+Attendance above listed capacity,Blackhawks_2016-12-11_1,Chicago Blackhawks,2016-12-11,2016-17,21451,19717,1.088,32.6,W
+Attendance above listed capacity,Blackhawks_2016-12-18_1,Chicago Blackhawks,2016-12-18,2016-17,22027,19717,1.117,23.4,W
+Attendance above listed capacity,Blackhawks_2016-12-20_1,Chicago Blackhawks,2016-12-20,2016-17,21614,19717,1.096,28.5,L
+Attendance above listed capacity,Blackhawks_2016-12-23_1,Chicago Blackhawks,2016-12-23,2016-17,21918,19717,1.112,35.6,L
+Attendance above listed capacity,Blackhawks_2016-12-27_1,Chicago Blackhawks,2016-12-27,2016-17,22117,19717,1.122,31.3,L
+Attendance above listed capacity,Blackhawks_2017-01-05_1,Chicago Blackhawks,2017-01-05,2016-17,21824,19717,1.107,15.8,W
+Attendance above listed capacity,Blackhawks_2017-01-06_1,Chicago Blackhawks,2017-01-06,2016-17,21822,19717,1.107,11.4,W
+Attendance above listed capacity,Blackhawks_2017-01-08_1,Chicago Blackhawks,2017-01-08,2016-17,21658,19717,1.098,20.1,W
+Attendance above listed capacity,Blackhawks_2017-01-10_1,Chicago Blackhawks,2017-01-10,2016-17,22019,19717,1.117,50.9,W
+Attendance above listed capacity,Blackhawks_2017-01-15_1,Chicago Blackhawks,2017-01-15,2016-17,22051,19717,1.118,34.2,L
+Attendance above listed capacity,Blackhawks_2017-01-22_1,Chicago Blackhawks,2017-01-22,2016-17,21689,19717,1.1,42.5,W
+Attendance above listed capacity,Blackhawks_2017-01-24_1,Chicago Blackhawks,2017-01-24,2016-17,21617,19717,1.096,41.9,L
+Attendance above listed capacity,Blackhawks_2017-01-26_1,Chicago Blackhawks,2017-01-26,2016-17,21746,19717,1.103,35.8,L
+Attendance above listed capacity,Blackhawks_2017-02-18_1,Chicago Blackhawks,2017-02-18,2016-17,22075,19717,1.12,63.8,L
+Attendance above listed capacity,Blackhawks_2017-02-23_1,Chicago Blackhawks,2017-02-23,2016-17,21781,19717,1.105,55.6,W
+Attendance above listed capacity,Blackhawks_2017-02-26_1,Chicago Blackhawks,2017-02-26,2016-17,21961,19717,1.114,46.7,W
+Attendance above listed capacity,Blackhawks_2017-03-01_1,Chicago Blackhawks,2017-03-01,2016-17,22012,19717,1.116,55,W
+Attendance above listed capacity,Blackhawks_2017-03-03_1,Chicago Blackhawks,2017-03-03,2016-17,21883,19717,1.11,32.3,W
+Attendance above listed capacity,Blackhawks_2017-03-09_1,Chicago Blackhawks,2017-03-09,2016-17,21838,19717,1.108,38,L
+Attendance above listed capacity,Blackhawks_2017-03-12_1,Chicago Blackhawks,2017-03-12,2016-17,22147,19717,1.123,30.7,W
+Attendance above listed capacity,Blackhawks_2017-03-19_1,Chicago Blackhawks,2017-03-19,2016-17,22070,19717,1.119,44,W
+Attendance above listed capacity,Blackhawks_2017-03-21_1,Chicago Blackhawks,2017-03-21,2016-17,21607,19717,1.096,48.3,L
+Attendance above listed capacity,Blackhawks_2017-03-23_1,Chicago Blackhawks,2017-03-23,2016-17,21798,19717,1.106,46.4,W
+Attendance above listed capacity,Blackhawks_2017-03-31_1,Chicago Blackhawks,2017-03-31,2016-17,22112,19717,1.121,38.8,W
+Attendance above listed capacity,Blackhawks_2017-04-02_1,Chicago Blackhawks,2017-04-02,2016-17,22131,19717,1.122,55.1,L
+Attendance above listed capacity,Blackhawks_2017-10-05_1,Chicago Blackhawks,2017-10-05,2017-18,21705,19717,1.101,70.6,W
+Attendance above listed capacity,Blackhawks_2017-10-07_1,Chicago Blackhawks,2017-10-07,2017-18,21264,19717,1.078,79,W
+Attendance above listed capacity,Blackhawks_2017-10-12_1,Chicago Blackhawks,2017-10-12,2017-18,21386,19717,1.085,61.5,L
+Attendance above listed capacity,Blackhawks_2017-10-14_1,Chicago Blackhawks,2017-10-14,2017-18,21564,19717,1.094,68.9,W
+Attendance above listed capacity,Blackhawks_2017-10-19_1,Chicago Blackhawks,2017-10-19,2017-18,21444,19717,1.088,64,L
+Attendance above listed capacity,Blackhawks_2017-10-27_1,Chicago Blackhawks,2017-10-27,2017-18,21524,19717,1.092,54.5,L
+Attendance above listed capacity,Blackhawks_2017-11-01_1,Chicago Blackhawks,2017-11-01,2017-18,21524,19717,1.092,45.5,W
+Attendance above listed capacity,Blackhawks_2017-11-05_1,Chicago Blackhawks,2017-11-05,2017-18,21871,19717,1.109,51.9,L
+Attendance above listed capacity,Blackhawks_2017-11-12_1,Chicago Blackhawks,2017-11-12,2017-18,21487,19717,1.09,41.7,L
+Attendance above listed capacity,Blackhawks_2017-11-15_1,Chicago Blackhawks,2017-11-15,2017-18,21528,19717,1.092,49.7,W
+Attendance above listed capacity,Blackhawks_2017-11-27_1,Chicago Blackhawks,2017-11-27,2017-18,21619,19717,1.096,53.2,W
+Attendance above listed capacity,Blackhawks_2017-11-30_1,Chicago Blackhawks,2017-11-30,2017-18,21589,19717,1.095,50.5,L
+Attendance above listed capacity,Blackhawks_2017-12-03_1,Chicago Blackhawks,2017-12-03,2017-18,21622,19717,1.097,53,L
+Attendance above listed capacity,Blackhawks_2017-12-08_1,Chicago Blackhawks,2017-12-08,2017-18,21542,19717,1.093,33.8,W
+Attendance above listed capacity,Blackhawks_2017-12-10_1,Chicago Blackhawks,2017-12-10,2017-18,21654,19717,1.098,35.8,W
+Attendance above listed capacity,Blackhawks_2017-12-12_1,Chicago Blackhawks,2017-12-12,2017-18,21795,19717,1.105,29.3,W
+Attendance above listed capacity,Blackhawks_2017-12-17_1,Chicago Blackhawks,2017-12-17,2017-18,21813,19717,1.106,42.6,W
+Attendance above listed capacity,Blackhawks_2018-01-05_1,Chicago Blackhawks,2018-01-05,2017-18,21933,19717,1.112,12.1,L
+Attendance above listed capacity,Blackhawks_2018-01-07_1,Chicago Blackhawks,2018-01-07,2017-18,21901,19717,1.111,32,W
+Attendance above listed capacity,Blackhawks_2018-01-10_1,Chicago Blackhawks,2018-01-10,2017-18,21721,19717,1.102,52.3,L
+Attendance above listed capacity,Blackhawks_2018-01-12_1,Chicago Blackhawks,2018-01-12,2017-18,21588,19717,1.095,26.1,W
+Attendance above listed capacity,Blackhawks_2018-01-14_1,Chicago Blackhawks,2018-01-14,2017-18,21830,19717,1.107,21.9,L
+Attendance above listed capacity,Blackhawks_2018-01-20_1,Chicago Blackhawks,2018-01-20,2017-18,21882,19717,1.11,46.4,L
+Attendance above listed capacity,Blackhawks_2018-01-22_1,Chicago Blackhawks,2018-01-22,2017-18,21662,19717,1.099,54.4,L
+Attendance above listed capacity,Blackhawks_2018-01-24_1,Chicago Blackhawks,2018-01-24,2017-18,21563,19717,1.094,31.7,L
+Attendance above listed capacity,Blackhawks_2018-02-06_1,Chicago Blackhawks,2018-02-06,2017-18,21480,19717,1.089,20.5,L
+Attendance above listed capacity,Blackhawks_2018-02-08_1,Chicago Blackhawks,2018-02-08,2017-18,21422,19717,1.086,22.3,L
+Attendance above listed capacity,Blackhawks_2018-02-15_1,Chicago Blackhawks,2018-02-15,2017-18,21415,19717,1.086,41.2,L
+Attendance above listed capacity,Blackhawks_2018-02-17_1,Chicago Blackhawks,2018-02-17,2017-18,22066,19717,1.119,33.9,W
+Attendance above listed capacity,Blackhawks_2018-02-19_1,Chicago Blackhawks,2018-02-19,2017-18,21339,19717,1.082,58,L
+Attendance above listed capacity,Blackhawks_2018-02-21_1,Chicago Blackhawks,2018-02-21,2017-18,21532,19717,1.092,33.4,W
+Attendance above listed capacity,Blackhawks_2018-02-23_1,Chicago Blackhawks,2018-02-23,2017-18,21906,19717,1.111,44.3,W
+Attendance above listed capacity,Blackhawks_2018-03-06_1,Chicago Blackhawks,2018-03-06,2017-18,21508,19717,1.091,40.5,W
+Attendance above listed capacity,Blackhawks_2018-03-08_1,Chicago Blackhawks,2018-03-08,2017-18,21681,19717,1.1,34.4,L
+Attendance above listed capacity,Blackhawks_2018-03-11_1,Chicago Blackhawks,2018-03-11,2017-18,21819,19717,1.107,35.2,W
+Attendance above listed capacity,Blackhawks_2018-03-18_1,Chicago Blackhawks,2018-03-18,2017-18,21687,19717,1.1,51.5,L
+Attendance above listed capacity,Blackhawks_2018-03-20_1,Chicago Blackhawks,2018-03-20,2017-18,21633,19717,1.097,33.6,L
+Attendance above listed capacity,Blackhawks_2018-03-22_1,Chicago Blackhawks,2018-03-22,2017-18,21526,19717,1.092,39.5,L
+Attendance above listed capacity,Blackhawks_2018-03-26_1,Chicago Blackhawks,2018-03-26,2017-18,21712,19717,1.101,51.7,L
+Attendance above listed capacity,Blackhawks_2018-03-29_1,Chicago Blackhawks,2018-03-29,2017-18,21839,19717,1.108,45.9,W
+Attendance above listed capacity,Blackhawks_2018-04-06_1,Chicago Blackhawks,2018-04-06,2017-18,22218,19717,1.127,37.1,L
+Attendance above listed capacity,Blackhawks_2018-10-07_1,Chicago Blackhawks,2018-10-07,2018-19,21812,19717,1.106,65.8,L
+Attendance above listed capacity,Blackhawks_2018-10-13_1,Chicago Blackhawks,2018-10-13,2018-19,21634,19717,1.097,51.4,W
+Attendance above listed capacity,Blackhawks_2018-10-18_1,Chicago Blackhawks,2018-10-18,2018-19,21210,19717,1.076,55,L
+Attendance above listed capacity,Blackhawks_2018-10-21_1,Chicago Blackhawks,2018-10-21,2018-19,21012,19717,1.066,47.7,L
+Attendance above listed capacity,Blackhawks_2018-10-23_1,Chicago Blackhawks,2018-10-23,2018-19,20900,19717,1.06,50.1,W
+Attendance above listed capacity,Blackhawks_2018-10-25_1,Chicago Blackhawks,2018-10-25,2018-19,21280,19717,1.079,48.8,W
+Attendance above listed capacity,Blackhawks_2018-10-28_1,Chicago Blackhawks,2018-10-28,2018-19,20987,19717,1.064,52.3,L
+Attendance above listed capacity,Blackhawks_2018-11-08_1,Chicago Blackhawks,2018-11-08,2018-19,21331,19717,1.082,39.5,L
+Attendance above listed capacity,Blackhawks_2018-11-14_1,Chicago Blackhawks,2018-11-14,2018-19,21401,19717,1.085,32.5,W
+Attendance above listed capacity,Blackhawks_2018-11-16_1,Chicago Blackhawks,2018-11-16,2018-19,21227,19717,1.077,42,L
+Attendance above listed capacity,Blackhawks_2018-11-18_1,Chicago Blackhawks,2018-11-18,2018-19,21373,19717,1.084,36.1,W
+Attendance above listed capacity,Blackhawks_2018-11-27_1,Chicago Blackhawks,2018-11-27,2018-19,21460,19717,1.088,23.1,L
+Attendance above listed capacity,Blackhawks_2018-12-02_1,Chicago Blackhawks,2018-12-02,2018-19,21074,19717,1.069,48,L
+Attendance above listed capacity,Blackhawks_2018-12-09_1,Chicago Blackhawks,2018-12-09,2018-19,21057,19717,1.068,31.8,L
+Attendance above listed capacity,Blackhawks_2018-12-12_1,Chicago Blackhawks,2018-12-12,2018-19,21232,19717,1.077,41.7,W
+Attendance above listed capacity,Blackhawks_2018-12-14_1,Chicago Blackhawks,2018-12-14,2018-19,21235,19717,1.077,40.6,L
+Attendance above listed capacity,Blackhawks_2018-12-16_1,Chicago Blackhawks,2018-12-16,2018-19,21237,19717,1.077,48.2,L
+Attendance above listed capacity,Blackhawks_2018-12-18_1,Chicago Blackhawks,2018-12-18,2018-19,21223,19717,1.076,42.2,W
+Attendance above listed capacity,Blackhawks_2018-12-23_1,Chicago Blackhawks,2018-12-23,2018-19,21789,19717,1.105,38.7,L
+Attendance above listed capacity,Blackhawks_2018-12-27_1,Chicago Blackhawks,2018-12-27,2018-19,21735,19717,1.102,50.7,W
+Attendance above listed capacity,Blackhawks_2019-01-01_1,Chicago Blackhawks,2019-01-01,2018-19,76126,19717,3.861,34.3,L
+Attendance above listed capacity,Blackhawks_2019-01-07_1,Chicago Blackhawks,2019-01-07,2018-19,21036,19717,1.067,53,L
+Attendance above listed capacity,Blackhawks_2019-01-09_1,Chicago Blackhawks,2019-01-09,2018-19,21255,19717,1.078,24.2,L
+Attendance above listed capacity,Blackhawks_2019-01-12_1,Chicago Blackhawks,2019-01-12,2018-19,21760,19717,1.104,30.8,L
+Attendance above listed capacity,Blackhawks_2019-01-20_1,Chicago Blackhawks,2019-01-20,2018-19,21316,19717,1.081,16.7,W
+Attendance above listed capacity,Blackhawks_2019-01-22_1,Chicago Blackhawks,2019-01-22,2018-19,21330,19717,1.082,34.7,W
+Attendance above listed capacity,Blackhawks_2019-02-07_1,Chicago Blackhawks,2019-02-07,2018-19,21540,19717,1.092,51.5,W
+Attendance above listed capacity,Blackhawks_2019-02-10_1,Chicago Blackhawks,2019-02-10,2018-19,21941,19717,1.113,29.2,W
+Attendance above listed capacity,Blackhawks_2019-02-14_1,Chicago Blackhawks,2019-02-14,2018-19,21038,19717,1.067,49.8,W
+Attendance above listed capacity,Blackhawks_2019-02-16_1,Chicago Blackhawks,2019-02-16,2018-19,22196,19717,1.126,29.7,L
+Attendance above listed capacity,Blackhawks_2019-02-18_1,Chicago Blackhawks,2019-02-18,2018-19,21338,19717,1.082,27.5,W
+Attendance above listed capacity,Blackhawks_2019-02-22_1,Chicago Blackhawks,2019-02-22,2018-19,21653,19717,1.098,34.1,L
+Attendance above listed capacity,Blackhawks_2019-02-24_1,Chicago Blackhawks,2019-02-24,2018-19,21474,19717,1.089,49.7,L
+Attendance above listed capacity,Blackhawks_2019-03-07_1,Chicago Blackhawks,2019-03-07,2018-19,21500,19717,1.09,25.7,W
+Attendance above listed capacity,Blackhawks_2019-03-11_1,Chicago Blackhawks,2019-03-11,2018-19,21574,19717,1.094,43.2,W
+Attendance above listed capacity,Blackhawks_2019-03-18_1,Chicago Blackhawks,2019-03-18,2018-19,21496,19717,1.09,41.6,L
+Attendance above listed capacity,Blackhawks_2019-03-21_1,Chicago Blackhawks,2019-03-21,2018-19,21484,19717,1.09,45.9,L
+Attendance above listed capacity,Blackhawks_2019-03-24_1,Chicago Blackhawks,2019-03-24,2018-19,21410,19717,1.086,46.7,W
+Attendance above listed capacity,Blackhawks_2019-04-01_1,Chicago Blackhawks,2019-04-01,2018-19,21314,19717,1.081,48.7,L
+Attendance above listed capacity,Blackhawks_2019-04-03_1,Chicago Blackhawks,2019-04-03,2018-19,21482,19717,1.09,57.5,W
+Attendance above listed capacity,Blackhawks_2019-04-05_1,Chicago Blackhawks,2019-04-05,2018-19,21626,19717,1.097,49.9,W
+Attendance above listed capacity,Blackhawks_2019-10-10_1,Chicago Blackhawks,2019-10-10,2019-20,21455,19717,1.088,69.3,L
+Attendance above listed capacity,Blackhawks_2019-10-12_1,Chicago Blackhawks,2019-10-12,2019-20,21340,19717,1.082,53.4,L
+Attendance above listed capacity,Blackhawks_2019-10-14_1,Chicago Blackhawks,2019-10-14,2019-20,21260,19717,1.078,52.3,W
+Attendance above listed capacity,Blackhawks_2019-10-18_1,Chicago Blackhawks,2019-10-18,2019-20,21518,19717,1.091,57.4,W
+Attendance above listed capacity,Blackhawks_2019-10-20_1,Chicago Blackhawks,2019-10-20,2019-20,21187,19717,1.075,55.1,L
+Attendance above listed capacity,Blackhawks_2019-10-22_1,Chicago Blackhawks,2019-10-22,2019-20,21172,19717,1.074,51.1,L
+Attendance above listed capacity,Blackhawks_2019-10-24_1,Chicago Blackhawks,2019-10-24,2019-20,21315,19717,1.081,50.4,L
+Attendance above listed capacity,Blackhawks_2019-10-27_1,Chicago Blackhawks,2019-10-27,2019-20,21334,19717,1.082,57.5,W
+Attendance above listed capacity,Blackhawks_2019-11-07_1,Chicago Blackhawks,2019-11-07,2019-20,21418,19717,1.086,32.5,W
+Attendance above listed capacity,Blackhawks_2019-11-10_1,Chicago Blackhawks,2019-11-10,2019-20,21598,19717,1.095,41.1,W
+Attendance above listed capacity,Blackhawks_2019-11-17_1,Chicago Blackhawks,2019-11-17,2019-20,21334,19717,1.082,40.3,W
+Attendance above listed capacity,Blackhawks_2019-11-19_1,Chicago Blackhawks,2019-11-19,2019-20,21325,19717,1.082,40.5,L
+Attendance above listed capacity,Blackhawks_2019-11-21_1,Chicago Blackhawks,2019-11-21,2019-20,21336,19717,1.082,55.6,L
+Attendance above listed capacity,Blackhawks_2019-11-26_1,Chicago Blackhawks,2019-11-26,2019-20,21210,19717,1.076,51.8,W
+Attendance above listed capacity,Blackhawks_2019-11-29_1,Chicago Blackhawks,2019-11-29,2019-20,21822,19717,1.107,38.4,L
+Attendance above listed capacity,Blackhawks_2019-12-02_1,Chicago Blackhawks,2019-12-02,2019-20,21204,19717,1.075,35.8,L
+Attendance above listed capacity,Blackhawks_2019-12-08_1,Chicago Blackhawks,2019-12-08,2019-20,21232,19717,1.077,46.6,L
+Attendance above listed capacity,Blackhawks_2019-12-15_1,Chicago Blackhawks,2019-12-15,2019-20,21513,19717,1.091,28.1,W
+Attendance above listed capacity,Blackhawks_2019-12-18_1,Chicago Blackhawks,2019-12-18,2019-20,21481,19717,1.089,27.4,L
+Attendance above listed capacity,Blackhawks_2019-12-23_1,Chicago Blackhawks,2019-12-23,2019-20,21559,19717,1.093,50.6,L
+Attendance above listed capacity,Blackhawks_2019-12-27_1,Chicago Blackhawks,2019-12-27,2019-20,21747,19717,1.103,41.8,W
+Attendance above listed capacity,Blackhawks_2020-01-05_1,Chicago Blackhawks,2020-01-05,2019-20,21493,19717,1.09,45,W
+Attendance above listed capacity,Blackhawks_2020-01-07_1,Chicago Blackhawks,2020-01-07,2019-20,21274,19717,1.079,40.7,L
+Attendance above listed capacity,Blackhawks_2020-01-09_1,Chicago Blackhawks,2020-01-09,2019-20,21440,19717,1.087,48.4,L
+Attendance above listed capacity,Blackhawks_2020-01-11_1,Chicago Blackhawks,2020-01-11,2019-20,21548,19717,1.093,37,W
+Attendance above listed capacity,Blackhawks_2020-01-19_1,Chicago Blackhawks,2020-01-19,2019-20,21487,19717,1.09,21.1,W
+Attendance above listed capacity,Blackhawks_2020-01-21_1,Chicago Blackhawks,2020-01-21,2019-20,21559,19717,1.093,31.8,L
+Attendance above listed capacity,Blackhawks_2020-02-05_1,Chicago Blackhawks,2020-02-05,2019-20,21472,19717,1.089,29.5,L
+Attendance above listed capacity,Blackhawks_2020-02-19_1,Chicago Blackhawks,2020-02-19,2019-20,21573,19717,1.094,26.4,L
+Attendance above listed capacity,Blackhawks_2020-02-21_1,Chicago Blackhawks,2020-02-21,2019-20,21878,19717,1.11,38,W
+Attendance above listed capacity,Blackhawks_2020-03-03_1,Chicago Blackhawks,2020-03-03,2019-20,21345,19717,1.083,49.2,W
+Attendance above listed capacity,Blackhawks_2020-03-05_1,Chicago Blackhawks,2020-03-05,2019-20,21481,19717,1.089,51.5,W
+Attendance above listed capacity,Blackhawks_2020-03-08_1,Chicago Blackhawks,2020-03-08,2019-20,21815,19717,1.106,59.9,L
+Attendance above listed capacity,Blackhawks_2020-03-11_1,Chicago Blackhawks,2020-03-11,2019-20,21275,19717,1.079,47.7,W
+Attendance above listed capacity,Blackhawks_2021-10-19_1,Chicago Blackhawks,2021-10-19,2021-22,20279,19717,1.029,67.8,L
+Attendance above listed capacity,Blackhawks_2021-10-21_1,Chicago Blackhawks,2021-10-21,2021-22,20490,19717,1.039,62.3,L
+Attendance above listed capacity,Blackhawks_2022-02-18_1,Chicago Blackhawks,2022-02-18,2021-22,19845,19717,1.006,30.4,L
+Attendance above listed capacity,Blackhawks_2022-04-03_1,Chicago Blackhawks,2022-04-03,2021-22,19869,19717,1.008,43.7,L
+Attendance above listed capacity,Blackhawks_2022-11-20_1,Chicago Blackhawks,2022-11-20,2022-23,21182,19717,1.074,32.7,L
+Attendance above listed capacity,Blackhawks_2023-01-14_1,Chicago Blackhawks,2023-01-14,2022-23,20075,19717,1.018,32.5,L
+Attendance above listed capacity,Blackhawks_2023-02-19_1,Chicago Blackhawks,2023-02-19,2022-23,20979,19717,1.064,50.8,W
+Attendance above listed capacity,Blackhawks_2023-03-14_1,Chicago Blackhawks,2023-03-14,2022-23,20188,19717,1.024,32.2,W
+Attendance above listed capacity,Blackhawks_2023-04-13_1,Chicago Blackhawks,2023-04-13,2022-23,20219,19717,1.025,78.4,L
+Attendance above listed capacity,Blackhawks_2023-10-21_1,Chicago Blackhawks,2023-10-21,2023-24,19867,19717,1.008,63.8,L
+Attendance above listed capacity,Blackhawks_2023-11-24_1,Chicago Blackhawks,2023-11-24,2023-24,20238,19717,1.026,38.5,W
+Attendance above listed capacity,Blackhawks_2023-12-19_1,Chicago Blackhawks,2023-12-19,2023-24,19719,19717,1,32.7,W
+Attendance above listed capacity,Blackhawks_2023-12-22_1,Chicago Blackhawks,2023-12-22,2023-24,20340,19717,1.032,46.7,L
+Attendance above listed capacity,Blackhawks_2023-12-27_1,Chicago Blackhawks,2023-12-27,2023-24,20540,19717,1.042,40.7,W
+Attendance above listed capacity,Blackhawks_2024-01-07_1,Chicago Blackhawks,2024-01-07,2023-24,19907,19717,1.01,34.7,W
+Attendance above listed capacity,Blackhawks_2024-01-09_1,Chicago Blackhawks,2024-01-09,2023-24,19756,19717,1.002,36.3,L
+Attendance above listed capacity,Blackhawks_2024-02-09_1,Chicago Blackhawks,2024-02-09,2023-24,19995,19717,1.014,55.1,L
+Attendance above listed capacity,Blackhawks_2024-02-25_1,Chicago Blackhawks,2024-02-25,2023-24,21141,19717,1.072,57.3,L
+Attendance above listed capacity,Blackhawks_2024-11-06_1,Chicago Blackhawks,2024-11-06,2024-25,19984,19717,1.014,57.7,L
+Attendance above listed capacity,Blackhawks_2024-12-29_1,Chicago Blackhawks,2024-12-29,2024-25,20627,19717,1.046,43,L
+Attendance above listed capacity,Blackhawks_2024-12-31_1,Chicago Blackhawks,2024-12-31,2024-25,40933,19717,2.076,40.4,L
+Attendance above listed capacity,Blackhawks_2025-03-23_1,Chicago Blackhawks,2025-03-23,2024-25,20125,19717,1.021,48.4,W
+Attendance above listed capacity,Blackhawks_2025-04-06_1,Chicago Blackhawks,2025-04-06,2024-25,20487,19717,1.039,43.1,W
+Attendance above listed capacity,Blackhawks_2025-04-12_1,Chicago Blackhawks,2025-04-12,2024-25,20634,19717,1.047,54.2,L
+Attendance above listed capacity,Blackhawks_2025-11-15_1,Chicago Blackhawks,2025-11-15,2025-26,20489,19717,1.039,67.7,W
+Attendance above listed capacity,Blackhawks_2025-11-23_1,Chicago Blackhawks,2025-11-23,2025-26,20441,19717,1.037,52.6,L
+Attendance above listed capacity,Blackhawks_2025-11-28_1,Chicago Blackhawks,2025-11-28,2025-26,19755,19717,1.002,31.8,L
+Attendance above listed capacity,Blackhawks_2025-11-30_1,Chicago Blackhawks,2025-11-30,2025-26,19912,19717,1.01,33.4,W
+Attendance above listed capacity,Blackhawks_2025-12-13_1,Chicago Blackhawks,2025-12-13,2025-26,20751,19717,1.052,25.9,L
+Attendance above listed capacity,Blackhawks_2025-12-23_1,Chicago Blackhawks,2025-12-23,2025-26,20256,19717,1.027,49.7,L
+Attendance above listed capacity,Blackhawks_2025-12-28_1,Chicago Blackhawks,2025-12-28,2025-26,20173,19717,1.023,52.4,L
+Attendance above listed capacity,Blackhawks_2026-01-09_1,Chicago Blackhawks,2026-01-09,2025-26,19917,19717,1.01,60,L
+Attendance above listed capacity,Blackhawks_2026-01-17_1,Chicago Blackhawks,2026-01-17,2025-26,20388,19717,1.034,24,L
+Attendance above listed capacity,Blackhawks_2026-01-19_1,Chicago Blackhawks,2026-01-19,2025-26,19894,19717,1.009,18.9,W
+Attendance above listed capacity,Blackhawks_2026-01-30_1,Chicago Blackhawks,2026-01-30,2025-26,20247,19717,1.027,20.4,L
+Attendance above listed capacity,Blackhawks_2026-02-02_1,Chicago Blackhawks,2026-02-02,2025-26,20130,19717,1.021,27.5,W
+Attendance above listed capacity,Blackhawks_2026-03-06_1,Chicago Blackhawks,2026-03-06,2025-26,20580,19717,1.044,67.8,L
+Attendance above listed capacity,Blackhawks_2026-03-17_1,Chicago Blackhawks,2026-03-17,2025-26,20668,19717,1.048,24.4,L
+Attendance above listed capacity,Blackhawks_2026-03-20_1,Chicago Blackhawks,2026-03-20,2025-26,20539,19717,1.042,67.5,L
+Attendance above listed capacity,Blackhawks_2026-03-22_1,Chicago Blackhawks,2026-03-22,2025-26,20553,19717,1.042,65.2,L
+Attendance above listed capacity,Blackhawks_2026-04-11_1,Chicago Blackhawks,2026-04-11,2025-26,20761,19717,1.053,53.6,L
+Attendance above listed capacity,Blackhawks_2026-04-15_1,Chicago Blackhawks,2026-04-15,2025-26,20397,19717,1.034,70.1,W
+Attendance above listed capacity,Blackhawks_2026-10-06_1,Chicago Blackhawks,2026-10-06,2026-27,20270,19717,1.028,71.2,W
+Attendance above listed capacity,Blackhawks_2026-11-17_1,Chicago Blackhawks,2026-11-17,2026-27,19988,19717,1.014,53.9,W
+Attendance above listed capacity,Blackhawks_2026-11-27_1,Chicago Blackhawks,2026-11-27,2026-27,20302,19717,1.03,45.5,W
+Attendance above listed capacity,Bulls_2015-10-27_1,Chicago Bulls,2015-10-27,2015-16,21957,20917,1.05,56.7,W
+Attendance above listed capacity,Bulls_2015-11-01_1,Chicago Bulls,2015-11-01,2015-16,21585,20917,1.032,62,W
+Attendance above listed capacity,Bulls_2015-11-05_1,Chicago Bulls,2015-11-05,2015-16,21861,20917,1.045,68,W
+Attendance above listed capacity,Bulls_2015-11-07_1,Chicago Bulls,2015-11-07,2015-16,21988,20917,1.051,51.6,L
+Attendance above listed capacity,Bulls_2015-11-13_1,Chicago Bulls,2015-11-13,2015-16,21749,20917,1.04,46.2,W
+Attendance above listed capacity,Bulls_2015-11-16_1,Chicago Bulls,2015-11-16,2015-16,21660,20917,1.036,56.6,W
+Attendance above listed capacity,Bulls_2015-11-30_1,Chicago Bulls,2015-11-30,2015-16,21909,20917,1.047,44.3,W
+Attendance above listed capacity,Bulls_2015-12-02_1,Chicago Bulls,2015-12-02,2015-16,21349,20917,1.021,38.1,W
+Attendance above listed capacity,Bulls_2015-12-05_1,Chicago Bulls,2015-12-05,2015-16,21770,20917,1.041,41.4,L
+Attendance above listed capacity,Bulls_2015-12-07_1,Chicago Bulls,2015-12-07,2015-16,21337,20917,1.02,39.3,L
+Attendance above listed capacity,Bulls_2015-12-10_1,Chicago Bulls,2015-12-10,2015-16,21491,20917,1.027,56.4,W
+Attendance above listed capacity,Bulls_2015-12-12_1,Chicago Bulls,2015-12-12,2015-16,21605,20917,1.033,58.1,W
+Attendance above listed capacity,Bulls_2015-12-14_1,Chicago Bulls,2015-12-14,2015-16,21166,20917,1.012,59.1,W
+Attendance above listed capacity,Bulls_2015-12-16_1,Chicago Bulls,2015-12-16,2015-16,21032,20917,1.005,53.4,W
+Attendance above listed capacity,Bulls_2015-12-18_1,Chicago Bulls,2015-12-18,2015-16,21534,20917,1.029,31,L
+Attendance above listed capacity,Bulls_2015-12-21_1,Chicago Bulls,2015-12-21,2015-16,21825,20917,1.043,49.6,L
+Attendance above listed capacity,Bulls_2015-12-28_1,Chicago Bulls,2015-12-28,2015-16,21898,20917,1.047,43.8,W
+Attendance above listed capacity,Bulls_2015-12-30_1,Chicago Bulls,2015-12-30,2015-16,22206,20917,1.062,31,W
+Attendance above listed capacity,Bulls_2016-01-01_1,Chicago Bulls,2016-01-01,2015-16,22443,20917,1.073,30.3,W
+Attendance above listed capacity,Bulls_2016-01-05_1,Chicago Bulls,2016-01-05,2015-16,21686,20917,1.037,34.3,W
+Attendance above listed capacity,Bulls_2016-01-07_1,Chicago Bulls,2016-01-07,2015-16,21497,20917,1.028,39.6,W
+Attendance above listed capacity,Bulls_2016-01-11_1,Chicago Bulls,2016-01-11,2015-16,21409,20917,1.024,26.3,L
+Attendance above listed capacity,Bulls_2016-01-15_1,Chicago Bulls,2016-01-15,2015-16,22056,20917,1.054,41.2,L
+Attendance above listed capacity,Bulls_2016-01-20_1,Chicago Bulls,2016-01-20,2015-16,23152,20917,1.107,22.6,L
+Attendance above listed capacity,Bulls_2016-01-25_1,Chicago Bulls,2016-01-25,2015-16,21720,20917,1.038,41.9,L
+Attendance above listed capacity,Bulls_2016-02-10_1,Chicago Bulls,2016-02-10,2015-16,21709,20917,1.038,19,L
+Attendance above listed capacity,Bulls_2016-02-19_1,Chicago Bulls,2016-02-19,2015-16,21849,20917,1.045,59.8,W
+Attendance above listed capacity,Bulls_2016-02-21_1,Chicago Bulls,2016-02-21,2015-16,23143,20917,1.106,38.6,W
+Attendance above listed capacity,Bulls_2016-02-24_1,Chicago Bulls,2016-02-24,2015-16,21560,20917,1.031,34.4,W
+Attendance above listed capacity,Bulls_2016-02-27_1,Chicago Bulls,2016-02-27,2015-16,21962,20917,1.05,51.1,L
+Attendance above listed capacity,Bulls_2016-03-05_1,Chicago Bulls,2016-03-05,2015-16,22203,20917,1.061,38.4,W
+Attendance above listed capacity,Bulls_2016-03-07_1,Chicago Bulls,2016-03-07,2015-16,21672,20917,1.036,55.2,W
+Attendance above listed capacity,Bulls_2016-03-11_1,Chicago Bulls,2016-03-11,2015-16,22067,20917,1.055,45.6,L
+Attendance above listed capacity,Bulls_2016-03-17_1,Chicago Bulls,2016-03-17,2015-16,21513,20917,1.028,52.3,W
+Attendance above listed capacity,Bulls_2016-03-19_1,Chicago Bulls,2016-03-19,2015-16,21856,20917,1.045,40.8,W
+Attendance above listed capacity,Bulls_2016-03-21_1,Chicago Bulls,2016-03-21,2015-16,21531,20917,1.029,43.6,W
+Attendance above listed capacity,Bulls_2016-03-23_1,Chicago Bulls,2016-03-23,2015-16,21788,20917,1.042,43.6,L
+Attendance above listed capacity,Bulls_2016-03-28_1,Chicago Bulls,2016-03-28,2015-16,21761,20917,1.04,46.1,L
+Attendance above listed capacity,Bulls_2016-04-02_1,Chicago Bulls,2016-04-02,2015-16,22197,20917,1.061,40.3,L
+Attendance above listed capacity,Bulls_2016-04-09_1,Chicago Bulls,2016-04-09,2015-16,22186,20917,1.061,33.7,W
+Attendance above listed capacity,Bulls_2016-04-13_1,Chicago Bulls,2016-04-13,2015-16,21777,20917,1.041,49.9,W
+Attendance above listed capacity,Bulls_2016-10-27_1,Chicago Bulls,2016-10-27,2016-17,21501,20917,1.028,51.2,W
+Attendance above listed capacity,Bulls_2016-10-29_1,Chicago Bulls,2016-10-29,2016-17,21373,20917,1.022,70.5,W
+Attendance above listed capacity,Bulls_2016-11-04_1,Chicago Bulls,2016-11-04,2016-17,22376,20917,1.07,58.7,L
+Attendance above listed capacity,Bulls_2016-11-07_1,Chicago Bulls,2016-11-07,2016-17,21320,20917,1.019,62.8,W
+Attendance above listed capacity,Bulls_2016-11-12_1,Chicago Bulls,2016-11-12,2016-17,21962,20917,1.05,50.6,W
+Attendance above listed capacity,Bulls_2016-11-30_1,Chicago Bulls,2016-11-30,2016-17,21773,20917,1.041,45.3,L
+Attendance above listed capacity,Bulls_2016-12-02_1,Chicago Bulls,2016-12-02,2016-17,21775,20917,1.041,39.8,W
+Attendance above listed capacity,Bulls_2016-12-05_1,Chicago Bulls,2016-12-05,2016-17,21351,20917,1.021,35.1,L
+Attendance above listed capacity,Bulls_2016-12-08_1,Chicago Bulls,2016-12-08,2016-17,21489,20917,1.027,25,W
+Attendance above listed capacity,Bulls_2016-12-10_1,Chicago Bulls,2016-12-10,2016-17,21450,20917,1.025,25.1,W
+Attendance above listed capacity,Bulls_2016-12-13_1,Chicago Bulls,2016-12-13,2016-17,21146,20917,1.011,21.2,L
+Attendance above listed capacity,Bulls_2016-12-16_1,Chicago Bulls,2016-12-16,2016-17,21324,20917,1.019,24.5,L
+Attendance above listed capacity,Bulls_2016-12-19_1,Chicago Bulls,2016-12-19,2016-17,21400,20917,1.023,14.5,W
+Attendance above listed capacity,Bulls_2016-12-21_1,Chicago Bulls,2016-12-21,2016-17,21358,20917,1.021,35.5,L
+Attendance above listed capacity,Bulls_2016-12-26_1,Chicago Bulls,2016-12-26,2016-17,21922,20917,1.048,58.2,W
+Attendance above listed capacity,Bulls_2016-12-28_1,Chicago Bulls,2016-12-28,2016-17,21957,20917,1.05,43.1,W
+Attendance above listed capacity,Bulls_2016-12-31_1,Chicago Bulls,2016-12-31,2016-17,21838,20917,1.044,39.4,L
+Attendance above listed capacity,Bulls_2017-01-02_1,Chicago Bulls,2017-01-02,2016-17,21612,20917,1.033,39.8,W
+Attendance above listed capacity,Bulls_2017-01-07_1,Chicago Bulls,2017-01-07,2016-17,21195,20917,1.013,19.7,W
+Attendance above listed capacity,Bulls_2017-01-09_1,Chicago Bulls,2017-01-09,2016-17,21923,20917,1.048,33.2,L
+Attendance above listed capacity,Bulls_2017-01-14_1,Chicago Bulls,2017-01-14,2016-17,21916,20917,1.048,33.7,W
+Attendance above listed capacity,Bulls_2017-01-17_1,Chicago Bulls,2017-01-17,2016-17,21294,20917,1.018,42.5,L
+Attendance above listed capacity,Bulls_2017-01-21_1,Chicago Bulls,2017-01-21,2016-17,21606,20917,1.033,60.1,W
+Attendance above listed capacity,Bulls_2017-01-25_1,Chicago Bulls,2017-01-25,2016-17,21445,20917,1.025,46.3,L
+Attendance above listed capacity,Bulls_2017-01-27_1,Chicago Bulls,2017-01-27,2016-17,22082,20917,1.056,29.8,L
+Attendance above listed capacity,Bulls_2017-01-29_1,Chicago Bulls,2017-01-29,2016-17,21606,20917,1.033,28.9,W
+Attendance above listed capacity,Bulls_2017-02-14_1,Chicago Bulls,2017-02-14,2016-17,21220,20917,1.014,49.7,W
+Attendance above listed capacity,Bulls_2017-02-16_1,Chicago Bulls,2017-02-16,2016-17,21866,20917,1.045,40.9,W
+Attendance above listed capacity,Bulls_2017-02-24_1,Chicago Bulls,2017-02-24,2016-17,21641,20917,1.035,41.4,W
+Attendance above listed capacity,Bulls_2017-02-28_1,Chicago Bulls,2017-02-28,2016-17,21015,20917,1.005,59.4,L
+Attendance above listed capacity,Bulls_2017-03-02_1,Chicago Bulls,2017-03-02,2016-17,22253,20917,1.064,34.3,W
+Attendance above listed capacity,Bulls_2017-03-04_1,Chicago Bulls,2017-03-04,2016-17,22807,20917,1.09,41.3,L
+Attendance above listed capacity,Bulls_2017-03-10_1,Chicago Bulls,2017-03-10,2016-17,21995,20917,1.052,34.6,L
+Attendance above listed capacity,Bulls_2017-03-15_1,Chicago Bulls,2017-03-15,2016-17,21583,20917,1.032,28.5,L
+Attendance above listed capacity,Bulls_2017-03-18_1,Chicago Bulls,2017-03-18,2016-17,21953,20917,1.05,45.1,W
+Attendance above listed capacity,Bulls_2017-03-22_1,Chicago Bulls,2017-03-22,2016-17,21503,20917,1.028,30.8,W
+Attendance above listed capacity,Bulls_2017-03-24_1,Chicago Bulls,2017-03-24,2016-17,21558,20917,1.031,75.4,L
+Attendance above listed capacity,Bulls_2017-03-30_1,Chicago Bulls,2017-03-30,2016-17,22282,20917,1.065,43.6,W
+Attendance above listed capacity,Bulls_2017-04-01_1,Chicago Bulls,2017-04-01,2016-17,22019,20917,1.053,49.7,W
+Attendance above listed capacity,Bulls_2017-04-10_1,Chicago Bulls,2017-04-10,2016-17,21545,20917,1.03,74.3,W
+Attendance above listed capacity,Bulls_2017-04-12_1,Chicago Bulls,2017-04-12,2016-17,21648,20917,1.035,49.2,W
+Attendance above listed capacity,Bulls_2017-10-21_1,Chicago Bulls,2017-10-21,2017-18,21640,20917,1.035,71.7,L
+Attendance above listed capacity,Bulls_2017-10-26_1,Chicago Bulls,2017-10-26,2017-18,21104,20917,1.009,57.8,W
+Attendance above listed capacity,Bulls_2017-10-28_1,Chicago Bulls,2017-10-28,2017-18,21706,20917,1.038,41.1,L
+Attendance above listed capacity,Bulls_2017-11-04_1,Chicago Bulls,2017-11-04,2017-18,21254,20917,1.016,49.8,L
+Attendance above listed capacity,Bulls_2017-11-10_1,Chicago Bulls,2017-11-10,2017-18,22416,20917,1.072,31.2,L
+Attendance above listed capacity,Bulls_2017-11-26_1,Chicago Bulls,2017-11-26,2017-18,20928,20917,1.001,46.7,L
+Attendance above listed capacity,Bulls_2017-12-04_1,Chicago Bulls,2017-12-04,2017-18,21323,20917,1.019,61,L
+Attendance above listed capacity,Bulls_2017-12-27_1,Chicago Bulls,2017-12-27,2017-18,21883,20917,1.046,10.1,W
+Attendance above listed capacity,Bulls_2017-12-29_1,Chicago Bulls,2017-12-29,2017-18,21178,20917,1.012,15.8,W
+Attendance above listed capacity,Bulls_2018-01-13_1,Chicago Bulls,2018-01-13,2017-18,21613,20917,1.033,18.1,W
+Attendance above listed capacity,Bulls_2018-01-17_1,Chicago Bulls,2018-01-17,2017-18,21372,20917,1.022,16.5,L
+Attendance above listed capacity,Bulls_2018-01-26_1,Chicago Bulls,2018-01-26,2017-18,21827,20917,1.044,51.4,L
+Attendance above listed capacity,Bulls_2018-01-28_1,Chicago Bulls,2018-01-28,2017-18,21630,20917,1.034,37.5,L
+Attendance above listed capacity,Bulls_2018-02-09_1,Chicago Bulls,2018-02-09,2017-18,21558,20917,1.031,28.7,W
+Attendance above listed capacity,Bulls_2018-02-10_1,Chicago Bulls,2018-02-10,2017-18,21112,20917,1.009,24.5,L
+Attendance above listed capacity,Bulls_2018-02-14_1,Chicago Bulls,2018-02-14,2017-18,21006,20917,1.004,39.8,L
+Attendance above listed capacity,Bulls_2018-02-22_1,Chicago Bulls,2018-02-22,2017-18,21312,20917,1.019,37,L
+Attendance above listed capacity,Bulls_2018-03-02_1,Chicago Bulls,2018-03-02,2017-18,21017,20917,1.005,40.2,W
+Attendance above listed capacity,Bulls_2018-03-05_1,Chicago Bulls,2018-03-05,2017-18,21286,20917,1.018,38.5,L
+Attendance above listed capacity,Bulls_2018-03-17_1,Chicago Bulls,2018-03-17,2017-18,22983,20917,1.099,39.2,L
+Attendance above listed capacity,Bulls_2018-03-23_1,Chicago Bulls,2018-03-23,2017-18,21698,20917,1.037,37.6,L
+Attendance above listed capacity,Bulls_2018-04-07_1,Chicago Bulls,2018-04-07,2017-18,21669,20917,1.036,36,L
+Attendance above listed capacity,Bulls_2018-04-11_1,Chicago Bulls,2018-04-11,2017-18,21342,20917,1.02,61.6,L
+Attendance above listed capacity,Bulls_2018-10-20_1,Chicago Bulls,2018-10-20,2018-19,21289,20917,1.018,52.6,L
+Attendance above listed capacity,Bulls_2018-10-29_1,Chicago Bulls,2018-10-29,2018-19,21076,20917,1.008,52.2,L
+Attendance above listed capacity,Bulls_2018-11-10_1,Chicago Bulls,2018-11-10,2018-19,21506,20917,1.028,31.8,W
+Attendance above listed capacity,Bulls_2018-11-17_1,Chicago Bulls,2018-11-17,2018-19,21263,20917,1.017,36.8,L
+Attendance above listed capacity,Bulls_2018-11-23_1,Chicago Bulls,2018-11-23,2018-19,20935,20917,1.001,50.3,L
+Attendance above listed capacity,Bulls_2018-12-08_1,Chicago Bulls,2018-12-08,2018-19,20923,20917,1,28.9,L
+Attendance above listed capacity,Bulls_2018-12-26_1,Chicago Bulls,2018-12-26,2018-19,21852,20917,1.045,42.1,L
+Attendance above listed capacity,Bulls_2019-01-04_1,Chicago Bulls,2019-01-04,2018-19,21284,20917,1.018,47.3,L
+Attendance above listed capacity,Bulls_2019-01-19_1,Chicago Bulls,2019-01-19,2018-19,20926,20917,1,29.3,L
+Attendance above listed capacity,Bulls_2019-02-23_1,Chicago Bulls,2019-02-23,2018-19,21295,20917,1.018,49.8,W
+Attendance above listed capacity,Bulls_2019-02-25_1,Chicago Bulls,2019-02-25,2018-19,20936,20917,1.001,25,L
+Attendance above listed capacity,Bulls_2019-03-08_1,Chicago Bulls,2019-03-08,2018-19,21048,20917,1.006,35.2,L
+Attendance above listed capacity,Bulls_2019-03-12_1,Chicago Bulls,2019-03-12,2018-19,21359,20917,1.021,51,L
+Attendance above listed capacity,Bulls_2019-03-30_1,Chicago Bulls,2019-03-30,2018-19,21238,20917,1.015,41.9,L
+Attendance above listed capacity,Bulls_2019-04-06_1,Chicago Bulls,2019-04-06,2018-19,21059,20917,1.007,55.1,L
+Attendance above listed capacity,Bulls_2019-04-09_1,Chicago Bulls,2019-04-09,2018-19,21350,20917,1.021,63.3,L
+Attendance above listed capacity,Bulls_2019-10-26_1,Chicago Bulls,2019-10-26,2019-20,21498,20917,1.028,49.9,L
+Attendance above listed capacity,Bulls_2019-11-05_1,Chicago Bulls,2019-11-05,2019-20,21193,20917,1.013,41.6,L
+Attendance above listed capacity,Bulls_2019-12-28_1,Chicago Bulls,2019-12-28,2019-20,21496,20917,1.028,49.1,W
+Attendance above listed capacity,Bulls_2019-12-30_1,Chicago Bulls,2019-12-30,2019-20,21954,20917,1.05,48.5,L
+Attendance above listed capacity,Bulls_2020-01-04_1,Chicago Bulls,2020-01-04,2019-20,21130,20917,1.01,35,L
+Attendance above listed capacity,Bulls_2021-10-22_1,Chicago Bulls,2021-10-22,2021-22,20995,20917,1.004,55.3,W
+Attendance above listed capacity,Bulls_2021-10-28_1,Chicago Bulls,2021-10-28,2021-22,20972,20917,1.003,55.9,L
+Attendance above listed capacity,Bulls_2021-11-06_1,Chicago Bulls,2021-11-06,2021-22,20936,20917,1.001,56.2,L
+Attendance above listed capacity,Bulls_2021-11-21_1,Chicago Bulls,2021-11-21,2021-22,21813,20917,1.043,52.7,W
+Attendance above listed capacity,Bulls_2021-11-22_1,Chicago Bulls,2021-11-22,2021-22,21586,20917,1.032,34.3,L
+Attendance above listed capacity,Bulls_2021-11-27_1,Chicago Bulls,2021-11-27,2021-22,21110,20917,1.009,40,L
+Attendance above listed capacity,Bulls_2021-11-29_1,Chicago Bulls,2021-11-29,2021-22,21366,20917,1.021,38.8,W
+Attendance above listed capacity,Bulls_2021-12-06_1,Chicago Bulls,2021-12-06,2021-22,21236,20917,1.015,37.1,W
+Attendance above listed capacity,Bulls_2021-12-19_1,Chicago Bulls,2021-12-19,2021-22,21560,20917,1.031,36,W
+Attendance above listed capacity,Bulls_2021-12-20_1,Chicago Bulls,2021-12-20,2021-22,21150,20917,1.011,41,W
+Attendance above listed capacity,Bulls_2021-12-29_1,Chicago Bulls,2021-12-29,2021-22,21372,20917,1.022,36.2,W
+Attendance above listed capacity,Bulls_2022-01-07_1,Chicago Bulls,2022-01-07,2021-22,21700,20917,1.037,12.5,W
+Attendance above listed capacity,Bulls_2022-01-12_1,Chicago Bulls,2022-01-12,2021-22,21698,20917,1.037,40.6,L
+Attendance above listed capacity,Bulls_2022-01-14_1,Chicago Bulls,2022-01-14,2021-22,21174,20917,1.012,34.2,L
+Attendance above listed capacity,Bulls_2022-02-14_1,Chicago Bulls,2022-02-14,2021-22,21153,20917,1.011,27.6,W
+Attendance above listed capacity,Bulls_2022-02-24_1,Chicago Bulls,2022-02-24,2021-22,21236,20917,1.015,27.9,W
+Attendance above listed capacity,Bulls_2022-02-26_1,Chicago Bulls,2022-02-26,2021-22,21959,20917,1.05,34.6,L
+Attendance above listed capacity,Bulls_2022-03-04_1,Chicago Bulls,2022-03-04,2021-22,21259,20917,1.016,37.4,L
+Attendance above listed capacity,Bulls_2022-03-12_1,Chicago Bulls,2022-03-12,2021-22,21727,20917,1.039,23.8,W
+Attendance above listed capacity,Bulls_2022-03-21_1,Chicago Bulls,2022-03-21,2021-22,21778,20917,1.041,70,W
+Attendance above listed capacity,Bulls_2022-03-31_1,Chicago Bulls,2022-03-31,2021-22,21519,20917,1.029,51.4,W
+Attendance above listed capacity,Bulls_2022-04-02_1,Chicago Bulls,2022-04-02,2021-22,21697,20917,1.037,42.3,L
+Attendance above listed capacity,Bulls_2022-04-06_1,Chicago Bulls,2022-04-06,2021-22,21095,20917,1.009,56.6,L
+Attendance above listed capacity,Bulls_2022-04-08_1,Chicago Bulls,2022-04-08,2021-22,21461,20917,1.026,39.4,L
+Attendance above listed capacity,Bulls_2022-10-22_1,Chicago Bulls,2022-10-22,2022-23,21089,20917,1.008,76.1,L
+Attendance above listed capacity,Bulls_2022-11-07_1,Chicago Bulls,2022-11-07,2022-23,21142,20917,1.011,50.3,W
+Attendance above listed capacity,Bulls_2022-11-13_1,Chicago Bulls,2022-11-13,2022-23,21602,20917,1.033,37.1,L
+Attendance above listed capacity,Bulls_2022-11-18_1,Chicago Bulls,2022-11-18,2022-23,21031,20917,1.005,28.1,L
+Attendance above listed capacity,Bulls_2022-12-26_1,Chicago Bulls,2022-12-26,2022-23,21561,20917,1.031,22.9,L
+Attendance above listed capacity,Bulls_2022-12-28_1,Chicago Bulls,2022-12-28,2022-23,21537,20917,1.03,44.7,W
+Attendance above listed capacity,Bulls_2022-12-30_1,Chicago Bulls,2022-12-30,2022-23,21667,20917,1.036,53.5,W
+Attendance above listed capacity,Bulls_2022-12-31_1,Chicago Bulls,2022-12-31,2022-23,21524,20917,1.029,36.1,L
+Attendance above listed capacity,Bulls_2023-01-04_1,Chicago Bulls,2023-01-04,2022-23,21418,20917,1.024,45,W
+Attendance above listed capacity,Bulls_2023-01-07_1,Chicago Bulls,2023-01-07,2022-23,21694,20917,1.037,33.3,W
+Attendance above listed capacity,Bulls_2023-01-13_1,Chicago Bulls,2023-01-13,2022-23,21342,20917,1.02,34.2,L
+Attendance above listed capacity,Bulls_2023-01-23_1,Chicago Bulls,2023-01-23,2022-23,20938,20917,1.001,31.5,W
+Attendance above listed capacity,Bulls_2023-02-24_1,Chicago Bulls,2023-02-24,2022-23,21286,20917,1.018,27.8,W
+Attendance above listed capacity,Bulls_2023-02-26_1,Chicago Bulls,2023-02-26,2022-23,21106,20917,1.009,44.2,W
+Attendance above listed capacity,Bulls_2023-03-03_1,Chicago Bulls,2023-03-03,2022-23,21169,20917,1.012,36.8,L
+Attendance above listed capacity,Bulls_2023-03-05_1,Chicago Bulls,2023-03-05,2022-23,21225,20917,1.015,41.2,L
+Attendance above listed capacity,Bulls_2023-03-15_1,Chicago Bulls,2023-03-15,2022-23,21886,20917,1.046,48.9,L
+Attendance above listed capacity,Bulls_2023-03-22_1,Chicago Bulls,2023-03-22,2022-23,20946,20917,1.001,55.8,L
+Attendance above listed capacity,Bulls_2023-03-29_1,Chicago Bulls,2023-03-29,2022-23,21739,20917,1.039,40.4,L
+Attendance above listed capacity,Bulls_2023-04-02_1,Chicago Bulls,2023-04-02,2022-23,20944,20917,1.001,52.4,W
+Attendance above listed capacity,Bulls_2023-04-04_1,Chicago Bulls,2023-04-04,2022-23,21717,20917,1.038,69.7,L
+Attendance above listed capacity,Bulls_2023-04-09_1,Chicago Bulls,2023-04-09,2022-23,21530,20917,1.029,63.8,W
+Attendance above listed capacity,Bulls_2023-10-25_1,Chicago Bulls,2023-10-25,2023-24,21369,20917,1.022,66.1,L
+Attendance above listed capacity,Bulls_2023-12-20_1,Chicago Bulls,2023-12-20,2023-24,21234,20917,1.015,42.2,W
+Attendance above listed capacity,Bulls_2023-12-26_1,Chicago Bulls,2023-12-26,2023-24,21420,20917,1.024,52.3,W
+Attendance above listed capacity,Bulls_2023-12-28_1,Chicago Bulls,2023-12-28,2023-24,21568,20917,1.031,40.5,L
+Attendance above listed capacity,Bulls_2023-12-30_1,Chicago Bulls,2023-12-30,2023-24,21648,20917,1.035,42.3,W
+Attendance above listed capacity,Bulls_2024-01-05_1,Chicago Bulls,2024-01-05,2023-24,21345,20917,1.02,35.8,W
+Attendance above listed capacity,Bulls_2024-01-10_1,Chicago Bulls,2024-01-10,2023-24,21149,20917,1.011,33.5,W
+Attendance above listed capacity,Bulls_2024-01-12_1,Chicago Bulls,2024-01-12,2023-24,21153,20917,1.011,37.8,L
+Attendance above listed capacity,Bulls_2024-01-20_1,Chicago Bulls,2024-01-20,2023-24,21441,20917,1.025,19.8,W
+Attendance above listed capacity,Bulls_2024-01-30_1,Chicago Bulls,2024-01-30,2023-24,21259,20917,1.016,40.5,L
+Attendance above listed capacity,Bulls_2024-02-03_1,Chicago Bulls,2024-02-03,2023-24,21579,20917,1.032,37.9,L
+Attendance above listed capacity,Bulls_2024-02-06_1,Chicago Bulls,2024-02-06,2023-24,20949,20917,1.002,44.7,W
+Attendance above listed capacity,Bulls_2024-02-27_1,Chicago Bulls,2024-02-27,2023-24,21089,20917,1.008,71.3,L
+Attendance above listed capacity,Bulls_2024-02-28_1,Chicago Bulls,2024-02-28,2023-24,21700,20917,1.037,50.8,W
+Attendance above listed capacity,Bulls_2024-03-01_1,Chicago Bulls,2024-03-01,2023-24,21249,20917,1.016,42.6,L
+Attendance above listed capacity,Bulls_2024-03-11_1,Chicago Bulls,2024-03-11,2023-24,21363,20917,1.021,61.6,L
+Attendance above listed capacity,Bulls_2024-03-14_1,Chicago Bulls,2024-03-14,2023-24,21219,20917,1.014,65.9,L
+Attendance above listed capacity,Bulls_2024-03-16_1,Chicago Bulls,2024-03-16,2023-24,21697,20917,1.037,57.8,W
+Attendance above listed capacity,Bulls_2024-03-23_1,Chicago Bulls,2024-03-23,2023-24,21198,20917,1.013,34.5,L
+Attendance above listed capacity,Bulls_2024-03-25_1,Chicago Bulls,2024-03-25,2023-24,21726,20917,1.039,59.6,L
+Attendance above listed capacity,Bulls_2024-03-27_1,Chicago Bulls,2024-03-27,2023-24,22018,20917,1.053,43.8,W
+Attendance above listed capacity,Bulls_2024-04-01_1,Chicago Bulls,2024-04-01,2023-24,21114,20917,1.009,46.1,L
+Attendance above listed capacity,Bulls_2024-04-05_1,Chicago Bulls,2024-04-05,2023-24,21599,20917,1.033,44.2,W
+Attendance above listed capacity,Bulls_2024-04-09_1,Chicago Bulls,2024-04-09,2023-24,21648,20917,1.035,62,L
+Attendance above listed capacity,Bulls_2024-04-17_1,Chicago Bulls,2024-04-17,2023-24,21627,20917,1.034,66,W
+Attendance above listed capacity,Bulls_2024-10-26_1,Chicago Bulls,2024-10-26,2024-25,20923,20917,1,53.9,L
+Attendance above listed capacity,Bulls_2024-12-23_1,Chicago Bulls,2024-12-23,2024-25,21234,20917,1.015,39.6,L
+Attendance above listed capacity,Bulls_2024-12-28_1,Chicago Bulls,2024-12-28,2024-25,21511,20917,1.028,49.8,W
+Attendance above listed capacity,Bulls_2025-01-04_1,Chicago Bulls,2025-01-04,2024-25,22491,20917,1.075,22.9,W
+Attendance above listed capacity,Bulls_2025-01-10_1,Chicago Bulls,2025-01-10,2024-25,21391,20917,1.023,28.5,W
+Attendance above listed capacity,Bulls_2025-02-08_1,Chicago Bulls,2025-02-08,2024-25,21297,20917,1.018,32.4,L
+Attendance above listed capacity,Bulls_2025-02-22_1,Chicago Bulls,2025-02-22,2024-25,21116,20917,1.01,30.1,L
+Attendance above listed capacity,Bulls_2025-02-28_1,Chicago Bulls,2025-02-28,2024-25,20938,20917,1.001,55.8,W
+Attendance above listed capacity,Bulls_2025-03-04_1,Chicago Bulls,2025-03-04,2024-25,20943,20917,1.001,52.2,L
+Attendance above listed capacity,Bulls_2025-03-13_1,Chicago Bulls,2025-03-13,2024-25,21647,20917,1.035,49.3,W
+Attendance above listed capacity,Bulls_2025-03-27_1,Chicago Bulls,2025-03-27,2024-25,21957,20917,1.05,55.3,W
+Attendance above listed capacity,Bulls_2025-03-29_1,Chicago Bulls,2025-03-29,2024-25,21045,20917,1.006,68.6,L
+Attendance above listed capacity,Bulls_2025-04-04_1,Chicago Bulls,2025-04-04,2024-25,21572,20917,1.031,45.3,W
+Attendance above listed capacity,Bulls_2025-04-11_1,Chicago Bulls,2025-04-11,2024-25,21400,20917,1.023,46.3,W
+Attendance above listed capacity,Bulls_2025-04-16_1,Chicago Bulls,2025-04-16,2024-25,21380,20917,1.022,45,L
+Attendance above listed capacity,Bulls_2025-10-22_1,Chicago Bulls,2025-10-22,2025-26,21381,20917,1.022,49.8,W
+Attendance above listed capacity,Bulls_2025-11-04_1,Chicago Bulls,2025-11-04,2025-26,21016,20917,1.005,59.7,W
+Attendance above listed capacity,Bulls_2025-11-10_1,Chicago Bulls,2025-11-10,2025-26,21672,20917,1.036,33.1,L
+Attendance above listed capacity,Bulls_2025-11-21_1,Chicago Bulls,2025-11-21,2025-26,21313,20917,1.019,46.9,L
+Attendance above listed capacity,Bulls_2025-11-22_1,Chicago Bulls,2025-11-22,2025-26,21302,20917,1.018,47.6,W
+Attendance above listed capacity,Bulls_2025-12-26_1,Chicago Bulls,2025-12-26,2025-26,20952,20917,1.002,47.9,W
+Attendance above listed capacity,Bulls_2025-12-27_1,Chicago Bulls,2025-12-27,2025-26,20934,20917,1.001,44.2,L
+Attendance above listed capacity,Bulls_2025-12-29_1,Chicago Bulls,2025-12-29,2025-26,21429,20917,1.024,24.9,L
+Attendance above listed capacity,Bulls_2026-01-02_1,Chicago Bulls,2026-01-02,2025-26,21245,20917,1.016,21.7,W
+Attendance above listed capacity,Bulls_2026-01-03_1,Chicago Bulls,2026-01-03,2025-26,21315,20917,1.019,24.8,L
+Attendance above listed capacity,Bulls_2026-01-24_1,Chicago Bulls,2026-01-24,2025-26,22093,20917,1.056,11.4,W
+Attendance above listed capacity,Bulls_2026-01-26_1,Chicago Bulls,2026-01-26,2025-26,21298,20917,1.018,8.8,L
+Attendance above listed capacity,Bulls_2026-02-07_1,Chicago Bulls,2026-02-07,2025-26,20939,20917,1.001,23.2,L
+Attendance above listed capacity,Bulls_2026-02-21_1,Chicago Bulls,2026-02-21,2025-26,21589,20917,1.032,30.3,L
+Attendance above listed capacity,Bulls_2026-03-23_1,Chicago Bulls,2026-03-23,2025-26,21395,20917,1.023,36.7,W
+Attendance above listed capacity,Bulls_2026-04-01_1,Chicago Bulls,2026-04-01,2025-26,21312,20917,1.019,40.4,L
+Attendance above listed capacity,Bulls_2026-04-05_1,Chicago Bulls,2026-04-05,2025-26,20941,20917,1.001,51.2,L
+Attendance above listed capacity,Bulls_2026-04-10_1,Chicago Bulls,2026-04-10,2025-26,21522,20917,1.029,47.8,L
+Attendance above listed capacity,Bulls_2026-10-24_1,Chicago Bulls,2026-10-24,2026-27,21496,20917,1.028,65.9,L
+Attendance above listed capacity,Bulls_2026-11-08_1,Chicago Bulls,2026-11-08,2026-27,21060,20917,1.007,58.2,L
+Attendance above listed capacity,Cubs_2015-07-12_1,Chicago Cubs,2015-07-12,2015,41688,41649,1.001,76.6,W
+Attendance above listed capacity,Cubs_2015-07-25_1,Chicago Cubs,2015-07-25,2015,41683,41649,1.001,83.6,L
+Attendance above listed capacity,Cubs_2016-04-16_1,Chicago Cubs,2016-04-16,2016,41702,41649,1.001,62.4,W
+Attendance above listed capacity,Cubs_2016-04-17_1,Chicago Cubs,2016-04-17,2016,41678,41649,1.001,66.3,L
+Attendance above listed capacity,Cubs_2017-04-15_1,Chicago Cubs,2017-04-15,2017,41814,41649,1.004,77.3,L
+Attendance above listed capacity,Cubs_2017-05-21_1,Chicago Cubs,2017-05-21,2017,41671,41649,1.001,62.6,W
+Attendance above listed capacity,Cubs_2017-06-21_1,Chicago Cubs,2017-06-21,2017,41708,41649,1.001,71.5,L
+Attendance above listed capacity,Cubs_2017-07-04_1,Chicago Cubs,2017-07-04,2017,42046,41649,1.01,74.9,L
+Attendance above listed capacity,Cubs_2017-07-08_1,Chicago Cubs,2017-07-08,2017,41865,41649,1.005,71.4,L
+Attendance above listed capacity,Cubs_2017-07-21_1,Chicago Cubs,2017-07-21,2017,42186,41649,1.013,82.8,L
+Attendance above listed capacity,Cubs_2017-07-22_1,Chicago Cubs,2017-07-22,2017,41969,41649,1.008,88,W
+Attendance above listed capacity,Cubs_2017-08-05_1,Chicago Cubs,2017-08-05,2017,41857,41649,1.005,77.9,W
+Attendance above listed capacity,Cubs_2017-08-18_1,Chicago Cubs,2017-08-18,2017,41814,41649,1.004,80.6,W
+Attendance above listed capacity,Cubs_2017-09-03_1,Chicago Cubs,2017-09-03,2017,42145,41649,1.012,77.9,L
+Attendance above listed capacity,Cubs_2025-03-18_1,Chicago Cubs,2025-03-18,2025,42365,41649,1.017,65.1,L
+Attendance above listed capacity,Cubs_2025-03-19_1,Chicago Cubs,2025-03-19,2025,42367,41649,1.017,44.7,L
+Attendance below 20% of capacity (non-COVID),White Sox_2021-08-12_1,Chicago White Sox,2021-08-12,2021,7832,40615,0.193,89.2,W-wo
+Failed join: no weather,Blackhawks_2026-11-29_1,Chicago Blackhawks,2026-11-29,2026-27,18867,19717,0.957,NA,W
+Failed join: no weather,Bulls_2026-12-01_1,Chicago Bulls,2026-12-01,2026-27,18127,20917,0.867,NA,W
+Failed join: no weather,Bulls_2026-12-03_1,Chicago Bulls,2026-12-03,2026-27,18568,20917,0.888,NA,L
+COVID-era game (no or limited fans),Blackhawks_2021-01-22_1,Chicago Blackhawks,2021-01-22,2020-21,NA,19717,NA,30.3,W
+COVID-era game (no or limited fans),Blackhawks_2021-01-24_1,Chicago Blackhawks,2021-01-24,2020-21,NA,19717,NA,36.3,W
+COVID-era game (no or limited fans),Blackhawks_2021-01-29_1,Chicago Blackhawks,2021-01-29,2020-21,NA,19717,NA,29.7,L
+COVID-era game (no or limited fans),Blackhawks_2021-01-31_1,Chicago Blackhawks,2021-01-31,2020-21,NA,19717,NA,32.6,W
+COVID-era game (no or limited fans),Blackhawks_2021-02-02_1,Chicago Blackhawks,2021-02-02,2020-21,NA,19717,NA,31.6,L
+COVID-era game (no or limited fans),Blackhawks_2021-02-04_1,Chicago Blackhawks,2021-02-04,2020-21,NA,19717,NA,34.3,W
+COVID-era game (no or limited fans),Blackhawks_2021-02-11_1,Chicago Blackhawks,2021-02-11,2020-21,NA,19717,NA,22.8,L
+COVID-era game (no or limited fans),Blackhawks_2021-02-13_1,Chicago Blackhawks,2021-02-13,2020-21,NA,19717,NA,13,W
+COVID-era game (no or limited fans),Blackhawks_2021-02-27_1,Chicago Blackhawks,2021-02-27,2020-21,NA,19717,NA,50.8,L
+COVID-era game (no or limited fans),Blackhawks_2021-02-28_1,Chicago Blackhawks,2021-02-28,2020-21,NA,19717,NA,54.1,W
+COVID-era game (no or limited fans),Blackhawks_2021-03-04_1,Chicago Blackhawks,2021-03-04,2020-21,NA,19717,NA,33.1,L
+COVID-era game (no or limited fans),Blackhawks_2021-03-05_1,Chicago Blackhawks,2021-03-05,2020-21,NA,19717,NA,43.3,W
+COVID-era game (no or limited fans),Blackhawks_2021-03-07_1,Chicago Blackhawks,2021-03-07,2020-21,NA,19717,NA,46.6,L
+COVID-era game (no or limited fans),Blackhawks_2021-03-23_1,Chicago Blackhawks,2021-03-23,2020-21,NA,19717,NA,61.3,W
+COVID-era game (no or limited fans),Blackhawks_2021-03-25_1,Chicago Blackhawks,2021-03-25,2020-21,NA,19717,NA,46.2,W
+COVID-era game (no or limited fans),Blackhawks_2021-03-27_1,Chicago Blackhawks,2021-03-27,2020-21,NA,19717,NA,66.1,L
+COVID-era game (no or limited fans),Blackhawks_2021-03-28_1,Chicago Blackhawks,2021-03-28,2020-21,NA,19717,NA,50.6,L
+COVID-era game (no or limited fans),Blackhawks_2021-03-30_1,Chicago Blackhawks,2021-03-30,2020-21,NA,19717,NA,67,W
+COVID-era game (no or limited fans),Blackhawks_2021-04-01_1,Chicago Blackhawks,2021-04-01,2020-21,NA,19717,NA,34.2,L
+COVID-era game (no or limited fans),Blackhawks_2021-04-06_1,Chicago Blackhawks,2021-04-06,2020-21,NA,19717,NA,79.8,W
+COVID-era game (no or limited fans),Blackhawks_2021-04-08_1,Chicago Blackhawks,2021-04-08,2020-21,NA,19717,NA,62.4,L
+COVID-era game (no or limited fans),Blackhawks_2021-04-21_1,Chicago Blackhawks,2021-04-21,2020-21,NA,19717,NA,47.4,W
+COVID-era game (no or limited fans),Blackhawks_2021-04-23_1,Chicago Blackhawks,2021-04-23,2020-21,NA,19717,NA,62.1,L
+COVID-era game (no or limited fans),Blackhawks_2021-04-27_1,Chicago Blackhawks,2021-04-27,2020-21,NA,19717,NA,85.6,L
+COVID-era game (no or limited fans),Blackhawks_2021-04-29_1,Chicago Blackhawks,2021-04-29,2020-21,NA,19717,NA,56.3,L
+COVID-era game (no or limited fans),Blackhawks_2021-05-01_1,Chicago Blackhawks,2021-05-01,2020-21,NA,19717,NA,79,L
+COVID-era game (no or limited fans),Blackhawks_2021-05-09_1,Chicago Blackhawks,2021-05-09,2020-21,3820,19717,0.194,48.8,W
+COVID-era game (no or limited fans),Blackhawks_2021-05-10_1,Chicago Blackhawks,2021-05-10,2020-21,3917,19717,0.199,45.7,L
+COVID-era game (no or limited fans),Bulls_2020-12-23_1,Chicago Bulls,2020-12-23,2020-21,NA,20917,NA,53.1,L
+COVID-era game (no or limited fans),Bulls_2020-12-26_1,Chicago Bulls,2020-12-26,2020-21,NA,20917,NA,34.4,L
+COVID-era game (no or limited fans),Bulls_2020-12-27_1,Chicago Bulls,2020-12-27,2020-21,NA,20917,NA,45.7,L
+COVID-era game (no or limited fans),Bulls_2021-01-03_1,Chicago Bulls,2021-01-03,2020-21,NA,20917,NA,36.4,W
+COVID-era game (no or limited fans),Bulls_2021-01-18_1,Chicago Bulls,2021-01-18,2020-21,NA,20917,NA,31.2,W
+COVID-era game (no or limited fans),Bulls_2021-01-23_1,Chicago Bulls,2021-01-23,2020-21,NA,20917,NA,31.7,L
+COVID-era game (no or limited fans),Bulls_2021-01-25_1,Chicago Bulls,2021-01-25,2020-21,NA,20917,NA,33.1,L
+COVID-era game (no or limited fans),Bulls_2021-01-30_1,Chicago Bulls,2021-01-30,2020-21,NA,20917,NA,33.9,L
+COVID-era game (no or limited fans),Bulls_2021-02-01_1,Chicago Bulls,2021-02-01,2020-21,NA,20917,NA,32.4,W
+COVID-era game (no or limited fans),Bulls_2021-02-03_1,Chicago Bulls,2021-02-03,2020-21,NA,20917,NA,29.1,L
+COVID-era game (no or limited fans),Bulls_2021-02-08_1,Chicago Bulls,2021-02-08,2020-21,NA,20917,NA,12.8,L
+COVID-era game (no or limited fans),Bulls_2021-02-10_1,Chicago Bulls,2021-02-10,2020-21,NA,20917,NA,17.5,W
+COVID-era game (no or limited fans),Bulls_2021-02-12_1,Chicago Bulls,2021-02-12,2020-21,NA,20917,NA,20.3,L
+COVID-era game (no or limited fans),Bulls_2021-02-17_1,Chicago Bulls,2021-02-17,2020-21,NA,20917,NA,19.1,W
+COVID-era game (no or limited fans),Bulls_2021-02-20_1,Chicago Bulls,2021-02-20,2020-21,NA,20917,NA,20.2,W
+COVID-era game (no or limited fans),Bulls_2021-02-24_1,Chicago Bulls,2021-02-24,2020-21,NA,20917,NA,41.4,W
+COVID-era game (no or limited fans),Bulls_2021-02-26_1,Chicago Bulls,2021-02-26,2020-21,NA,20917,NA,38.2,L
+COVID-era game (no or limited fans),Bulls_2021-03-01_1,Chicago Bulls,2021-03-01,2020-21,NA,20917,NA,32.8,L
+COVID-era game (no or limited fans),Bulls_2021-03-11_1,Chicago Bulls,2021-03-11,2020-21,NA,20917,NA,59.9,L
+COVID-era game (no or limited fans),Bulls_2021-03-12_1,Chicago Bulls,2021-03-12,2020-21,NA,20917,NA,46.8,L
+COVID-era game (no or limited fans),Bulls_2021-03-14_1,Chicago Bulls,2021-03-14,2020-21,NA,20917,NA,41.5,W
+COVID-era game (no or limited fans),Bulls_2021-03-16_1,Chicago Bulls,2021-03-16,2020-21,NA,20917,NA,38.3,W
+COVID-era game (no or limited fans),Bulls_2021-03-17_1,Chicago Bulls,2021-03-17,2020-21,NA,20917,NA,39,L
+COVID-era game (no or limited fans),Bulls_2021-03-22_1,Chicago Bulls,2021-03-22,2020-21,NA,20917,NA,65.4,L
+COVID-era game (no or limited fans),Bulls_2021-03-24_1,Chicago Bulls,2021-03-24,2020-21,NA,20917,NA,60.1,L
+COVID-era game (no or limited fans),Bulls_2021-04-04_1,Chicago Bulls,2021-04-04,2020-21,NA,20917,NA,66.1,W
+COVID-era game (no or limited fans),Bulls_2021-04-14_1,Chicago Bulls,2021-04-14,2020-21,NA,20917,NA,48.7,L
+COVID-era game (no or limited fans),Bulls_2021-04-16_1,Chicago Bulls,2021-04-16,2020-21,NA,20917,NA,46.8,L
+COVID-era game (no or limited fans),Bulls_2021-04-17_1,Chicago Bulls,2021-04-17,2020-21,NA,20917,NA,47.5,W
+COVID-era game (no or limited fans),Bulls_2021-04-22_1,Chicago Bulls,2021-04-22,2020-21,NA,20917,NA,56.6,W
+COVID-era game (no or limited fans),Bulls_2021-04-30_1,Chicago Bulls,2021-04-30,2020-21,NA,20917,NA,54.2,L
+COVID-era game (no or limited fans),Bulls_2021-05-03_1,Chicago Bulls,2021-05-03,2020-21,NA,20917,NA,73.7,L
+COVID-era game (no or limited fans),Bulls_2021-05-07_1,Chicago Bulls,2021-05-07,2020-21,3399,20917,0.162,54.9,W
+COVID-era game (no or limited fans),Bulls_2021-05-11_1,Chicago Bulls,2021-05-11,2020-21,3434,20917,0.164,48,L
+COVID-era game (no or limited fans),Bulls_2021-05-13_1,Chicago Bulls,2021-05-13,2020-21,3395,20917,0.162,64,W
+COVID-era game (no or limited fans),Bulls_2021-05-16_1,Chicago Bulls,2021-05-16,2020-21,3427,20917,0.164,69.3,W
+COVID-era game (no or limited fans),Cubs_2020-07-24_1,Chicago Cubs,2020-07-24,2020,NA,41649,NA,77.3,W
+COVID-era game (no or limited fans),Cubs_2020-07-25_1,Chicago Cubs,2020-07-25,2020,NA,41649,NA,84.5,L
+COVID-era game (no or limited fans),Cubs_2020-07-26_1,Chicago Cubs,2020-07-26,2020,NA,41649,NA,90.6,W
+COVID-era game (no or limited fans),Cubs_2020-07-31_1,Chicago Cubs,2020-07-31,2020,NA,41649,NA,75.3,W
+COVID-era game (no or limited fans),Cubs_2020-08-01_1,Chicago Cubs,2020-08-01,2020,NA,41649,NA,74.6,W
+COVID-era game (no or limited fans),Cubs_2020-08-02_1,Chicago Cubs,2020-08-02,2020,NA,41649,NA,80.1,W-wo
+COVID-era game (no or limited fans),Cubs_2020-08-03_1,Chicago Cubs,2020-08-03,2020,NA,41649,NA,69.2,W
+COVID-era game (no or limited fans),Cubs_2020-08-04_1,Chicago Cubs,2020-08-04,2020,NA,41649,NA,67.2,W
+COVID-era game (no or limited fans),Cubs_2020-08-13_1,Chicago Cubs,2020-08-13,2020,NA,41649,NA,77.7,W
+COVID-era game (no or limited fans),Cubs_2020-08-14_1,Chicago Cubs,2020-08-14,2020,NA,41649,NA,79.7,L
+COVID-era game (no or limited fans),Cubs_2020-08-15_1,Chicago Cubs,2020-08-15,2020,NA,41649,NA,82,L
+COVID-era game (no or limited fans),Cubs_2020-08-16_1,Chicago Cubs,2020-08-16,2020,NA,41649,NA,75.7,L
+COVID-era game (no or limited fans),Cubs_2020-08-17_1,Chicago Cubs,2020-08-17,2020,NA,41649,NA,78,L
+COVID-era game (no or limited fans),Cubs_2020-08-17_2,Chicago Cubs,2020-08-17,2020,NA,41649,NA,78,W
+COVID-era game (no or limited fans),Cubs_2020-08-18_1,Chicago Cubs,2020-08-18,2020,NA,41649,NA,71.8,W
+COVID-era game (no or limited fans),Cubs_2020-08-19_1,Chicago Cubs,2020-08-19,2020,NA,41649,NA,74.6,L
+COVID-era game (no or limited fans),Cubs_2020-08-19_2,Chicago Cubs,2020-08-19,2020,NA,41649,NA,74.6,W
+COVID-era game (no or limited fans),Cubs_2020-08-21_1,Chicago Cubs,2020-08-21,2020,NA,41649,NA,83,L
+COVID-era game (no or limited fans),Cubs_2020-08-22_1,Chicago Cubs,2020-08-22,2020,NA,41649,NA,86.5,L
+COVID-era game (no or limited fans),Cubs_2020-08-23_1,Chicago Cubs,2020-08-23,2020,NA,41649,NA,86.8,W
+COVID-era game (no or limited fans),Cubs_2020-09-04_1,Chicago Cubs,2020-09-04,2020,NA,41649,NA,77.4,W
+COVID-era game (no or limited fans),Cubs_2020-09-05_1,Chicago Cubs,2020-09-05,2020,NA,41649,NA,79.2,L
+COVID-era game (no or limited fans),Cubs_2020-09-05_2,Chicago Cubs,2020-09-05,2020,NA,41649,NA,79.2,L
+COVID-era game (no or limited fans),Cubs_2020-09-06_1,Chicago Cubs,2020-09-06,2020,NA,41649,NA,81.5,L
+COVID-era game (no or limited fans),Cubs_2020-09-07_1,Chicago Cubs,2020-09-07,2020,NA,41649,NA,71.5,W
+COVID-era game (no or limited fans),Cubs_2020-09-08_1,Chicago Cubs,2020-09-08,2020,NA,41649,NA,65.5,W
+COVID-era game (no or limited fans),Cubs_2020-09-09_1,Chicago Cubs,2020-09-09,2020,NA,41649,NA,65.6,L
+COVID-era game (no or limited fans),Cubs_2020-09-10_1,Chicago Cubs,2020-09-10,2020,NA,41649,NA,64,W
+COVID-era game (no or limited fans),Cubs_2020-09-15_1,Chicago Cubs,2020-09-15,2020,NA,41649,NA,76.6,W-wo
+COVID-era game (no or limited fans),Cubs_2020-09-16_1,Chicago Cubs,2020-09-16,2020,NA,41649,NA,80.1,W-wo
+COVID-era game (no or limited fans),Cubs_2020-09-18_1,Chicago Cubs,2020-09-18,2020,NA,41649,NA,60.3,W
+COVID-era game (no or limited fans),Cubs_2020-09-19_1,Chicago Cubs,2020-09-19,2020,NA,41649,NA,59.8,L
+COVID-era game (no or limited fans),Cubs_2020-09-20_1,Chicago Cubs,2020-09-20,2020,NA,41649,NA,68.5,L
+COVID-era game (no or limited fans),Cubs_2021-04-01_1,Chicago Cubs,2021-04-01,2021,10343,41649,0.248,34.1,L
+COVID-era game (no or limited fans),Cubs_2021-04-03_1,Chicago Cubs,2021-04-03,2021,10343,41649,0.248,65.4,W
+COVID-era game (no or limited fans),Cubs_2021-04-04_1,Chicago Cubs,2021-04-04,2021,10343,41649,0.248,62.1,W
+COVID-era game (no or limited fans),Cubs_2021-04-05_1,Chicago Cubs,2021-04-05,2021,10343,41649,0.248,71.8,W
+COVID-era game (no or limited fans),Cubs_2021-04-06_1,Chicago Cubs,2021-04-06,2021,10343,41649,0.248,77.9,L
+COVID-era game (no or limited fans),Cubs_2021-04-07_1,Chicago Cubs,2021-04-07,2021,10343,41649,0.248,74.8,L
+COVID-era game (no or limited fans),Cubs_2021-04-16_1,Chicago Cubs,2021-04-16,2021,10343,41649,0.248,45.6,L
+COVID-era game (no or limited fans),Cubs_2021-04-17_1,Chicago Cubs,2021-04-17,2021,10343,41649,0.248,45.9,W
+COVID-era game (no or limited fans),Cubs_2021-04-18_1,Chicago Cubs,2021-04-18,2021,10343,41649,0.248,59.5,L
+COVID-era game (no or limited fans),Cubs_2021-04-20_1,Chicago Cubs,2021-04-20,2021,10137,41649,0.243,40.7,W
+COVID-era game (no or limited fans),Cubs_2021-04-21_1,Chicago Cubs,2021-04-21,2021,10196,41649,0.245,45,W
+COVID-era game (no or limited fans),Cubs_2021-04-22_1,Chicago Cubs,2021-04-22,2021,10343,41649,0.248,55.4,W-wo
+COVID-era game (no or limited fans),Cubs_2021-04-23_1,Chicago Cubs,2021-04-23,2021,10343,41649,0.248,60.4,W
+COVID-era game (no or limited fans),Cubs_2021-04-24_1,Chicago Cubs,2021-04-24,2021,10343,41649,0.248,53.6,L
+COVID-era game (no or limited fans),Cubs_2021-04-25_1,Chicago Cubs,2021-04-25,2021,10343,41649,0.248,45.6,L
+COVID-era game (no or limited fans),Cubs_2021-05-04_1,Chicago Cubs,2021-05-04,2021,10295,41649,0.247,55.9,W
+COVID-era game (no or limited fans),Cubs_2021-05-04_2,Chicago Cubs,2021-05-04,2021,10343,41649,0.248,55.9,W-wo
+COVID-era game (no or limited fans),Cubs_2021-05-05_1,Chicago Cubs,2021-05-05,2021,10343,41649,0.248,51,W-wo
+COVID-era game (no or limited fans),Cubs_2021-05-07_1,Chicago Cubs,2021-05-07,2021,10343,41649,0.248,54.3,W
+COVID-era game (no or limited fans),Cubs_2021-05-08_1,Chicago Cubs,2021-05-08,2021,10343,41649,0.248,47.9,W
+COVID-era game (no or limited fans),Cubs_2021-05-09_1,Chicago Cubs,2021-05-09,2021,10343,41649,0.248,48,L
+COVID-era game (no or limited fans),Cubs_2021-05-17_1,Chicago Cubs,2021-05-17,2021,11144,41649,0.268,64.3,W
+COVID-era game (no or limited fans),Cubs_2021-05-18_1,Chicago Cubs,2021-05-18,2021,11142,41649,0.268,70.9,W
+COVID-era game (no or limited fans),Cubs_2021-05-19_1,Chicago Cubs,2021-05-19,2021,11145,41649,0.268,73.8,L
+COVID-era game (no or limited fans),Cubs_2021-05-20_1,Chicago Cubs,2021-05-20,2021,11143,41649,0.268,81.7,W
+COVID-era game (no or limited fans),Cubs_2021-05-28_1,Chicago Cubs,2021-05-28,2021,18478,41649,0.444,50.6,W
+COVID-era game (no or limited fans),Cubs_2021-05-29_1,Chicago Cubs,2021-05-29,2021,24275,41649,0.583,55.5,W
+COVID-era game (no or limited fans),Cubs_2021-05-30_1,Chicago Cubs,2021-05-30,2021,24824,41649,0.596,63.1,L
+COVID-era game (no or limited fans),Cubs_2021-05-31_1,Chicago Cubs,2021-05-31,2021,24824,41649,0.596,70.8,W
+COVID-era game (no or limited fans),Cubs_2021-06-01_1,Chicago Cubs,2021-06-01,2021,24824,41649,0.596,68.9,W
+COVID-era game (no or limited fans),Cubs_2021-06-02_1,Chicago Cubs,2021-06-02,2021,22056,41649,0.53,67,W
+COVID-era game (no or limited fans),White Sox_2020-07-24_1,Chicago White Sox,2020-07-24,2020,NA,40615,NA,77.9,L
+COVID-era game (no or limited fans),White Sox_2020-07-25_1,Chicago White Sox,2020-07-25,2020,NA,40615,NA,86.5,W
+COVID-era game (no or limited fans),White Sox_2020-07-26_1,Chicago White Sox,2020-07-26,2020,NA,40615,NA,91,L
+COVID-era game (no or limited fans),White Sox_2020-08-05_1,Chicago White Sox,2020-08-05,2020,NA,40615,NA,73.9,L
+COVID-era game (no or limited fans),White Sox_2020-08-06_1,Chicago White Sox,2020-08-06,2020,NA,40615,NA,75.9,L
+COVID-era game (no or limited fans),White Sox_2020-08-07_1,Chicago White Sox,2020-08-07,2020,NA,40615,NA,78.9,W
+COVID-era game (no or limited fans),White Sox_2020-08-08_1,Chicago White Sox,2020-08-08,2020,NA,40615,NA,89.1,L
+COVID-era game (no or limited fans),White Sox_2020-08-09_1,Chicago White Sox,2020-08-09,2020,NA,40615,NA,91.4,L
+COVID-era game (no or limited fans),White Sox_2020-08-15_1,Chicago White Sox,2020-08-15,2020,NA,40615,NA,83.5,L
+COVID-era game (no or limited fans),White Sox_2020-08-15_2,Chicago White Sox,2020-08-15,2020,NA,40615,NA,83.5,L
+COVID-era game (no or limited fans),White Sox_2020-08-16_1,Chicago White Sox,2020-08-16,2020,NA,40615,NA,77.5,W
+COVID-era game (no or limited fans),White Sox_2020-08-17_1,Chicago White Sox,2020-08-17,2020,NA,40615,NA,79.1,W
+COVID-era game (no or limited fans),White Sox_2020-08-18_1,Chicago White Sox,2020-08-18,2020,NA,40615,NA,72.8,W
+COVID-era game (no or limited fans),White Sox_2020-08-19_1,Chicago White Sox,2020-08-19,2020,NA,40615,NA,75.7,W
+COVID-era game (no or limited fans),White Sox_2020-08-20_1,Chicago White Sox,2020-08-20,2020,NA,40615,NA,84.9,W
+COVID-era game (no or limited fans),White Sox_2020-08-25_1,Chicago White Sox,2020-08-25,2020,NA,40615,NA,78.8,W
+COVID-era game (no or limited fans),White Sox_2020-08-26_1,Chicago White Sox,2020-08-26,2020,NA,40615,NA,92.5,W
+COVID-era game (no or limited fans),White Sox_2020-08-28_1,Chicago White Sox,2020-08-28,2020,NA,40615,NA,88.7,W-wo
+COVID-era game (no or limited fans),White Sox_2020-08-29_1,Chicago White Sox,2020-08-29,2020,NA,40615,NA,80.8,L
+COVID-era game (no or limited fans),White Sox_2020-08-30_1,Chicago White Sox,2020-08-30,2020,NA,40615,NA,73.6,W-wo
+COVID-era game (no or limited fans),White Sox_2020-09-11_1,Chicago White Sox,2020-09-11,2020,NA,40615,NA,68.2,W
+COVID-era game (no or limited fans),White Sox_2020-09-12_1,Chicago White Sox,2020-09-12,2020,NA,40615,NA,72.3,W
+COVID-era game (no or limited fans),White Sox_2020-09-13_1,Chicago White Sox,2020-09-13,2020,NA,40615,NA,73.4,W
+COVID-era game (no or limited fans),White Sox_2020-09-14_1,Chicago White Sox,2020-09-14,2020,NA,40615,NA,70.9,W
+COVID-era game (no or limited fans),White Sox_2020-09-15_1,Chicago White Sox,2020-09-15,2020,NA,40615,NA,76.7,W
+COVID-era game (no or limited fans),White Sox_2020-09-16_1,Chicago White Sox,2020-09-16,2020,NA,40615,NA,80,L
+COVID-era game (no or limited fans),White Sox_2020-09-17_1,Chicago White Sox,2020-09-17,2020,NA,40615,NA,67.9,W
+COVID-era game (no or limited fans),White Sox_2020-09-25_1,Chicago White Sox,2020-09-25,2020,NA,40615,NA,80,L
+COVID-era game (no or limited fans),White Sox_2020-09-26_1,Chicago White Sox,2020-09-26,2020,NA,40615,NA,83.1,W
+COVID-era game (no or limited fans),White Sox_2020-09-27_1,Chicago White Sox,2020-09-27,2020,NA,40615,NA,79,L
+COVID-era game (no or limited fans),White Sox_2021-04-08_1,Chicago White Sox,2021-04-08,2021,8207,40615,0.202,62.4,W
+COVID-era game (no or limited fans),White Sox_2021-04-11_1,Chicago White Sox,2021-04-11,2021,7695,40615,0.189,51.9,L
+COVID-era game (no or limited fans),White Sox_2021-04-12_1,Chicago White Sox,2021-04-12,2021,7393,40615,0.182,62.2,W-wo
+COVID-era game (no or limited fans),White Sox_2021-04-13_1,Chicago White Sox,2021-04-13,2021,7102,40615,0.175,55.4,L
+COVID-era game (no or limited fans),White Sox_2021-04-14_1,Chicago White Sox,2021-04-14,2021,7148,40615,0.176,48.7,W
+COVID-era game (no or limited fans),White Sox_2021-04-15_1,Chicago White Sox,2021-04-15,2021,7049,40615,0.174,47.9,L
+COVID-era game (no or limited fans),White Sox_2021-04-23_1,Chicago White Sox,2021-04-23,2021,8969,40615,0.221,62.1,W
+COVID-era game (no or limited fans),White Sox_2021-04-24_1,Chicago White Sox,2021-04-24,2021,8556,40615,0.211,55.9,W-wo
+COVID-era game (no or limited fans),White Sox_2021-04-25_1,Chicago White Sox,2021-04-25,2021,9285,40615,0.229,46.3,W
+COVID-era game (no or limited fans),White Sox_2021-04-27_1,Chicago White Sox,2021-04-27,2021,9445,40615,0.233,85.6,L
+COVID-era game (no or limited fans),White Sox_2021-04-29_1,Chicago White Sox,2021-04-29,2021,NA,40615,NA,56.3,W
+COVID-era game (no or limited fans),White Sox_2021-04-29_2,Chicago White Sox,2021-04-29,2021,7628,40615,0.188,56.3,W
+COVID-era game (no or limited fans),White Sox_2021-04-30_1,Chicago White Sox,2021-04-30,2021,9405,40615,0.232,54.2,L
+COVID-era game (no or limited fans),White Sox_2021-05-01_1,Chicago White Sox,2021-05-01,2021,9451,40615,0.233,79,W
+COVID-era game (no or limited fans),White Sox_2021-05-02_1,Chicago White Sox,2021-05-02,2021,9471,40615,0.233,82.3,L
+COVID-era game (no or limited fans),White Sox_2021-05-11_1,Chicago White Sox,2021-05-11,2021,7962,40615,0.196,48,W
+COVID-era game (no or limited fans),White Sox_2021-05-12_1,Chicago White Sox,2021-05-12,2021,8393,40615,0.207,55.8,W
+COVID-era game (no or limited fans),White Sox_2021-05-13_1,Chicago White Sox,2021-05-13,2021,8188,40615,0.202,64,W
+COVID-era game (no or limited fans),White Sox_2021-05-14_1,Chicago White Sox,2021-05-14,2021,8574,40615,0.211,67.2,L
+COVID-era game (no or limited fans),White Sox_2021-05-14_2,Chicago White Sox,2021-05-14,2021,9823,40615,0.242,67.2,W
+COVID-era game (no or limited fans),White Sox_2021-05-15_1,Chicago White Sox,2021-05-15,2021,9886,40615,0.243,62.4,L
+COVID-era game (no or limited fans),White Sox_2021-05-16_1,Chicago White Sox,2021-05-16,2021,9928,40615,0.244,69.3,W-wo
+COVID-era game (no or limited fans),White Sox_2021-05-24_1,Chicago White Sox,2021-05-24,2021,14629,40615,0.36,87,W
+COVID-era game (no or limited fans),White Sox_2021-05-25_1,Chicago White Sox,2021-05-25,2021,16380,40615,0.403,86.1,W
+COVID-era game (no or limited fans),White Sox_2021-05-26_1,Chicago White Sox,2021-05-26,2021,14791,40615,0.364,81.5,L
+COVID-era game (no or limited fans),White Sox_2021-05-27_1,Chicago White Sox,2021-05-27,2021,9671,40615,0.238,56.3,W
+COVID-era game (no or limited fans),White Sox_2021-05-29_1,Chicago White Sox,2021-05-29,2021,NA,40615,NA,56.4,W
+COVID-era game (no or limited fans),White Sox_2021-05-29_2,Chicago White Sox,2021-05-29,2021,20029,40615,0.493,56.4,W
+COVID-era game (no or limited fans),White Sox_2021-05-30_1,Chicago White Sox,2021-05-30,2021,21067,40615,0.519,64.2,W
+COVID-era game (no or limited fans),White Sox_2021-06-03_1,Chicago White Sox,2021-06-03,2021,12845,40615,0.316,84.6,W
+COVID-era game (no or limited fans),White Sox_2021-06-04_1,Chicago White Sox,2021-06-04,2021,21637,40615,0.533,92,W-wo
+COVID-era game (no or limited fans),White Sox_2021-06-05_1,Chicago White Sox,2021-06-05,2021,21719,40615,0.535,91.8,L
+COVID-era game (no or limited fans),White Sox_2021-06-06_1,Chicago White Sox,2021-06-06,2021,20068,40615,0.494,89,W
+COVID-era game (no or limited fans),White Sox_2021-06-08_1,Chicago White Sox,2021-06-08,2021,12761,40615,0.314,81.3,W
+COVID-era game (no or limited fans),White Sox_2021-06-09_1,Chicago White Sox,2021-06-09,2021,14438,40615,0.355,76.4,L
+COVID-era game (no or limited fans),White Sox_2021-06-10_1,Chicago White Sox,2021-06-10,2021,16903,40615,0.416,76.4,W

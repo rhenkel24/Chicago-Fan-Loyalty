@@ -8,20 +8,143 @@ output:
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+source("../R/helpers.R")
 ```
 
-## Source 1: [name] ([web scraping / API / LLM extraction])
+Three sources, two acquisition methods (web scraping and a REST API). Every
+download is cached in `data/raw/cache/` (git-ignored), so knitting again does
+not hit the websites a second time. Delete that folder to pull fresh data.
 
-What one row is: [ ]
+## Source 1: Sports-Reference game logs (web scraping)
 
-## Source 2: [name]
+**What one row is:** one game in one team's season schedule (home or away, played or scheduled).
 
-What one row is: [ ]
+For each team and season we download the team's schedule page from
+Baseball-Reference (Cubs, White Sox), Basketball-Reference (Bulls) or
+Hockey-Reference (Blackhawks). Each page has one row per game with the date,
+opponent, home/away, result, score and **reported attendance**.
 
-## Source 3: [name]
+```{r sr-pages}
+pages <- bind_rows(
+  TEAMS |> filter(league == "MLB") |> crossing(season = MLB_SEASONS),
+  TEAMS |> filter(league != "MLB") |> crossing(season = WINTER_SEASONS)
+) |>
+  mutate(
+    url = if_else(
+      league == "MLB",
+      paste0(site, "/teams/", sr_code, "/", season, "-schedule-scores.shtml"),
+      paste0(site, "/teams/", sr_code, "/", season, "_games.html")
+    ),
+    path = pp("data/raw/cache/html", paste0(league, "_", sr_code, "_", season, ".html"))
+  )
 
-What one row is: [ ]
+nrow(pages)
+head(pages |> select(team, season, url), 4)
+```
+
+Sports-Reference asks scrapers to stay under 20 requests per minute, so
+`fetch_cached()` waits 4 seconds between live requests (first run: ~4 minutes).
+
+```{r sr-download}
+pages$path <- map2_chr(pages$url, pages$path, fetch_cached)
+pages |> summarise(downloaded = sum(!is.na(path)), failed = sum(is.na(path)))
+```
+
+The parser reads every cell by its `data-stat` attribute (e.g. `data-stat="attendance"`)
+rather than by column position, drops the header rows that repeat inside long
+tables, and strips HTML comments because some Sports-Reference tables are hidden in them.
+
+```{r sr-parse}
+sr_tables <- pmap(
+  list(pages$path, pages$table_id, pages$team, pages$league, pages$season),
+  function(path, table_id, team, league, season) {
+    if (is.na(path)) return(NULL)
+    tbl <- parse_sr_table(path, table_id)
+    if (is.null(tbl) || nrow(tbl) == 0) return(NULL)
+    labels <- attr(tbl, "labels")
+    tbl <- tbl |> mutate(team = team, league = league, season = season, .before = 1)
+    attr(tbl, "labels") <- labels
+    tbl
+  }
+) |> compact()
+
+sr_games_raw <- bind_rows(sr_tables)
+sr_games_raw |> count(team, name = "rows_scraped")
+```
+
+## Source 2: Stadium capacity from Wikipedia (web scraping)
+
+**What one row is:** one stadium (with the raw text of its "Capacity" infobox row).
+
+Attendance alone can't be compared across sports, so we need each stadium's
+listed capacity. We scrape the "Capacity" row of each stadium's Wikipedia infobox.
+The United Center lists separate basketball and hockey numbers; those are split out
+during cleaning.
+
+```{r capacity}
+get_capacity_text <- function(path) {
+  doc  <- read_html(path)
+  rows <- html_elements(doc, "table.infobox tr")
+  hdr  <- html_text2(html_element(rows, "th"))
+  cap_row <- rows[which(str_detect(coalesce(hdr, ""), "^Capacity"))[1]]
+  html_text2(html_element(cap_row, "td"))
+}
+
+VENUES$path <- map2_chr(
+  VENUES$wiki_url,
+  pp("data/raw/cache/html", paste0("wiki_", str_replace_all(VENUES$venue, " ", "_"), ".html")),
+  fetch_cached, pause = 1
+)
+
+capacity_raw <- VENUES |>
+  transmute(venue, wiki_url, capacity_text = map_chr(path, get_capacity_text), scraped_on = Sys.Date())
+capacity_raw |> select(venue, capacity_text)
+```
+
+## Source 3: Daily weather from the Open-Meteo API (REST API)
+
+**What one row is:** one stadium on one day.
+
+The Open-Meteo Historical Weather API is free and needs **no API key**, so there
+is nothing to put in `.Renviron` for this project. We make one request per stadium
+(using its latitude and longitude) and get back JSON with the daily high/low
+temperature (°F), precipitation and snowfall (inches) and max wind (mph). The
+archive runs about a week behind, so the end date is 7 days ago.
+
+```{r weather}
+start_date <- as.Date(paste0(min(MLB_SEASONS) - 1, "-09-01"))
+end_date   <- Sys.Date() - 7
+
+get_weather <- function(venue, latitude, longitude) {
+  path <- pp("data/raw/cache/weather", paste0(str_replace_all(venue, " ", "_"), ".json"))
+  if (!file.exists(path)) {
+    resp <- request("https://archive-api.open-meteo.com/v1/archive") |>
+      req_url_query(
+        latitude = latitude, longitude = longitude,
+        start_date = format(start_date), end_date = format(end_date),
+        daily = "temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum,wind_speed_10m_max",
+        temperature_unit = "fahrenheit", precipitation_unit = "inch",
+        wind_speed_unit = "mph", timezone = "America/Chicago"
+      ) |>
+      req_user_agent(USER_AGENT) |>
+      req_retry(max_tries = 3) |>
+      req_perform()
+    writeLines(resp_body_string(resp), path)
+    Sys.sleep(1)
+  }
+  js <- fromJSON(path)
+  as_tibble(js$daily) |> mutate(venue = venue, .before = 1)
+}
+
+weather_raw <- pmap_dfr(VENUES |> select(venue, latitude, longitude), get_weather)
+weather_raw |> group_by(venue) |> summarise(first = min(time), last = max(time), days = n())
+```
 
 ## Save the raw data
 
-Write each source to `../data/raw/`.
+```{r save}
+saveRDS(sr_tables, pp("data/raw/sr_tables_raw.rds"))   # keeps column labels for cleaning
+write_csv(sr_games_raw, pp("data/raw/sr_games_raw.csv"))
+write_csv(capacity_raw, pp("data/raw/capacity_raw.csv"))
+write_csv(weather_raw,  pp("data/raw/weather_raw.csv"))
+```

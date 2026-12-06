@@ -1,0 +1,13 @@
+rule,rows_flagged,pct_of_games,status,action
+Missing attendance,140,5.1%,FLAGGED,Kept; excluded from analysis
+Attendance zero or negative,0,0.0%,PASS,Kept; excluded from analysis
+Attendance above listed capacity,491,17.9%,FLAGGED,Kept: teams report tickets distributed and standing room
+Attendance below 20% of capacity (non-COVID),1,0.0%,FLAGGED,Kept; reviewed by hand
+Failed join: no capacity,0,0.0%,PASS,Must be 0; fix venue/league keys if not
+Failed join: no weather,3,0.1%,FLAGGED,Kept; weather archive lags ~7 days
+Impossible temperature (< -40 or > 115 F),0,0.0%,PASS,Must be 0
+Invalid result (not W or L),0,0.0%,PASS,Must be 0
+Missing or negative score,0,0.0%,PASS,Must be 0
+Game date outside its season window,0,0.0%,PASS,Must be 0
+Duplicate game_id,0,0.0%,PASS,Must be 0
+COVID-era game (no or limited fans),194,7.1%,FLAGGED,Kept; excluded from analysis

@@ -8,16 +8,215 @@ output:
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
+source("../R/helpers.R")
 ```
 
 ## Read the raw data
 
-Read from `../data/raw/`.
+```{r read}
+sr_tables    <- readRDS(pp("data/raw/sr_tables_raw.rds"))
+capacity_raw <- read_csv(pp("data/raw/capacity_raw.csv"), show_col_types = FALSE)
+weather_raw  <- read_csv(pp("data/raw/weather_raw.csv"), show_col_types = FALSE)
+```
 
 ## Clean each source
 
-Types, formats, missing values, duplicates.
+### Games: put three sports into the same columns
+
+Each site names its columns differently (`pts` / `R` / `goals`), so each is
+mapped to one common name. If a site renames a column and a whole field comes
+back empty, the code stops instead of quietly producing a broken dataset.
+
+```{r standardize}
+standardize <- function(tbl) {
+  tibble(
+    team       = tbl$team,
+    league     = tbl$league,
+    season     = tbl$season,
+    date_raw   = pick_col(tbl, c("date_game", "date"), "^Date"),
+    location   = pick_col(tbl, c("game_location", "homeORvis", "location")),
+    opponent   = pick_col(tbl, c("opp_name", "opp_ID", "opp_id", "opponent"), "^Opponent$"),
+    result     = pick_col(tbl, c("game_result", "win_loss_result", "game_outcome", "result"), "W/L"),
+    team_score = pick_col(tbl, c("pts", "R", "goals")),
+    opp_score  = pick_col(tbl, c("opp_pts", "RA", "opp_goals")),
+    attendance_raw = pick_col(tbl, c("attendance", "attend"), "^Att"),
+    day_or_night   = pick_col(tbl, c("day_or_night"), "^D/N$"),
+    start_time     = pick_col(tbl, c("game_start_time", "time_game"))
+  )
+}
+
+games_raw <- map_dfr(sr_tables, standardize)
+
+empty_fields <- games_raw |>
+  group_by(league) |>
+  summarise(across(c(date_raw, location, result, attendance_raw, team_score),
+                   ~ mean(is.na(.x)))) |>
+  pivot_longer(-league, names_to = "field", values_to = "share_missing") |>
+  filter(share_missing > 0.9)
+if (nrow(empty_fields) > 0) {
+  print(empty_fields)
+  stop("A field is empty for a whole league. Add the site's column name to standardize().")
+}
+nrow(games_raw)
+```
+
+### Games: types, dates, and derived fields
+
+- **Dates:** Baseball-Reference writes "Thursday, Mar 28 (1)" with no year; the
+  "(1)"/"(2)" marks a doubleheader. We add the season year and keep the game number.
+- **Attendance and scores:** text such as "38,214" becomes a number; blank becomes `NA`.
+- **Winning % before the game:** computed from all games (home *and* away) played
+  before that one, because that is what a fan knows when buying a ticket. This is
+  done *before* away games are removed.
+
+```{r types}
+games <- games_raw |>
+  mutate(
+    season_year = if_else(league == "MLB", season, season - 1L),
+    game_date   = parse_sr_date(date_raw, season_year),
+    dh_game     = coalesce(as.integer(str_match(date_raw, "\\((\\d)\\)")[, 2]), 1L),
+    location    = str_squish(coalesce(location, "")),
+    home_away   = case_when(location == "" ~ "Home", location == "@" ~ "Away", TRUE ~ "Neutral"),
+    result      = str_squish(result),
+    played      = !is.na(result) & result != "",
+    win         = str_detect(coalesce(result, ""), "^W"),
+    team_score  = parse_number(team_score),
+    opp_score   = parse_number(opp_score),
+    attendance  = parse_number(attendance_raw)
+  ) |>
+  arrange(team, season, game_date, dh_game) |>
+  group_by(team, season) |>
+  mutate(
+    games_before     = cumsum(played) - played,
+    wins_before      = cumsum(win & played) - (win & played),
+    pre_game_win_pct = if_else(games_before > 0, wins_before / games_before, NA_real_),
+    season_win_pct   = sum(win & played) / sum(played)
+  ) |>
+  ungroup()
+```
+
+### Games: keep played home games, and log every removal
+
+```{r filter}
+cleaning_log <- tibble(
+  step = c("Rows scraped (all teams, all seasons)",
+           "Removed: away games",
+           "Removed: neutral-site games (e.g., international series)",
+           "Removed: scheduled games not yet played",
+           "Removed: unparseable dates"),
+  rows = c(nrow(games),
+           sum(games$home_away == "Away"),
+           sum(games$home_away == "Neutral"),
+           sum(games$home_away == "Home" & !games$played),
+           sum(games$home_away == "Home" & games$played & is.na(games$game_date)))
+)
+
+home <- games |> filter(home_away == "Home", played, !is.na(game_date))
+n_before <- nrow(home)
+home <- home |> distinct(team, game_date, dh_game, .keep_all = TRUE)
+cleaning_log <- bind_rows(
+  cleaning_log,
+  tibble(step = c("Removed: duplicate games (same team, date, game #)", "Home games kept"),
+         rows = c(n_before - nrow(home), nrow(home)))
+)
+knitr::kable(cleaning_log)
+```
+
+### Games: context features
+
+- **COVID era:** no fans in MLB 2020 or most of the 2020–21 NBA/NHL seasons, and
+  capacity limits in MLB until Illinois fully reopened on June 11, 2021. These
+  games are **flagged, not deleted**, and excluded from analysis later.
+- **Day/night:** Baseball-Reference gives D/N. Basketball-Reference gives a start
+  time (Eastern), and anything before 5 PM counts as a day game. Hockey-Reference
+  gives no start time, so NHL `day_night` is `NA`.
+- **Rivalry:** opponents listed in `RIVALS` in `R/helpers.R`.
+
+```{r features}
+rival_flag <- function(team, opponent) {
+  pat <- RIVALS$opponent_pattern[match(team, RIVALS$team)]
+  !is.na(pat) & str_detect(coalesce(opponent, ""), coalesce(pat, "$^"))
+}
+start_hour <- function(x) {
+  m <- str_match(str_to_lower(coalesce(x, "")), "(\\d{1,2}):(\\d{2})\\s*([ap])")
+  as.integer(m[, 2]) %% 12 + if_else(m[, 4] == "p", 12L, 0L)
+}
+
+games_clean <- home |>
+  left_join(TEAMS |> select(team, venue), by = "team") |>
+  mutate(
+    season_label  = if_else(league == "MLB", as.character(season),
+                            paste0(season - 1, "-", str_sub(season, 3, 4))),
+    season_status = case_when(
+      league == "MLB" & season == year(Sys.Date()) & month(Sys.Date()) %in% 3:9 ~ "In progress",
+      league != "MLB" & season == max(WINTER_SEASONS) ~ "In progress",
+      TRUE ~ "Complete"),
+    day_of_week = as.character(wday(game_date, label = TRUE, abbr = TRUE)),
+    weekend     = day_of_week %in% c("Fri", "Sat", "Sun"),
+    month       = as.character(month(game_date, label = TRUE, abbr = TRUE)),
+    day_night   = case_when(
+      day_or_night == "D" ~ "Day",
+      day_or_night == "N" ~ "Night",
+      !is.na(start_hour(start_time)) & start_hour(start_time) < 17 ~ "Day",
+      !is.na(start_hour(start_time)) ~ "Night",
+      TRUE ~ NA_character_),
+    rivalry   = rival_flag(team, opponent),
+    covid_era = (league == "MLB" & season == 2020) |
+                (league == "MLB" & season == 2021 & game_date < as.Date("2021-06-11")) |
+                (league %in% c("NBA", "NHL") & season == 2021),
+    game_id   = paste(str_remove(team, "Chicago "), game_date, dh_game, sep = "_")
+  ) |>
+  select(game_id, team, league, venue, season, season_label, season_status,
+         game_date, dh_game, day_of_week, weekend, month, day_night,
+         opponent, rivalry, result, win, team_score, opp_score,
+         pre_game_win_pct, season_win_pct, attendance, covid_era)
+
+glimpse(games_clean)
+```
+
+### Capacity: pull the number out of the infobox text
+
+Footnote markers like `[2]` are removed, then a regular expression takes the
+first number (the current capacity). For the United Center it takes the number
+labelled *Basketball* or *Ice hockey*.
+
+```{r capacity}
+number_after <- function(text, label = NULL) {
+  text <- str_remove_all(text, "\\[[^\\]]*\\]")
+  if (is.null(label)) return(parse_number(str_extract(text, "[0-9]{1,3}(,[0-9]{3})+")))
+  m <- str_match(text, regex(paste0(label, "[^0-9]{0,30}([0-9]{1,3}(,[0-9]{3})+)"), ignore_case = TRUE))
+  parse_number(m[, 2])
+}
+cap_text <- set_names(capacity_raw$capacity_text, capacity_raw$venue)
+
+capacity_clean <- tribble(
+  ~venue,          ~league, ~capacity,
+  "Wrigley Field", "MLB",   number_after(cap_text[["Wrigley Field"]]),
+  "Rate Field",    "MLB",   number_after(cap_text[["Rate Field"]]),
+  "United Center", "NBA",   number_after(cap_text[["United Center"]], "Basketball"),
+  "United Center", "NHL",   number_after(cap_text[["United Center"]], "(?:Ice )?hockey")
+)
+if (any(is.na(capacity_clean$capacity))) stop("A capacity failed to parse; check capacity_raw.csv.")
+knitr::kable(capacity_clean)
+```
+
+### Weather: rename and type
+
+```{r weather}
+weather_clean <- weather_raw |>
+  transmute(venue, game_date = as.Date(time),
+            temp_max_f = temperature_2m_max, temp_min_f = temperature_2m_min,
+            precip_in = precipitation_sum, snow_in = snowfall_sum,
+            wind_max_mph = wind_speed_10m_max) |>
+  distinct(venue, game_date, .keep_all = TRUE)
+summary(weather_clean |> select(-venue))
+```
 
 ## Save the cleaned data
 
-Write to `../data/processed/`.
+```{r save}
+write_csv(games_clean,    pp("data/processed/games_clean.csv"))
+write_csv(capacity_clean, pp("data/processed/capacity_clean.csv"))
+write_csv(weather_clean,  pp("data/processed/weather_clean.csv"))
+write_csv(cleaning_log,   pp("data/processed/cleaning_log.csv"))
+```
