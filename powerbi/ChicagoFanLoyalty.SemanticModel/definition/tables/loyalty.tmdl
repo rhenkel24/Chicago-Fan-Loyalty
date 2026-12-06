@@ -1,0 +1,119 @@
+table loyalty
+	lineageTag: ea2c0ea1-a08a-dd3a-7527-3e7f32f05f7a
+
+	measure 'Win Sensitivity' = AVERAGE(loyalty[win_sensitivity_per_10pts]) * 100
+		formatString: 0.0
+		lineageTag: 03bac195-010a-f8fa-aa9e-803b728ab886
+
+	measure 'Crowd Kept in Worst Season' = AVERAGE(loyalty[attendance_retained_in_worst])
+		formatString: 0%
+		lineageTag: 56fb0a42-ef36-db90-8d8c-ecc18e93fde1
+
+	column team
+		dataType: string
+		lineageTag: 6429bf50-5739-b2b4-b088-60a0ec5b5de6
+		summarizeBy: none
+		sourceColumn: team
+
+		annotation SummarizationSetBy = User
+
+	column league
+		dataType: string
+		lineageTag: 0b8d7b55-fc79-f325-15a2-707c4a8bbae3
+		summarizeBy: none
+		sourceColumn: league
+
+		annotation SummarizationSetBy = User
+
+	column seasons
+		dataType: int64
+		lineageTag: e13adeb7-a1af-36aa-ac9a-aee46cc112b2
+		summarizeBy: none
+		sourceColumn: seasons
+
+		annotation SummarizationSetBy = User
+
+	column win_sensitivity_per_10pts
+		dataType: double
+		lineageTag: ddd860f1-0993-7a86-448a-8cc99163570f
+		summarizeBy: none
+		sourceColumn: win_sensitivity_per_10pts
+
+		annotation SummarizationSetBy = User
+
+	column correlation
+		dataType: double
+		lineageTag: d9ed25eb-0b99-3e56-660e-bf6d9f683da2
+		summarizeBy: none
+		sourceColumn: correlation
+
+		annotation SummarizationSetBy = User
+
+	column mean_capacity_pct
+		dataType: double
+		lineageTag: 1db9bfc0-fa89-c493-1637-975fad600844
+		summarizeBy: none
+		sourceColumn: mean_capacity_pct
+
+		annotation SummarizationSetBy = User
+
+	column best_win_pct
+		dataType: double
+		lineageTag: 488c0715-ea42-bb30-0485-7f0b2daa27af
+		summarizeBy: none
+		sourceColumn: best_win_pct
+
+		annotation SummarizationSetBy = User
+
+	column worst_win_pct
+		dataType: double
+		lineageTag: 44405837-a796-aef6-0382-f4a3f2108af4
+		summarizeBy: none
+		sourceColumn: worst_win_pct
+
+		annotation SummarizationSetBy = User
+
+	column capacity_in_best_season
+		dataType: double
+		lineageTag: da5da683-9cb4-0b4c-b806-c56e98b7a228
+		summarizeBy: none
+		sourceColumn: capacity_in_best_season
+
+		annotation SummarizationSetBy = User
+
+	column capacity_in_worst_season
+		dataType: double
+		lineageTag: e9382786-5bb8-2425-d534-57d2c71dcd06
+		summarizeBy: none
+		sourceColumn: capacity_in_worst_season
+
+		annotation SummarizationSetBy = User
+
+	column attendance_retained_in_worst
+		dataType: double
+		lineageTag: 7911ad3c-d6c7-a8cb-d77c-72b9ae9d0552
+		summarizeBy: none
+		sourceColumn: attendance_retained_in_worst
+
+		annotation SummarizationSetBy = User
+
+	column loyalty_rank
+		dataType: double
+		lineageTag: 1a4a4206-a42c-c070-d684-3a6ea8bf6df7
+		summarizeBy: none
+		sourceColumn: loyalty_rank
+
+		annotation SummarizationSetBy = User
+
+	partition loyalty = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/rhenkel24/Chicago-Fan-Loyalty/main/data/processed/chicago_fan_loyalty.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    NoNA = Table.TransformColumns(Promoted, {}, each if _ = "NA" or _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(NoNA, {{"team", type text}, {"league", type text}, {"seasons", Int64.Type}, {"win_sensitivity_per_10pts", type number}, {"correlation", type number}, {"mean_capacity_pct", type number}, {"best_win_pct", type number}, {"worst_win_pct", type number}, {"capacity_in_best_season", type number}, {"capacity_in_worst_season", type number}, {"attendance_retained_in_worst", type number}, {"loyalty_rank", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

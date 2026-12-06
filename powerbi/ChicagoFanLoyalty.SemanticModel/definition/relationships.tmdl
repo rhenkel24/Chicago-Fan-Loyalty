@@ -1,0 +1,7 @@
+relationship 5861d68e-8a3b-5534-a1d8-b7d85679e5a5
+	fromColumn: games.team
+	toColumn: loyalty.team
+
+relationship eea36b82-1123-d8ae-ae41-2e93145c55db
+	fromColumn: team_seasons.team
+	toColumn: loyalty.team

@@ -47,6 +47,12 @@ Coverage: MLB 2015–2026; NBA and NHL 2015-16 through the current 2026-27 seaso
 
 Shared settings (teams, seasons, stadium coordinates, rivalries) and helper functions are in `R/helpers.R`. Raw files go in `data/raw/`; the cleaned and merged files go in `data/processed/`.
 
+## Dashboard (Power BI)
+
+The Power BI report source is in `powerbi/` as a Power BI Project (`ChicagoFanLoyalty.pbip`). It reads the three final CSVs straight from this repository's `data/processed/` folder, so it always shows the latest pipeline output. To open it: Power BI Desktop → File → Open → `powerbi/ChicagoFanLoyalty.pbip`, then Home → Refresh (choose **Anonymous** if asked how to connect to the web source).
+
+Pages: overview · winning vs crowds · loyalty ranking · attendance over time · Bulls spotlight · winning vs losing record · day of week · rivalry games · weather · takeaways.
+
 ## How to Reproduce
 
 1. R version: 4.3 or newer. Packages: rvest, httr2, dplyr, tidyr, readr, stringr, lubridate, purrr, tibble, ggplot2, jsonlite, rmarkdown, knitr, scales, rlang (`run_all.R` installs any that are missing).

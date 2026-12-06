@@ -1,0 +1,49 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "9ee5b2c0a63fa6c42937",
+  "position": {
+    "x": 20,
+    "y": 10,
+    "z": 0,
+    "height": 90,
+    "width": 1240,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Crosstown games pack Rate Field",
+                    "textStyle": {
+                      "fontSize": "22pt",
+                      "color": "#252423",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "White Sox games vs the Cubs are 94% full, compared with 52% for every other Sox game. Rivalries: Cubs-Cardinals/Sox, Bulls-Pistons, Hawks-Red Wings/Blues.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#605E5C"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

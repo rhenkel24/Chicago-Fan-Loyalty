@@ -1,0 +1,15 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["games","team_seasons","loyalty"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref table games
+ref table team_seasons
+ref table loyalty

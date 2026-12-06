@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "c5db4218b1be75f28303",
+  "displayName": "3. Loyalty Ranking",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

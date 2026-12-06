@@ -1,0 +1,71 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "f8e4dde48aa1c71efae7",
+  "position": {
+    "x": 40,
+    "y": 30,
+    "z": 0,
+    "height": 230,
+    "width": 1200,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Do Chicago Fans Show Up for Losing Teams?",
+                    "textStyle": {
+                      "fontSize": "30pt",
+                      "color": "#252423",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Reagan Henkel  ·  ISA 401 Final Project  ·  Section A  ·  Solo project",
+                    "textStyle": {
+                      "fontSize": "14pt",
+                      "color": "#605E5C"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Answer: Bulls and Blackhawks fans do. Baseball fans, especially White Sox fans, mostly don't, unless it's a warm weekend or the Cubs are in town.",
+                    "textStyle": {
+                      "fontSize": "14pt",
+                      "color": "#252423"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Data: 2,743 home games for the Cubs, White Sox, Bulls and Blackhawks, 2015-2026, scraped from Sports-Reference and Wikipedia plus the Open-Meteo weather API. COVID-era games are excluded.",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#605E5C"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

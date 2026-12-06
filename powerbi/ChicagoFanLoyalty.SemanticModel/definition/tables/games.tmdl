@@ -1,0 +1,341 @@
+table games
+	lineageTag: 9cfa7aef-cc61-936b-70aa-ec6729329eda
+
+	measure 'Avg Capacity %' = CALCULATE(AVERAGE(games[capacity_pct]), games[include_in_analysis] = TRUE())
+		formatString: 0%
+		lineageTag: 6dbd0823-aa2c-8ab4-6bce-09c216325a3a
+
+	measure 'Home Games' = CALCULATE(COUNTROWS(games), games[include_in_analysis] = TRUE())
+		formatString: #,0
+		lineageTag: 0e51217d-b9fd-b1a7-859e-b1d389264acc
+
+	measure 'Avg Attendance' = CALCULATE(AVERAGE(games[attendance]), games[include_in_analysis] = TRUE())
+		formatString: #,0
+		lineageTag: d8332e9d-6cb8-0121-8f20-3d6847549286
+
+	measure 'Bulls Capacity %' = CALCULATE([Avg Capacity %], games[team] = "Chicago Bulls")
+		formatString: 0%
+		lineageTag: 039a586f-39bc-cbdf-dfb3-1cce19c8d593
+
+	measure 'Bulls Games' = CALCULATE([Home Games], games[team] = "Chicago Bulls")
+		formatString: #,0
+		lineageTag: 18ce75fc-d81c-77e5-ac32-2e2c403af040
+
+	measure 'Bulls Games 95% Full' = CALCULATE([Home Games], games[team] = "Chicago Bulls", games[capacity_pct] >= 0.95)
+		formatString: #,0
+		lineageTag: 6f2d2d5a-3b2d-9ec0-58c8-1cae949c5a11
+
+	measure 'MLB Capacity %' = CALCULATE([Avg Capacity %], games[league] = "MLB")
+		formatString: 0%
+		lineageTag: 2babd06a-5bda-79c0-6d36-6a5fb3b12ff5
+
+	column game_id
+		dataType: string
+		lineageTag: c3f57c6f-77af-cc56-7c8a-c8b74305b041
+		summarizeBy: none
+		sourceColumn: game_id
+
+		annotation SummarizationSetBy = User
+
+	column team
+		dataType: string
+		lineageTag: 346312c8-6d9c-60d3-ca1c-53c48772b46e
+		summarizeBy: none
+		sourceColumn: team
+
+		annotation SummarizationSetBy = User
+
+	column league
+		dataType: string
+		lineageTag: 1278a046-2b4b-2e5a-c4f7-6a6a34326488
+		summarizeBy: none
+		sourceColumn: league
+
+		annotation SummarizationSetBy = User
+
+	column venue
+		dataType: string
+		lineageTag: 0c91dfa0-2bf0-a9eb-dcd5-7837dfa43ac9
+		summarizeBy: none
+		sourceColumn: venue
+
+		annotation SummarizationSetBy = User
+
+	column season
+		dataType: int64
+		formatString: 0
+		lineageTag: f53db113-7674-29ca-6dcd-b70e4ef7d9d4
+		summarizeBy: none
+		sourceColumn: season
+
+		annotation SummarizationSetBy = User
+
+	column season_label
+		dataType: string
+		lineageTag: bd6d93cb-6813-304c-1bff-d912b6f31cfa
+		summarizeBy: none
+		sourceColumn: season_label
+
+		annotation SummarizationSetBy = User
+
+	column season_status
+		dataType: string
+		lineageTag: 0f992981-d771-4700-7c9a-0467d6cc538e
+		summarizeBy: none
+		sourceColumn: season_status
+
+		annotation SummarizationSetBy = User
+
+	column game_date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: a35f5680-b05c-b793-4f96-06c09de7953d
+		summarizeBy: none
+		sourceColumn: game_date
+
+		annotation SummarizationSetBy = User
+
+	column dh_game
+		dataType: int64
+		lineageTag: 2f335c32-319e-1982-200e-f2b012365cb9
+		summarizeBy: none
+		sourceColumn: dh_game
+
+		annotation SummarizationSetBy = User
+
+	column day_of_week
+		dataType: string
+		lineageTag: 2a592af2-4006-d2db-23c7-44578bfe0bd7
+		summarizeBy: none
+		sourceColumn: day_of_week
+		sortByColumn: day_num
+
+		annotation SummarizationSetBy = User
+
+	column weekend
+		dataType: boolean
+		lineageTag: ea3c0a08-b12f-a5b5-c239-9fadf4bb627b
+		summarizeBy: none
+		sourceColumn: weekend
+
+		annotation SummarizationSetBy = User
+
+	column month
+		dataType: string
+		lineageTag: ae330415-8977-a6cf-f1c9-64f83b276ac2
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = User
+
+	column day_night
+		dataType: string
+		lineageTag: ffa8f756-aecb-dcb7-23b4-9c5da1491901
+		summarizeBy: none
+		sourceColumn: day_night
+
+		annotation SummarizationSetBy = User
+
+	column opponent
+		dataType: string
+		lineageTag: cda4aa0d-15ac-b8f8-0ad5-62e8d00397ed
+		summarizeBy: none
+		sourceColumn: opponent
+
+		annotation SummarizationSetBy = User
+
+	column rivalry
+		dataType: boolean
+		lineageTag: fb762364-5920-d517-3c1f-c10f9bb27eff
+		summarizeBy: none
+		sourceColumn: rivalry
+
+		annotation SummarizationSetBy = User
+
+	column result
+		dataType: string
+		lineageTag: 63f0cb38-6e2c-f0ff-e82f-90a0dc3bf3eb
+		summarizeBy: none
+		sourceColumn: result
+
+		annotation SummarizationSetBy = User
+
+	column win
+		dataType: boolean
+		lineageTag: db4f16d2-2691-d309-5d5c-3631f3aaea45
+		summarizeBy: none
+		sourceColumn: win
+
+		annotation SummarizationSetBy = User
+
+	column team_score
+		dataType: int64
+		lineageTag: b5399422-9690-2562-8969-22b76c52fc98
+		summarizeBy: none
+		sourceColumn: team_score
+
+		annotation SummarizationSetBy = User
+
+	column opp_score
+		dataType: int64
+		lineageTag: 3d11d0b3-efb1-a237-7c19-de9e3382020d
+		summarizeBy: none
+		sourceColumn: opp_score
+
+		annotation SummarizationSetBy = User
+
+	column pre_game_win_pct
+		dataType: double
+		lineageTag: fa3301b4-0c25-500b-f855-ab42522648a9
+		summarizeBy: none
+		sourceColumn: pre_game_win_pct
+
+		annotation SummarizationSetBy = User
+
+	column season_win_pct
+		dataType: double
+		lineageTag: 0067a5e1-689b-46cd-f241-c3edff41f44d
+		summarizeBy: none
+		sourceColumn: season_win_pct
+
+		annotation SummarizationSetBy = User
+
+	column attendance
+		dataType: int64
+		lineageTag: e5233e18-5310-e0b9-c2e0-f9830967856f
+		summarizeBy: none
+		sourceColumn: attendance
+
+		annotation SummarizationSetBy = User
+
+	column covid_era
+		dataType: boolean
+		lineageTag: 9b2e3bae-3e83-5246-a633-5381e33f0176
+		summarizeBy: none
+		sourceColumn: covid_era
+
+		annotation SummarizationSetBy = User
+
+	column capacity
+		dataType: int64
+		lineageTag: b87e1089-fb2c-3c97-d6a2-305500a82a14
+		summarizeBy: none
+		sourceColumn: capacity
+
+		annotation SummarizationSetBy = User
+
+	column temp_max_f
+		dataType: double
+		lineageTag: a1c01bc5-349c-1b10-7a9f-02f187cdbb3e
+		summarizeBy: none
+		sourceColumn: temp_max_f
+
+		annotation SummarizationSetBy = User
+
+	column temp_min_f
+		dataType: double
+		lineageTag: e451cfb8-700b-ab16-74a7-0154c244dc86
+		summarizeBy: none
+		sourceColumn: temp_min_f
+
+		annotation SummarizationSetBy = User
+
+	column precip_in
+		dataType: double
+		lineageTag: 33e3bc76-2dda-da03-9e39-b62988adfab1
+		summarizeBy: none
+		sourceColumn: precip_in
+
+		annotation SummarizationSetBy = User
+
+	column snow_in
+		dataType: double
+		lineageTag: 0ddd3580-220a-46c0-b52c-773aa528dbc6
+		summarizeBy: none
+		sourceColumn: snow_in
+
+		annotation SummarizationSetBy = User
+
+	column wind_max_mph
+		dataType: double
+		lineageTag: 804f081f-1f5b-ad81-9972-c87c3127b46e
+		summarizeBy: none
+		sourceColumn: wind_max_mph
+
+		annotation SummarizationSetBy = User
+
+	column capacity_pct
+		dataType: double
+		lineageTag: c5cf3b88-3f6b-2853-612e-89c093075e77
+		summarizeBy: none
+		sourceColumn: capacity_pct
+
+		annotation SummarizationSetBy = User
+
+	column include_in_analysis
+		dataType: boolean
+		lineageTag: 8c5c09bf-9eb8-ffd8-35a0-175ae243933b
+		summarizeBy: none
+		sourceColumn: include_in_analysis
+
+		annotation SummarizationSetBy = User
+
+	column day_num
+		dataType: int64
+		lineageTag: 6c6d2b11-e549-9e84-5f65-f95e96fe37c7
+		summarizeBy: none
+		sourceColumn: day_num
+
+		annotation SummarizationSetBy = User
+
+	column temp_bin
+		dataType: string
+		lineageTag: 9c618882-da58-276f-bf94-304df857f5c0
+		summarizeBy: none
+		sourceColumn: temp_bin
+		sortByColumn: temp_bin_order
+
+		annotation SummarizationSetBy = User
+
+	column temp_bin_order
+		dataType: int64
+		lineageTag: b7dca8d8-e089-7c4a-bd88-a0399c43621f
+		summarizeBy: none
+		sourceColumn: temp_bin_order
+
+		annotation SummarizationSetBy = User
+
+	column record_going_in
+		dataType: string
+		lineageTag: 0efd8ed4-0164-366e-4fc3-e33213f5fa5b
+		summarizeBy: none
+		sourceColumn: record_going_in
+
+		annotation SummarizationSetBy = User
+
+	column rivalry_label
+		dataType: string
+		lineageTag: 4de9e9d7-48b9-3e2c-6838-1e0db7c42ff0
+		summarizeBy: none
+		sourceColumn: rivalry_label
+
+		annotation SummarizationSetBy = User
+
+	partition games = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/rhenkel24/Chicago-Fan-Loyalty/main/data/processed/chicago_home_games.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    NoNA = Table.TransformColumns(Promoted, {}, each if _ = "NA" or _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(NoNA, {{"game_id", type text}, {"team", type text}, {"league", type text}, {"venue", type text}, {"season", Int64.Type}, {"season_label", type text}, {"season_status", type text}, {"game_date", type date}, {"dh_game", Int64.Type}, {"day_of_week", type text}, {"month", type text}, {"day_night", type text}, {"opponent", type text}, {"result", type text}, {"team_score", Int64.Type}, {"opp_score", Int64.Type}, {"pre_game_win_pct", type number}, {"season_win_pct", type number}, {"attendance", Int64.Type}, {"capacity", Int64.Type}, {"temp_max_f", type number}, {"temp_min_f", type number}, {"precip_in", type number}, {"snow_in", type number}, {"wind_max_mph", type number}, {"capacity_pct", type number}}, "en-US"),
+				    Bools = Table.TransformColumns(Typed, {{"weekend", each if _ = null then null else Text.Upper(_) = "TRUE", type logical}, {"rivalry", each if _ = null then null else Text.Upper(_) = "TRUE", type logical}, {"win", each if _ = null then null else Text.Upper(_) = "TRUE", type logical}, {"covid_era", each if _ = null then null else Text.Upper(_) = "TRUE", type logical}, {"include_in_analysis", each if _ = null then null else Text.Upper(_) = "TRUE", type logical}}),
+				    Add_day_num = Table.AddColumn(Bools, "day_num", each Date.DayOfWeek([game_date], Day.Monday) + 1, Int64.Type),
+				    Add_temp_bin = Table.AddColumn(Add_day_num, "temp_bin", each if [temp_max_f] = null then null else if [temp_max_f] < 50 then "Under 50°F" else if [temp_max_f] < 70 then "50-69°F" else if [temp_max_f] < 85 then "70-84°F" else "85°F and up", type text),
+				    Add_temp_bin_order = Table.AddColumn(Add_temp_bin, "temp_bin_order", each if [temp_max_f] = null then null else if [temp_max_f] < 50 then 1 else if [temp_max_f] < 70 then 2 else if [temp_max_f] < 85 then 3 else 4, Int64.Type),
+				    Add_record_going_in = Table.AddColumn(Add_temp_bin_order, "record_going_in", each if [pre_game_win_pct] = null then "First game" else if [pre_game_win_pct] >= 0.5 then "Winning record" else "Losing record", type text),
+				    Add_rivalry_label = Table.AddColumn(Add_record_going_in, "rivalry_label", each if [rivalry] = true then "Rivalry game" else "Other games", type text)
+				in
+				    Add_rivalry_label
+
+	annotation PBI_ResultType = Table

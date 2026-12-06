@@ -1,0 +1,120 @@
+table team_seasons
+	lineageTag: 0b1724b7-704f-809e-7148-ca9aace76823
+
+	measure 'Season Capacity %' = AVERAGE(team_seasons[avg_capacity_pct])
+		formatString: 0%
+		lineageTag: 5f38f924-1da9-855f-6589-457eb6ba7500
+
+	measure 'Season Win %' = AVERAGE(team_seasons[season_win_pct])
+		formatString: 0%
+		lineageTag: 15eafcda-4275-30cf-f41e-9b09edf2858f
+
+	column team
+		dataType: string
+		lineageTag: 3d555be4-0659-9c9a-1cb4-dcbad597ac00
+		summarizeBy: none
+		sourceColumn: team
+
+		annotation SummarizationSetBy = User
+
+	column league
+		dataType: string
+		lineageTag: 171ab03c-4e2d-a25f-e214-516b48633daf
+		summarizeBy: none
+		sourceColumn: league
+
+		annotation SummarizationSetBy = User
+
+	column venue
+		dataType: string
+		lineageTag: 04f65fa9-38ba-21dd-3c1d-0e4a3271450e
+		summarizeBy: none
+		sourceColumn: venue
+
+		annotation SummarizationSetBy = User
+
+	column season
+		dataType: int64
+		formatString: 0
+		lineageTag: b62ca344-7ddc-c762-6d95-919f2197cacd
+		summarizeBy: none
+		sourceColumn: season
+
+		annotation SummarizationSetBy = User
+
+	column season_label
+		dataType: string
+		lineageTag: d54f9a2c-7c9e-882d-efa6-1819543ad5af
+		summarizeBy: none
+		sourceColumn: season_label
+
+		annotation SummarizationSetBy = User
+
+	column season_status
+		dataType: string
+		lineageTag: 45a455e1-3611-63b6-0b27-480dc0a0d7ce
+		summarizeBy: none
+		sourceColumn: season_status
+
+		annotation SummarizationSetBy = User
+
+	column home_games
+		dataType: int64
+		lineageTag: 5e247054-4e07-82a0-7884-2ac404d13b61
+		summarizeBy: none
+		sourceColumn: home_games
+
+		annotation SummarizationSetBy = User
+
+	column avg_attendance
+		dataType: double
+		lineageTag: 4699aac5-2c5f-3d53-784b-83d7e6a655a4
+		summarizeBy: none
+		sourceColumn: avg_attendance
+
+		annotation SummarizationSetBy = User
+
+	column total_attendance
+		dataType: double
+		lineageTag: 4b1298d7-4611-9355-9dd5-eafd4c239b7d
+		summarizeBy: none
+		sourceColumn: total_attendance
+
+		annotation SummarizationSetBy = User
+
+	column avg_capacity_pct
+		dataType: double
+		lineageTag: 276211fb-47f9-246b-bd3e-ec5dc7c7065d
+		summarizeBy: none
+		sourceColumn: avg_capacity_pct
+
+		annotation SummarizationSetBy = User
+
+	column season_win_pct
+		dataType: double
+		lineageTag: e62a18e8-6beb-eea9-e2d2-c6289e6a3ebb
+		summarizeBy: none
+		sourceColumn: season_win_pct
+
+		annotation SummarizationSetBy = User
+
+	column attendance_change_pct
+		dataType: double
+		lineageTag: 816e6e0a-25b2-41d2-c456-3d78a964763d
+		summarizeBy: none
+		sourceColumn: attendance_change_pct
+
+		annotation SummarizationSetBy = User
+
+	partition team_seasons = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/rhenkel24/Chicago-Fan-Loyalty/main/data/processed/chicago_team_seasons.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    NoNA = Table.TransformColumns(Promoted, {}, each if _ = "NA" or _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(NoNA, {{"team", type text}, {"league", type text}, {"venue", type text}, {"season", Int64.Type}, {"season_label", type text}, {"season_status", type text}, {"home_games", Int64.Type}, {"avg_attendance", type number}, {"total_attendance", type number}, {"avg_capacity_pct", type number}, {"season_win_pct", type number}, {"attendance_change_pct", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
