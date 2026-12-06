@@ -2,109 +2,58 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "08b2acc01ad6c2ff440e",
   "position": {
-    "x": 360,
-    "y": 280,
+    "x": 0,
+    "y": 159,
     "z": 3000,
-    "height": 400,
-    "width": 880,
+    "height": 5,
+    "width": 1280,
     "tabOrder": 3000
   },
   "visual": {
-    "visualType": "clusteredBarChart",
-    "query": {
-      "queryState": {
-        "Category": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "loyalty"
-                    }
-                  },
-                  "Property": "team"
-                }
-              },
-              "queryRef": "loyalty.team",
-              "nativeQueryRef": "team",
-              "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "games"
-                    }
-                  },
-                  "Property": "Avg Capacity %"
-                }
-              },
-              "queryRef": "games.Avg Capacity %",
-              "nativeQueryRef": "Avg Capacity %"
-            }
-          ]
-        }
-      },
-      "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Measure": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "games"
-                  }
-                },
-                "Property": "Avg Capacity %"
-              }
-            },
-            "direction": "Descending"
-          }
-        ]
-      }
-    },
-    "visualContainerObjects": {
-      "title": [
+    "visualType": "shape",
+    "objects": {
+      "shape": [
         {
           "properties": {
-            "show": {
+            "tileShape": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "text": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Average % of stadium capacity filled, by team'"
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "14D"
-                }
-              }
-            },
-            "titleWrap": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
+                  "Value": "'rectangle'"
                 }
               }
             }
           }
         }
       ],
-      "subTitle": [
+      "fill": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "outline": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
         {
           "properties": {
             "show": {
@@ -114,10 +63,21 @@
                 }
               }
             },
-            "text": {
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#B3DDF2'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
               "expr": {
                 "Literal": {
-                  "Value": "'Bulls and Blackhawks regularly report crowds above listed capacity (standing room)'"
+                  "Value": "0D"
                 }
               }
             }

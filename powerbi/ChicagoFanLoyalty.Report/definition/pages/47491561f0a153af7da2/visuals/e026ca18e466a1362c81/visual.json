@@ -2,88 +2,85 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "e026ca18e466a1362c81",
   "position": {
-    "x": 40,
-    "y": 30,
+    "x": 0,
+    "y": 0,
     "z": 0,
-    "height": 660,
-    "width": 1200,
+    "height": 78,
+    "width": 1280,
     "tabOrder": 0
   },
   "visual": {
-    "visualType": "textbox",
+    "visualType": "shape",
     "objects": {
-      "general": [
+      "shape": [
         {
           "properties": {
-            "paragraphs": [
-              {
-                "textRuns": [
-                  {
-                    "value": "Takeaways",
-                    "textStyle": {
-                      "fontSize": "28pt",
-                      "color": "#252423",
-                      "fontWeight": "bold"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "1. Price on brand where demand is loyal. Bulls and Blackhawks crowds barely depend on the record, so the arena experience is the product.",
-                    "textStyle": {
-                      "fontSize": "15pt",
-                      "color": "#252423"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "2. Price on performance and the calendar where it isn't. White Sox demand follows winning, weekends and weather: use dynamic pricing and target promotions at cold weeknights instead of across-the-board discounts.",
-                    "textStyle": {
-                      "fontSize": "15pt",
-                      "color": "#252423"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "3. Treat the Crosstown series as premium inventory. It is the Sox' best-attended matchup by far.",
-                    "textStyle": {
-                      "fontSize": "15pt",
-                      "color": "#252423"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "Limitations: reported attendance counts tickets distributed, not people in seats; capacity is today's listed figure for every season; about 10 seasons per team is descriptive, not causal.",
-                    "textStyle": {
-                      "fontSize": "12pt",
-                      "color": "#605E5C"
-                    }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": "Data pipeline and code: github.com/rhenkel24/chicago-fan-loyalty",
-                    "textStyle": {
-                      "fontSize": "12pt",
-                      "color": "#605E5C"
-                    }
-                  }
-                ]
+            "tileShape": {
+              "expr": {
+                "Literal": {
+                  "Value": "'rectangle'"
+                }
               }
-            ]
+            }
+          }
+        }
+      ],
+      "fill": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "outline": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0B1F3A'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
           }
         }
       ]

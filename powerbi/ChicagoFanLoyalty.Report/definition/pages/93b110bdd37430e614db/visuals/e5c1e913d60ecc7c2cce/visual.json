@@ -2,76 +2,58 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "e5c1e913d60ecc7c2cce",
   "position": {
-    "x": 20,
-    "y": 110,
+    "x": 0,
+    "y": 78,
     "z": 1000,
-    "height": 590,
-    "width": 1000,
+    "height": 5,
+    "width": 1280,
     "tabOrder": 1000
   },
   "visual": {
-    "visualType": "lineChart",
-    "query": {
-      "queryState": {
-        "Category": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "team_seasons"
-                    }
-                  },
-                  "Property": "season"
+    "visualType": "shape",
+    "objects": {
+      "shape": [
+        {
+          "properties": {
+            "tileShape": {
+              "expr": {
+                "Literal": {
+                  "Value": "'rectangle'"
                 }
-              },
-              "queryRef": "team_seasons.season",
-              "nativeQueryRef": "season",
-              "active": true
+              }
             }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "team_seasons"
-                    }
-                  },
-                  "Property": "Season Capacity %"
-                }
-              },
-              "queryRef": "team_seasons.Season Capacity %",
-              "nativeQueryRef": "Season Capacity %"
-            }
-          ]
-        },
-        "Series": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "team_seasons"
-                    }
-                  },
-                  "Property": "team"
-                }
-              },
-              "queryRef": "team_seasons.team",
-              "nativeQueryRef": "team"
-            }
-          ]
+          }
         }
-      }
+      ],
+      "fill": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "outline": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
     },
     "visualContainerObjects": {
-      "title": [
+      "background": [
         {
           "properties": {
             "show": {
@@ -81,24 +63,21 @@
                 }
               }
             },
-            "text": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Average % of capacity filled, by season'"
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#B3DDF2'"
+                    }
+                  }
                 }
               }
             },
-            "fontSize": {
+            "transparency": {
               "expr": {
                 "Literal": {
-                  "Value": "14D"
-                }
-              }
-            },
-            "titleWrap": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
+                  "Value": "0D"
                 }
               }
             }

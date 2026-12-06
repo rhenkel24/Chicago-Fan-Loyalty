@@ -1,0 +1,51 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "c358396d41331ea1dc37",
+  "position": {
+    "x": 22,
+    "y": 22,
+    "z": 4000,
+    "height": 142,
+    "width": 1050,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Do Chicago Fans Show Up for Losing Teams?",
+                    "textStyle": {
+                      "fontSize": "32pt",
+                      "color": "#FFFFFF",
+                      "fontFamily": "DIN",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cubs · White Sox · Bulls · Blackhawks   |   2,743 home games, 2015–2026   |   Reagan Henkel · ISA 401 · Section A",
+                    "textStyle": {
+                      "fontSize": "13pt",
+                      "color": "#B3DDF2",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
