@@ -8,7 +8,7 @@ Fan loyalty across the Cubs, White Sox, Bulls and Blackhawks: 2,743 home games, 
 
 | Item | Link |
 |---|---|
-| Dashboard (Power BI) | [link] |
+| Dashboard (Power BI) | [Open the report](https://app.powerbi.com/links/aAKBZwhsTJ?ctid=4605e262-b447-4aaa-aea7-f70112a6dda8&pbi_source=linkShare) (Miami University login required; Miami does not allow public Publish to web) |
 | Recorded technical presentation (YouTube, unlisted) | [link] |
 | This repository | https://github.com/rhenkel24/chicago-fan-loyalty |
 
@@ -49,7 +49,7 @@ Shared settings (teams, seasons, stadium coordinates, rivalries) and helper func
 
 ## Dashboard (Power BI)
 
-The Power BI report source is in `powerbi/` as a Power BI Project (`ChicagoFanLoyalty.pbip`). It reads the three final CSVs straight from this repository's `data/processed/` folder, so it always shows the latest pipeline output. To open it: Power BI Desktop → File → Open → `powerbi/ChicagoFanLoyalty.pbip`, then Home → Refresh (choose **Anonymous** if asked how to connect to the web source).
+The published report is [here](https://app.powerbi.com/links/aAKBZwhsTJ?ctid=4605e262-b447-4aaa-aea7-f70112a6dda8&pbi_source=linkShare) (Miami login required). The Power BI report source is in `powerbi/` as a Power BI Project (`ChicagoFanLoyalty.pbip`). It reads the three final CSVs straight from this repository's `data/processed/` folder, so it always shows the latest pipeline output. To open it: Power BI Desktop → File → Open → `powerbi/ChicagoFanLoyalty.pbip`, then Home → Refresh (choose **Anonymous** if asked how to connect to the web source).
 
 Pages: overview · winning vs crowds · loyalty ranking · attendance over time · Bulls spotlight · winning vs losing record · day of week · rivalry games · weather · takeaways.
 
