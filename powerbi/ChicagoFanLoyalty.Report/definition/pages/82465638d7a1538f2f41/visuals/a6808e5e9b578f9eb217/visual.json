@@ -32,7 +32,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Average % of capacity when the team entered the game with a winning vs. losing record",
+                    "value": "Average % of capacity, based on whether the team had a winning or losing record going into the game.",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#B3DDF2",

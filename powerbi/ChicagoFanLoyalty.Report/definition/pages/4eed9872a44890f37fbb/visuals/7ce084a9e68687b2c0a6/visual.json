@@ -227,7 +227,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Crowd kept in the worst season'"
+                  "Value": "'Crowd kept in the worst season (higher = more loyal)'"
                 }
               }
             },
@@ -279,7 +279,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Worst-season attendance as a share of best-season attendance'"
+                  "Value": "'Attendance in the lowest-winning season as a share of attendance in the highest-winning season'"
                 }
               }
             },

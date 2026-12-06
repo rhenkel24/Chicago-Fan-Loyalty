@@ -32,7 +32,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Baseball feels it most",
+                    "value": "Baseball fans respond the most",
                     "textStyle": {
                       "fontSize": "17pt",
                       "color": "#0B1F3A",
@@ -45,7 +45,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "A winning record adds about 11 points of capacity for the White Sox, 9 for the Cubs and 8 for the Blackhawks.",
+                    "value": "A winning record adds about 11 points of capacity for the White Sox, 9 for the Cubs, and 8 for the Blackhawks.",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#51627A",
@@ -57,7 +57,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "For the Bulls it adds only about 4.",
+                    "value": "For the Bulls, it adds only about 4 points.",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#51627A",

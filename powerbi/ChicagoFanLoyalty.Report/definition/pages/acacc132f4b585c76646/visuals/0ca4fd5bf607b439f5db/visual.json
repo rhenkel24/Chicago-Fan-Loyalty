@@ -32,9 +32,9 @@
               {
                 "textRuns": [
                   {
-                    "value": "Basketball and hockey fans show up. Baseball fans, especially on the South Side, mostly don't.",
+                    "value": "Bulls and Blackhawks fans show up. Baseball fans, especially White Sox fans, mostly do not.",
                     "textStyle": {
-                      "fontSize": "17pt",
+                      "fontSize": "16pt",
                       "color": "#0B1F3A",
                       "fontFamily": "DIN",
                       "fontWeight": "bold"
@@ -45,7 +45,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Bulls and Blackhawks crowds barely move with the standings.",
+                    "value": "Bulls and Blackhawks crowds barely change with the standings. White Sox attendance closely tracks winning, and weekends, weather, and Cubs games matter even more.",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#51627A",
@@ -57,7 +57,32 @@
               {
                 "textRuns": [
                   {
-                    "value": "White Sox attendance tracks winning almost perfectly, and weekends, weather and the Cubs matter even more.",
+                    "value": " ",
+                    "textStyle": {
+                      "fontSize": "6pt",
+                      "color": "#51627A",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "HOW TO READ THIS REPORT",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#E4002B",
+                      "fontFamily": "DIN",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "% of capacity = reported attendance ÷ listed stadium capacity. It puts a 41,649-seat ballpark and a 20,917-seat arena on the same scale.",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#51627A",
@@ -69,7 +94,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Use the buttons below to walk through the story.",
+                    "value": "Use the buttons at the bottom to move through the story.",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#51627A",

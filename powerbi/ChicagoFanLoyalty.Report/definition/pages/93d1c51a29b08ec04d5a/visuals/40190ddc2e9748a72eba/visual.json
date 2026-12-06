@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "40190ddc2e9748a72eba",
+  "position": {
+    "x": 20,
+    "y": 640,
+    "z": 9000,
+    "height": 22,
+    "width": 1240,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Sources: Sports-Reference (game results and attendance), Wikipedia (stadium capacity), and the Open-Meteo API (game-day weather). COVID-era games are excluded.",
+                    "textStyle": {
+                      "fontSize": "8pt",
+                      "color": "#51627A",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

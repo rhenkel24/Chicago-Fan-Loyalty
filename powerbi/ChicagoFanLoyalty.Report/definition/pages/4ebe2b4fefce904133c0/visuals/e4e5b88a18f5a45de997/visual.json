@@ -32,7 +32,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Outdoor baseball only · Average % of capacity by game-day high temperature",
+                    "value": "Outdoor baseball only. Average % of capacity by the stadium's high temperature on game day.",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#B3DDF2",

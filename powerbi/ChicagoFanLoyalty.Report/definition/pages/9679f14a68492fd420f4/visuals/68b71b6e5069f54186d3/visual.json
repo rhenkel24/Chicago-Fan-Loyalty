@@ -93,7 +93,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Games at least 95% full'"
+                  "Value": "'Home games at least 95% full'"
                 }
               }
             },

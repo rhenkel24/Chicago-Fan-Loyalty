@@ -45,7 +45,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Under 50°F the Sox are 43% full vs 56% on a 70-84°F day.",
+                    "value": "Below 50°F, White Sox games are 43% full, compared with 56% on a 70–84°F day.",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#51627A",
@@ -57,7 +57,19 @@
               {
                 "textRuns": [
                   {
-                    "value": "The Cubs drop from 90% to 83%.",
+                    "value": "Cubs attendance drops from 90% to 83%.",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#51627A",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Weather comes from the Open-Meteo historical weather API for each ballpark's location.",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#51627A",

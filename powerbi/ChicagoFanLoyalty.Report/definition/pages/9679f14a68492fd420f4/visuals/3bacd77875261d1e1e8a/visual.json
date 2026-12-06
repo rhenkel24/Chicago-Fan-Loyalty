@@ -45,7 +45,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "305 of 416 home games were at least 95% full.",
+                    "value": "305 of 416 home games (73%) were at least 95% full.",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#51627A",
@@ -57,7 +57,19 @@
               {
                 "textRuns": [
                   {
-                    "value": "In 2018-19 the Bulls won 27% of their games and the building was still 96% full.",
+                    "value": "In 2018–19, the Bulls won only 27% of their games, and the United Center was still 96% full.",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#51627A",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Seasons above 100% reflect standing-room tickets, which count toward reported attendance.",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#51627A",

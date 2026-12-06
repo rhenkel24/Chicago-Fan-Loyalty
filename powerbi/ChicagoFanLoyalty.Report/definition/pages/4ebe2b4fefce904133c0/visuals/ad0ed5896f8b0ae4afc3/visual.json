@@ -245,7 +245,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'% of capacity by high temperature (MLB)'"
+                  "Value": "'% of capacity by game-day high temperature (MLB)'"
                 }
               }
             },

@@ -1,8 +1,0 @@
-{
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
-  "name": "887279f754fc3f08d874",
-  "displayName": "Weekdays",
-  "displayOption": "FitToPage",
-  "height": 720,
-  "width": 1280
-}

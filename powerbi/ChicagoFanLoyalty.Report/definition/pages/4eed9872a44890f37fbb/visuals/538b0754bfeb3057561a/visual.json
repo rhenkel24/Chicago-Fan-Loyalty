@@ -279,7 +279,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Capacity points gained when winning % rises 10 points'"
+                  "Value": "'Points of capacity gained when a team''s winning % rises by 10 points'"
                 }
               }
             },

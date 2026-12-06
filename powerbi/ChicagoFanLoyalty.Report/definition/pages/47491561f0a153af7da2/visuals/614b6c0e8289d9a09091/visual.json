@@ -5,7 +5,7 @@
     "x": 20,
     "y": 518,
     "z": 9000,
-    "height": 110,
+    "height": 118,
     "width": 1240,
     "tabOrder": 9000
   },
@@ -32,7 +32,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Reported attendance counts tickets distributed, not people in seats. Capacity is today's listed figure for every season. About 10 seasons per team is descriptive, not causal.",
+                    "value": "Reported attendance counts tickets distributed, not people in seats. Capacity uses each stadium's current listed figure for every season. With about 10 seasons per team, these results describe patterns; they do not prove cause and effect.",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#51627A",

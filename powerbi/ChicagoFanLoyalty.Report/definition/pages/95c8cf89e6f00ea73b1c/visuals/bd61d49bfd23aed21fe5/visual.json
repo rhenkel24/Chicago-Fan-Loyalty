@@ -32,7 +32,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "The Crosstown Classic packs Rate Field",
+                    "value": "The Crosstown series packs Rate Field",
                     "textStyle": {
                       "fontSize": "17pt",
                       "color": "#0B1F3A",
@@ -45,7 +45,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Sox games against the Cubs are 94% full, compared with 52% for every other Sox game.",
+                    "value": "White Sox home games against the Cubs are 94% full, compared with 52% for all other White Sox games.",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#51627A",
@@ -57,7 +57,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "It is the White Sox' most valuable inventory.",
+                    "value": "That makes the Crosstown series the Sox' most valuable ticket.",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#51627A",

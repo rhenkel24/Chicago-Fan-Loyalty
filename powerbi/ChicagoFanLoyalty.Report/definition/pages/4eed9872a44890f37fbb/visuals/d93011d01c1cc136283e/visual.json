@@ -45,7 +45,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "+10 points of winning % adds just 2.5 points of capacity for the Bulls, vs 9.7 for the Cubs.",
+                    "value": "When winning % rises by 10 points, Bulls attendance rises by just 2.5 points of capacity, compared with 9.7 for the Cubs.",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#51627A",
@@ -57,7 +57,19 @@
               {
                 "textRuns": [
                   {
-                    "value": "In their worst season the Bulls kept 96% of their best crowd; the White Sox kept 66%.",
+                    "value": "In their worst season, the Bulls kept 96% of their best-season crowd; the White Sox kept 66%.",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#51627A",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Both measures use complete, non-COVID seasons only.",
                     "textStyle": {
                       "fontSize": "11pt",
                       "color": "#51627A",

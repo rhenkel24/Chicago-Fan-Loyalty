@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Sources: Sports-Reference (attendance) · Wikipedia (capacity) · Open-Meteo API (weather). COVID-era games excluded.",
+                    "value": "Sources: Sports-Reference (game results and attendance), Wikipedia (stadium capacity), and the Open-Meteo API (game-day weather). COVID-era games are excluded.",
                     "textStyle": {
                       "fontSize": "8pt",
                       "color": "#51627A",

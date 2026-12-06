@@ -279,7 +279,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Average % of listed capacity. Indoor teams count standing room, so they can top 100%.'"
+                  "Value": "'Average share of listed seating capacity filled per home game. Indoor teams count standing room, so they can exceed 100%.'"
                 }
               }
             },
