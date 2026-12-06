@@ -1,6 +1,6 @@
 # Do Chicago Fans Show Up for Losing Teams?
 
-ISA 401 Final Project, Fall 2026, Team [number], Section [A or B]
+ISA 401 Final Project, Fall 2026, Solo project (no team number assigned), Section A
 
 Fan loyalty across the Cubs, White Sox, Bulls and Blackhawks: 2,743 home games, 2015–2026, built from scraped game logs, scraped stadium capacities and a weather API.
 
