@@ -8,7 +8,7 @@ Fan loyalty across the Cubs, White Sox, Bulls and Blackhawks: 2,743 home games, 
 
 | Item | Link |
 |---|---|
-| Dashboard (Tableau Public) | [link] |
+| Dashboard (Power BI) | [link] |
 | Recorded technical presentation (YouTube, unlisted) | [link] |
 | This repository | https://github.com/rhenkel24/chicago-fan-loyalty |
 
@@ -16,7 +16,7 @@ Fan loyalty across the Cubs, White Sox, Bulls and Blackhawks: 2,743 home games, 
 
 | Member | What I built | Portfolio project entry |
 |---|---|---|
-| Reagan Henkel | Solo project: all three acquisition pipelines (Sports-Reference and Wikipedia scrapers, Open-Meteo API), cleaning, merge, validation, and the Tableau story | [https://USERNAME.github.io/portfolio/#...] |
+| Reagan Henkel | Solo project: all three acquisition pipelines (Sports-Reference and Wikipedia scrapers, Open-Meteo API), cleaning, merge, validation, and the Power BI report | https://rhenkel24.github.io/portfolio/#chicago-fan-loyalty |
 
 ## The Question
 
