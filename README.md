@@ -2,7 +2,7 @@
 
 ISA 401 Final Project, Fall 2026, Solo project (no team number assigned), Section A
 
-Fan loyalty across the Cubs, White Sox, Bulls and Blackhawks: 2,743 home games, 2015–2026, built from scraped game logs, scraped stadium capacities and a weather API.
+Fan loyalty across the Cubs, White Sox, Bulls and Blackhawks: 2,744 home games, 2015–2026, built from scraped game logs, scraped stadium capacities and a weather API.
 
 ## Submission
 
@@ -63,7 +63,7 @@ Pages: overview · winning vs crowds · loyalty ranking · attendance over time 
 
 - File: `data/processed/chicago_home_games.csv`
 - One row is: one Chicago home, regular-season game that has been played
-- Rows and columns: 2,743 rows × 31 columns (2,532 used in the analysis after COVID and missing-attendance exclusions)
+- Rows and columns: 2,744 rows × 31 columns (2,533 used in the analysis after COVID and missing-attendance exclusions)
 - Companion files: `chicago_team_seasons.csv` (one row per team-season), `chicago_fan_loyalty.csv` (one row per team)
 
 | Column | Type | Description | Source |
@@ -93,7 +93,7 @@ Pages: overview · winning vs crowds · loyalty ranking · attendance over time 
 | Header rows repeat inside long tables; some tables sit inside HTML comments | Dropped `thead` rows; stripped comment markers before parsing |
 | Baseball dates have no year ("Thursday, Mar 28 (1)") | Added the season year; `(1)`/`(2)` became `dh_game` so doubleheaders keep unique keys |
 | Attendance stored as text with commas | Parsed to numbers; blanks became `NA` |
-| Away, neutral-site and not-yet-played games (5,594 rows scraped) | Removed 2,794 away and 57 unplayed games (0 neutral, 0 duplicates); counts in `data/processed/cleaning_log.csv` |
+| Away, neutral-site and not-yet-played games (5,594 rows scraped) | Removed 2,794 away and 56 unplayed games (0 neutral, 0 duplicates); counts in `data/processed/cleaning_log.csv` |
 | Attendance not comparable across stadiums | Converted to % of listed capacity (Wrigley 41,649; Rate Field 40,615; United Center 20,917 basketball / 19,717 hockey) |
 | COVID seasons | Flagged 194 games (`covid_era`), kept them, excluded from analysis |
 | 16 non-COVID White Sox games with no attendance (mostly the second game of doubleheaders) | Kept, excluded from analysis |

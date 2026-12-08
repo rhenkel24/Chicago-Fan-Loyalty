@@ -633,7 +633,7 @@ series)</td>
 </tr>
 <tr class="even">
 <td align="left">Removed: scheduled games not yet played</td>
-<td align="right">57</td>
+<td align="right">56</td>
 </tr>
 <tr class="odd">
 <td align="left">Removed: unparseable dates</td>
@@ -645,7 +645,7 @@ series)</td>
 </tr>
 <tr class="odd">
 <td align="left">Home games kept</td>
-<td align="right">2743</td>
+<td align="right">2744</td>
 </tr>
 </tbody>
 </table>
@@ -703,7 +703,7 @@ games_clean &lt;- home |&gt;
          pre_game_win_pct, season_win_pct, attendance, covid_era)
 
 glimpse(games_clean)</code></pre>
-<pre><code>## Rows: 2,743
+<pre><code>## Rows: 2,744
 ## Columns: 23
 ## $ game_id          &lt;chr&gt; &quot;Blackhawks_2015-10-07_1&quot;, &quot;Blackhawks_2015-10-10_1&quot;,~
 ## $ team             &lt;chr&gt; &quot;Chicago Blackhawks&quot;, &quot;Chicago Blackhawks&quot;, &quot;Chicago ~
@@ -793,20 +793,20 @@ knitr::kable(capacity_clean)</code></pre>
             wind_max_mph = wind_speed_10m_max) |&gt;
   distinct(venue, game_date, .keep_all = TRUE)
 summary(weather_clean |&gt; select(-venue))</code></pre>
-<pre><code>##    game_date            temp_max_f      temp_min_f       precip_in     
-##  Min.   :2014-09-01   Min.   :-9.00   Min.   :-26.50   Min.   :0.0000  
-##  1st Qu.:2017-09-22   1st Qu.:42.10   1st Qu.: 30.20   1st Qu.:0.0000  
-##  Median :2020-10-14   Median :59.50   Median : 44.00   Median :0.0040  
-##  Mean   :2020-10-14   Mean   :58.01   Mean   : 44.04   Mean   :0.1228  
-##  3rd Qu.:2023-11-06   3rd Qu.:74.80   3rd Qu.: 61.10   3rd Qu.:0.1060  
-##  Max.   :2026-11-28   Max.   :99.40   Max.   : 80.20   Max.   :5.4250  
-##     snow_in        wind_max_mph  
-##  Min.   :0.0000   Min.   : 3.60  
-##  1st Qu.:0.0000   1st Qu.:11.20  
-##  Median :0.0000   Median :14.30  
-##  Mean   :0.0732   Mean   :14.85  
-##  3rd Qu.:0.0000   3rd Qu.:17.90  
-##  Max.   :7.7720   Max.   :36.50</code></pre>
+<pre><code>##    game_date            temp_max_f     temp_min_f       precip_in     
+##  Min.   :2014-09-01   Min.   :-9.0   Min.   :-26.50   Min.   :0.0000  
+##  1st Qu.:2017-09-23   1st Qu.:42.1   1st Qu.: 30.20   1st Qu.:0.0000  
+##  Median :2020-10-15   Median :59.5   Median : 44.00   Median :0.0040  
+##  Mean   :2020-10-15   Mean   :58.0   Mean   : 44.04   Mean   :0.1228  
+##  3rd Qu.:2023-11-08   3rd Qu.:74.8   3rd Qu.: 61.10   3rd Qu.:0.1060  
+##  Max.   :2026-11-30   Max.   :99.4   Max.   : 80.20   Max.   :5.4250  
+##     snow_in         wind_max_mph  
+##  Min.   :0.00000   Min.   : 3.60  
+##  1st Qu.:0.00000   1st Qu.:11.20  
+##  Median :0.00000   Median :14.30  
+##  Mean   :0.07316   Mean   :14.84  
+##  3rd Qu.:0.00000   3rd Qu.:17.90  
+##  Max.   :7.77200   Max.   :36.50</code></pre>
 </div>
 </div>
 <div id="save-the-cleaned-data" class="section level2">

@@ -2,7 +2,7 @@ step,rows
 "Rows scraped (all teams, all seasons)",5594
 Removed: away games,2794
 "Removed: neutral-site games (e.g., international series)",0
-Removed: scheduled games not yet played,57
+Removed: scheduled games not yet played,56
 Removed: unparseable dates,0
 "Removed: duplicate games (same team, date, game #)",0
-Home games kept,2743
+Home games kept,2744

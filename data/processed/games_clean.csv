@@ -430,21 +430,22 @@ Blackhawks_2026-04-09_1,Chicago Blackhawks,NHL,United Center,2026,2025-26,Comple
 Blackhawks_2026-04-11_1,Chicago Blackhawks,NHL,United Center,2026,2025-26,Complete,2026-04-11,1,Sat,TRUE,Apr,NA,St. Louis Blues,TRUE,L,FALSE,3,5,0.35443037974683544,0.35365853658536583,20761,FALSE
 Blackhawks_2026-04-13_1,Chicago Blackhawks,NHL,United Center,2026,2025-26,Complete,2026-04-13,1,Mon,FALSE,Apr,NA,Buffalo Sabres,FALSE,L,FALSE,1,5,0.35,0.35365853658536583,17056,FALSE
 Blackhawks_2026-04-15_1,Chicago Blackhawks,NHL,United Center,2026,2025-26,Complete,2026-04-15,1,Wed,FALSE,Apr,NA,San Jose Sharks,FALSE,W,TRUE,5,2,0.345679012345679,0.35365853658536583,20397,FALSE
-Blackhawks_2026-10-06_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-10-06,1,Tue,FALSE,Oct,Night,St. Louis Blues,TRUE,W,TRUE,4,2,0,0.4,20270,FALSE
-Blackhawks_2026-10-10_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-10-10,1,Sat,TRUE,Oct,Night,Carolina Hurricanes,FALSE,L,FALSE,2,5,0.2,0.4,18120,FALSE
-Blackhawks_2026-10-13_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-10-13,1,Tue,FALSE,Oct,Night,Pittsburgh Penguins,FALSE,W,TRUE,5,3,0.16666666666666666,0.4,17609,FALSE
-Blackhawks_2026-10-15_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-10-15,1,Thu,FALSE,Oct,Night,Winnipeg Jets,FALSE,W,TRUE,4,3,0.2857142857142857,0.4,15028,FALSE
-Blackhawks_2026-10-17_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-10-17,1,Sat,TRUE,Oct,Night,Dallas Stars,FALSE,L,FALSE,0,4,0.375,0.4,18233,FALSE
-Blackhawks_2026-10-23_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-10-23,1,Fri,TRUE,Oct,Night,Montreal Canadiens,FALSE,L,FALSE,1,4,0.3333333333333333,0.4,19592,FALSE
-Blackhawks_2026-10-25_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-10-25,1,Sun,TRUE,Oct,Day,Florida Panthers,FALSE,L,FALSE,2,3,0.3,0.4,18117,FALSE
-Blackhawks_2026-10-27_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-10-27,1,Tue,FALSE,Oct,Night,Los Angeles Kings,FALSE,W,TRUE,2,1,0.2727272727272727,0.4,16437,FALSE
-Blackhawks_2026-11-02_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-11-02,1,Mon,FALSE,Nov,Night,Colorado Avalanche,FALSE,L,FALSE,2,5,0.2857142857142857,0.4,17838,FALSE
-Blackhawks_2026-11-12_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-11-12,1,Thu,FALSE,Nov,Night,Buffalo Sabres,FALSE,W,TRUE,3,2,0.2222222222222222,0.4,18305,FALSE
-Blackhawks_2026-11-14_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-11-14,1,Sat,TRUE,Nov,Day,Winnipeg Jets,FALSE,L,FALSE,4,5,0.2631578947368421,0.4,18451,FALSE
-Blackhawks_2026-11-17_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-11-17,1,Tue,FALSE,Nov,Night,Toronto Maple Leafs,FALSE,W,TRUE,6,3,0.25,0.4,19988,FALSE
-Blackhawks_2026-11-19_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-11-19,1,Thu,FALSE,Nov,Night,Columbus Blue Jackets,FALSE,L,FALSE,2,4,0.2857142857142857,0.4,17409,FALSE
-Blackhawks_2026-11-27_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-11-27,1,Fri,TRUE,Nov,Night,New York Rangers,FALSE,W,TRUE,2,1,0.36,0.4,20302,FALSE
-Blackhawks_2026-11-29_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-11-29,1,Sun,TRUE,Nov,Day,Minnesota Wild,FALSE,W,TRUE,3,2,0.38461538461538464,0.4,18867,FALSE
+Blackhawks_2026-10-06_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-10-06,1,Tue,FALSE,Oct,Night,St. Louis Blues,TRUE,W,TRUE,4,2,0,0.3870967741935484,20270,FALSE
+Blackhawks_2026-10-10_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-10-10,1,Sat,TRUE,Oct,Night,Carolina Hurricanes,FALSE,L,FALSE,2,5,0.2,0.3870967741935484,18120,FALSE
+Blackhawks_2026-10-13_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-10-13,1,Tue,FALSE,Oct,Night,Pittsburgh Penguins,FALSE,W,TRUE,5,3,0.16666666666666666,0.3870967741935484,17609,FALSE
+Blackhawks_2026-10-15_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-10-15,1,Thu,FALSE,Oct,Night,Winnipeg Jets,FALSE,W,TRUE,4,3,0.2857142857142857,0.3870967741935484,15028,FALSE
+Blackhawks_2026-10-17_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-10-17,1,Sat,TRUE,Oct,Night,Dallas Stars,FALSE,L,FALSE,0,4,0.375,0.3870967741935484,18233,FALSE
+Blackhawks_2026-10-23_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-10-23,1,Fri,TRUE,Oct,Night,Montreal Canadiens,FALSE,L,FALSE,1,4,0.3333333333333333,0.3870967741935484,19592,FALSE
+Blackhawks_2026-10-25_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-10-25,1,Sun,TRUE,Oct,Day,Florida Panthers,FALSE,L,FALSE,2,3,0.3,0.3870967741935484,18117,FALSE
+Blackhawks_2026-10-27_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-10-27,1,Tue,FALSE,Oct,Night,Los Angeles Kings,FALSE,W,TRUE,2,1,0.2727272727272727,0.3870967741935484,16437,FALSE
+Blackhawks_2026-11-02_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-11-02,1,Mon,FALSE,Nov,Night,Colorado Avalanche,FALSE,L,FALSE,2,5,0.2857142857142857,0.3870967741935484,17838,FALSE
+Blackhawks_2026-11-12_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-11-12,1,Thu,FALSE,Nov,Night,Buffalo Sabres,FALSE,W,TRUE,3,2,0.2222222222222222,0.3870967741935484,18305,FALSE
+Blackhawks_2026-11-14_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-11-14,1,Sat,TRUE,Nov,Day,Winnipeg Jets,FALSE,L,FALSE,4,5,0.2631578947368421,0.3870967741935484,18451,FALSE
+Blackhawks_2026-11-17_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-11-17,1,Tue,FALSE,Nov,Night,Toronto Maple Leafs,FALSE,W,TRUE,6,3,0.25,0.3870967741935484,19988,FALSE
+Blackhawks_2026-11-19_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-11-19,1,Thu,FALSE,Nov,Night,Columbus Blue Jackets,FALSE,L,FALSE,2,4,0.2857142857142857,0.3870967741935484,17409,FALSE
+Blackhawks_2026-11-27_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-11-27,1,Fri,TRUE,Nov,Night,New York Rangers,FALSE,W,TRUE,2,1,0.36,0.3870967741935484,20302,FALSE
+Blackhawks_2026-11-29_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-11-29,1,Sun,TRUE,Nov,Day,Minnesota Wild,FALSE,W,TRUE,3,2,0.38461538461538464,0.3870967741935484,18867,FALSE
+Blackhawks_2026-12-06_1,Chicago Blackhawks,NHL,United Center,2027,2026-27,In progress,2026-12-06,1,Sun,TRUE,Dec,Night,Edmonton Oilers,FALSE,L,FALSE,2,4,0.4,0.3870967741935484,19589,FALSE
 Bulls_2015-10-27_1,Chicago Bulls,NBA,United Center,2016,2015-16,Complete,2015-10-27,1,Tue,FALSE,Oct,Night,Cleveland Cavaliers,FALSE,W,TRUE,97,95,NA,0.5121951219512195,21957,FALSE
 Bulls_2015-11-01_1,Chicago Bulls,NBA,United Center,2016,2015-16,Complete,2015-11-01,1,Sun,TRUE,Nov,Night,Orlando Magic,FALSE,W,TRUE,92,87,0.6666666666666666,0.5121951219512195,21585,FALSE
 Bulls_2015-11-05_1,Chicago Bulls,NBA,United Center,2016,2015-16,Complete,2015-11-05,1,Thu,FALSE,Nov,Night,Oklahoma City Thunder,FALSE,W,TRUE,104,98,0.6,0.5121951219512195,21861,FALSE
