@@ -9,7 +9,7 @@ Fan loyalty across the Cubs, White Sox, Bulls and Blackhawks: 2,744 home games, 
 | Item | Link |
 |---|---|
 | Dashboard (Power BI) | [Open the report](https://app.powerbi.com/links/aAKBZwhsTJ?ctid=4605e262-b447-4aaa-aea7-f70112a6dda8&pbi_source=linkShare) (Miami University login required; Miami does not allow public Publish to web) |
-| Recorded technical presentation (YouTube, unlisted) | [link] |
+| Recorded technical presentation (YouTube, unlisted) | https://youtu.be/JV8MSz06fdM |
 | This repository | https://github.com/rhenkel24/chicago-fan-loyalty |
 
 ## Team
